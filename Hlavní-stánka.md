@@ -1,1 +1,1 @@
-Vítejne na wiki projektu KohaCZ
+Vítejte na wiki projektu KohaCZ

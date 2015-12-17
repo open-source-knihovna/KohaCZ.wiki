@@ -4,8 +4,11 @@
 2. V souboru 
  /etc/default/koha-common nastavit USE_INDEXER_DAEMON="no" na "yes"
 
-3. Pro verzi 3.18.4 a starší: V souboru 
- /etc/default/koha-common nastavit ALTERNATE_INDEXER_DAEMON="koha-index" Při upgrade na verzi 3.18.4 a novější nezapoměňte řádek naopak zakomentovat nebo smazat.
+3. Pro verzi 3.18.4 a starší: v souboru 
+ /etc/default/koha-common 
+nastavit 
+ ALTERNATE_INDEXER_DAEMON="koha-index" 
+Při upgrade na verzi 3.18.4 a novější nezapoměňte řádek naopak zakomentovat nebo smazat.
 
 4. Restartovat Kohu: service koha-common restart
 

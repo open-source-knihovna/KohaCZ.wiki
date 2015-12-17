@@ -12,5 +12,3 @@ Při upgrade na verzi 3.18.4 a novější nezapoměňte řádek naopak zakomento
 
 4. Restartovat Kohu: 
  service koha-common restart
-
-[[Kategorie:Zebra]]

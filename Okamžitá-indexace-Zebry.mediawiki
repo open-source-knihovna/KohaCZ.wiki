@@ -10,6 +10,7 @@ nastavit
  ALTERNATE_INDEXER_DAEMON="koha-index" 
 Při upgrade na verzi 3.18.4 a novější nezapoměňte řádek naopak zakomentovat nebo smazat.
 
-4. Restartovat Kohu: service koha-common restart
+4. Restartovat Kohu: 
+ service koha-common restart
 
 [[Kategorie:Zebra]]

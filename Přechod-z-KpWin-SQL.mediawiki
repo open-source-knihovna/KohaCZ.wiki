@@ -3,10 +3,10 @@ Export provedeme tak, že otevřeme modul katalogizace (např. v menu Katalogiza
 
 Jako kódování češtiny je použito Win 1250, je třeba pomocí MarcEdit překódovat do UTF-8 nejlépe. Potom je potřeba udělat několik úprav dat, než bude možné je do Kohy importovat.
 #zformátovat datum v poli 980d (datum vložení svazky) z formátu "D.M.YYYY" do "YYYY-MM-DD" (iso). Použijeme funkci Tools->Edit subfield v MarcEdit. Vybereme pole 980, podpole d, do Field Data a Replace With vyplníme postupně tyto tři dvojice řetězců a pokaždé poté stiskneme tlačítko Replace Text. Musíme mít zaškrtnuté "Use regular expression"
-#* "^([0-9]{2})\.([0-9]{2})\.([0-9]{4})$" a "$3-$2-$1"
-#* "^([0-9]{2})\.([0-9]{1})\.([0-9]{4})$" a "$3-0$2-$1"
-#* "^([0-9]{1})\.([0-9]{2})\.([0-9]{4})$" a "$3-$2-0$1"
-#* "^([0-9]{1})\.([0-9]{1})\.([0-9]{4})$" a "$3-0$2-0$1"
+#* "([0-9]{2})\.([0-9]{2})\.([0-9]{4})" a "$3-$2-$1"
+#* "([0-9]{2})\.([0-9]{1})\.([0-9]{4})" a "$3-0$2-$1"
+#* "([0-9]{1})\.([0-9]{2})\.([0-9]{4})" a "$3-$2-0$1"
+#* "([0-9]{1})\.([0-9]{1})\.([0-9]{4})" a "$3-0$2-0$1"
 
 #Pole pro umístění dokumentu (980l) překopírujeme i do aktuálního umístění (980f): Tools-> Swap field: Source 980 l, destination 980 f, zaškrtneme "Copy source", "Add to existing field"
 

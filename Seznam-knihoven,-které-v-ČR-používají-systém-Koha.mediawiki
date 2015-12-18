@@ -1,2 +1,20 @@
 Zde bude tabulka s aktuálním seznamem knihoven.
-|Název knihovny|Web|Od kdy používá systém Koha|Předchozí systém|Kontakt|
+{|
+!Název knihovny
+!Web
+!Od kdy používá systém Koha
+!Předchozí systém
+!Kontakt
+|-
+|Městská knihovna Ústí nad Orlicí
+|knihovna-uo.cz
+|1. 5. 2015
+|Clavius SQL
+|Josef Moravec
+|-
+|Městská knihovna Česká Třebová
+|knihovna.ceska-trebova.cz
+|1. 1. 2015
+|Clavius SQL
+|Michal Denár
+|}

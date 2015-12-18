@@ -8,9 +8,6 @@ Jako kódování češtiny je použito Win 1250, je třeba pomocí MarcEdit pře
 #* "([0-9]{1})\.([0-9]{2})\.([0-9]{4})" a "$3-$2-0$1"
 #* "([0-9]{1})\.([0-9]{1})\.([0-9]{4})" a "$3-0$2-0$1"
 
-#Pole pro umístění dokumentu (980l) překopírujeme i do aktuálního umístění (980f): Tools-> Swap field: Source 980 l, destination 980 f, zaškrtneme "Copy source", "Add to existing field"
-
-
 == Transakční data ==
 Databázi exportujeme pomocí zálohovacího nástroje: Servisní modul -> Nastavení a správa databáze -> Záloha databáze. Bude zapsán soubor s příponou .fbk, ten je možné použít k vytvoření vlastní kopie databáze na jiném stroji. Jen je potřeba nainstalovat si Firebird a případně nějaký správcovský sofware, například Flame Robin.
 

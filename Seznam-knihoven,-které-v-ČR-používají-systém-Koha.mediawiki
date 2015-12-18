@@ -1,0 +1,2 @@
+Zde bude tabulka s aktuálním seznamem knihoven.
+|Název knihovny|Web|Od kdy používá systém Koha|Předchozí systém|Kontakt|

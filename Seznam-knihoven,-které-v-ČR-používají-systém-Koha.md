@@ -1,1 +1,0 @@
-Zde bude tabulka s aktuálním seznamem knihoven.

@@ -3,11 +3,22 @@ Export provedeme tak, že otevřeme modul katalogizace (např. v menu Katalogiza
 
 Jako kódování češtiny je použito Win 1250, je třeba pomocí MarcEdit překódovat do UTF-8 nejlépe. Potom je potřeba udělat několik úprav dat, než bude možné je do Kohy importovat.
 #zformátovat datum v poli 980d (datum vložení svazky) z formátu "D.M.YYYY" do "YYYY-MM-DD" (iso). Použijeme funkci Tools->Edit subfield v MarcEdit. Vybereme pole 980, podpole d, do Field Data a Replace With vyplníme postupně tyto tři dvojice řetězců a pokaždé poté stiskneme tlačítko Replace Text. Musíme mít zaškrtnuté "Use regular expression"
-#* "([0-9]{2})\.([0-9]{2})\.([0-9]{4})" a "$3-$2-$1"
-#* "([0-9]{2})\.([0-9]{1})\.([0-9]{4})" a "$3-0$2-$1"
-#* "([0-9]{1})\.([0-9]{2})\.([0-9]{4})" a "$3-$2-0$1"
-#* "([0-9]{1})\.([0-9]{1})\.([0-9]{4})" a "$3-0$2-0$1"
-
+{|
+!Field Data
+!Replace With
+|-
+|([0-9]{2})\.([0-9]{2})\.([0-9]{4})
+|$3-$2-$1
+|-
+|([0-9]{2})\.([0-9]{1})\.([0-9]{4})
+|$3-0$2-$1
+|-
+|([0-9]{1})\.([0-9]{2})\.([0-9]{4})
+|$3-$2-0$1
+|-
+|([0-9]{1})\.([0-9]{1})\.([0-9]{4})
+|$3-0$2-0$1
+|}
 == Transakční data ==
 Databázi exportujeme pomocí zálohovacího nástroje: Servisní modul -> Nastavení a správa databáze -> Záloha databáze. Bude zapsán soubor s příponou .fbk, ten je možné použít k vytvoření vlastní kopie databáze na jiném stroji. Jen je potřeba nainstalovat si Firebird a případně nějaký správcovský sofware, například Flame Robin.
 

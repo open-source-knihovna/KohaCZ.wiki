@@ -1,3 +1,5 @@
+'''<pre>Tato stránka je ve výstavbě a nelze ji prozatím doporučit jako postup hodný následování.</pre>'''
+
 == Bibliografické záznamy ==
 Export provedeme tak, že otevřeme modul katalogizace (např. v menu Katalogizace -> Monografie) a potom z lišty nástrojů použijeme ikonu složky se zelenou šipkou nahoru - export. Vybereme potřebné parametry a chvíli čekáme. Nikde není vidět postup ale časem program zahlásí že je hotovo a kolik záznamů bylo vyexportováno.
 

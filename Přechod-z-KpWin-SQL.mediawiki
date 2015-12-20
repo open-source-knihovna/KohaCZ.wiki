@@ -21,6 +21,9 @@ Jako kódování češtiny je použito Win 1250, je třeba pomocí MarcEdit pře
 |([0-9]{1})\.([0-9]{1})\.([0-9]{4})
 |$3-0$2-0$1
 |}
+
+#Pokud se v datech nachází pole, které používáte pro aktuální umístění (např. 993f, 980f), a pokud toto pole neobsahuje validní kód knihovny, je potřeba jej odstranit: Přes Tools->Edit subfield data, field 980, subfield f (například) a stiskněte tlačítko "Remove text"
+
 == Transakční data ==
 Databázi exportujeme pomocí zálohovacího nástroje: Servisní modul -> Nastavení a správa databáze -> Záloha databáze. Bude zapsán soubor s příponou .fbk, ten je možné použít k vytvoření vlastní kopie databáze na jiném stroji. Jen je potřeba nainstalovat si Firebird a případně nějaký správcovský sofware, například Flame Robin.
 

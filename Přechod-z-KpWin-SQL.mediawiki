@@ -27,4 +27,51 @@ Jako kódování češtiny je použito Win 1250, je třeba pomocí MarcEdit pře
 == Transakční data ==
 Databázi exportujeme pomocí zálohovacího nástroje: Servisní modul -> Nastavení a správa databáze -> Záloha databáze. Bude zapsán soubor s příponou .fbk, ten je možné použít k vytvoření vlastní kopie databáze na jiném stroji. Jen je potřeba nainstalovat si Firebird a případně nějaký správcovský sofware, například Flame Robin.
 
+Ze zálohy vytvořte novou databázi. Pomocí Flame Robin je možné tahat z ní data jak ve formátu CSV, tak i jako SQL inserty.
+
+Tabulky důležité pro převod:
+{|
+|-
+!Název
+!Popis
+|-
+|CTEN
+|Informace o čtenářích
+|-
+|VYPUC
+|Informace o výpůjčkách
+|}
+Čtenáře je dobré si vyexportovat jako CSV, pomocí OpenRefine je vyčistit a upravit a pak vyexportovat do CSV a nahrát do Kohy.
+
+Výpůjčky je dobré si vyexportovat jako SQL inserty a vložit je jako pomocnou tabulku přímo do databáze Kohy a odtud dále transformovat pomocí SQL.
+Vytvoření pomocné tabulky:
+<pre>
+CREATE TABLE `VYPUC` (
+  `XCILEG` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XCISLO1` varchar(30) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XPRIC` varchar(12) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XREZE` int(11) DEFAULT NULL,
+  `XDAT_VYP` varchar(30) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XPROL` int(11) DEFAULT NULL,
+  `XSTAV` varchar(1) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XDOB_VYP` int(11) DEFAULT NULL,
+  `XCENA` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XDAT_VR` varchar(30) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XTEMA` varchar(4) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XPOBO` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XKATEGORIE` varchar(1) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `XUPOM` int(11) DEFAULT NULL,
+  `XZKATAL` int(11) DEFAULT NULL,
+  `XPUJCOVNA` varchar(1) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `ID_EX` int(11) DEFAULT NULL,
+  `XCISJEDN` int(11) DEFAULT NULL,
+  `XTYPPUJC` int(11) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+</pre>
+Potom je třeba přeformátovat datum do standardního ISO formátu.
+<pre>
+UPDATE VYPUC SET XDAT_VYP = STR_TO_DATE(XDAT_VYP,'%d.%m.%Y');
+UPDATE VYPUC SET XDAT_VR = STR_TO_DATE(XDAT_VR,'%d.%m.%Y');
+</pre>
+
 

@@ -5,7 +5,7 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 
 1. Stáhnout a nainstalovat závislosti
 
-`sudo apt-get install git maven openjdk-7-jdk tomcat8`
+  `sudo apt-get install git maven openjdk-7-jdk tomcat8`
 
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt
 
@@ -17,37 +17,43 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
   Práva: cataloque
   Login a heslo
 
-===Samotná instalace NCIP===
-1. Kompilace xcncip2toolkit
+## Samotná instalace NCIP
+1. Kompilace jádra xcncip2toolkit
   
-  cd /opt/xcncip2toolkit/core/trunk
+  `cd /opt/xcncip2toolkit/core/trunk`
 
-  mvn install
+Tento příkaz stáhne závislosti a skončí chybou: (to je očekávané chování)
 
-  mvn install -Dmaven.test.skip
+  `mvn install`
 
-2. Nastavit toolkit
- cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/src/main/resources/
+Tento příkaz už chybou neskončí:
 
- cp toolkit.properties.example toolkit.properties
+  `mvn install -Dmaven.test.skip`
 
-Nastavte takto: TODO
+2. Nastavení Koha connectoru pro xcncip2toolkit
+
+ `cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/src/main/resources/`
+
+ `cp toolkit.properties.example toolkit.properties`
+
+Nastavte takto: 
+### TODO
 
 Kde vzít kódy jednotlivých oddělení ve vaší instalaci?
 
- vase_url/cgi-bin/koha/admin/branches.pl
+  `https://VASE_URL/cgi-bin/koha/admin/branches.pl`
 
-Texty musí být v Unicode, takže je nutné provést konverzi
+Texty musí být v Unicode, takže je nutné provést konverzi příkazem:
 
-  native2ascii toolkit.properties > toolkit.properties.temp && mv toolkit.properties.temp toolkit.properties
+  `native2ascii toolkit.properties > toolkit.properties.temp && mv toolkit.properties.temp toolkit.properties`
 
-3. Zkompilujeme
+3. Kompilace Koha connectoru pro xcncip2toolkit po úspěšné konfiguraci:
  
-  cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/
+  `cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/`
 
-'''Výsledek proces nesmí skončit chybou!'''
+Tento příkaz nesmí skončit chybou:
 
-  mvn install -Dmaven.test.skip
+  `mvn install -Dmaven.test.skip`
 
 4. Symlink waru do Tomcatu
 

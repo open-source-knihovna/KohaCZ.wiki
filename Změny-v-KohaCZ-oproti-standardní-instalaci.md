@@ -10,3 +10,4 @@ Na této stránce je popsáno, čím se naše verze liší od standardní verze.
 |Zobrazovat národní id autority v hledání autorit|není založen bug|[021f15e](https://github.com/open-source-knihovna/KohaCZ/commit/021f15e20639d79aa08da8d634670e970032c9ad)||
 |Zobrazovat pole 678 v hledání autorit|není založen bug|[aad4ab4](https://github.com/open-source-knihovna/KohaCZ/commit/aad4ab4496e7d2d8bd224150ee5711136185c3de)||
 |Reset hesla|[8753](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8753)||Potřebuje otestovat a podepsat|
+|Podpůrné služby pro NCIP|[13930](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=13930)|[76f0fe5](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|Potřebuje otestovat a podepsat|

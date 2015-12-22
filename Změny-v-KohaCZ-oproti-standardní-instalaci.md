@@ -1,6 +1,6 @@
 Na této stránce je popsáno, čím se naše verze liší od standardní verze. Cílem je aby těchto změn bylo co nejméně a byly postupně implementovány do komunitní distribuce systému.
 
-|Změna|Bug|Commit|Stav|
+|Změna|Bug v Bugzilla|Commit|Stav|
 |-----|---|------|----|
 |Kontrola, že již měl čtenář dokument vypůjčený|[6906](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=6906)|[fb3731](https://github.com/open-source-knihovna/KohaCZ/commit/fb373168d6048d0b668ac269509faa60baa84d25)|Neprošlo QA
 |Sjednocení vkládání informací o platbách do statistik|Není založen bug, bude třeba řešit v rámci přepsání accounting modulu|[c661282](https://github.com/open-source-knihovna/KohaCZ/commit/c6612825e9d19bef0f15fa4d22b6dac8c2890dec)||

@@ -4,3 +4,4 @@ Na této stránce je popsáno, čím se naše verze liší od standardní verze.
 |-----|---|------|----|
 |Kontrola, že již měl čtenář dokument vypůjčený|[6906](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=6906)|[fb3731](https://github.com/open-source-knihovna/KohaCZ/commit/fb373168d6048d0b668ac269509faa60baa84d25)|Neprošlo QA
 |Sjednocení vkládání informací o platbách do statistik|Není založen bug, bude třeba řešit v rámci přepsání accounting modulu|[c661282](https://github.com/open-source-knihovna/KohaCZ/commit/c6612825e9d19bef0f15fa4d22b6dac8c2890dec)||
+|Režim počítání prodloužení registrace podle toho, zda ještě platí nebo ne|není založen bug|[b808be](https://github.com/open-source-knihovna/KohaCZ/commit/b808be4a34874b5d9fa531b1737147d6f49764a4)||

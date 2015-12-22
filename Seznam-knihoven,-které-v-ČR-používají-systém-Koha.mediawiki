@@ -3,17 +3,20 @@
 !Web
 !Od kdy používá systém Koha
 !Předchozí systém
+!OPAC
 !Kontakt
 |-
 |Městská knihovna Ústí nad Orlicí
 |knihovna-uo.cz
 |1. 5. 2015
 |Clavius SQL
+|VuFind
 |Josef Moravec
 |-
 |Městská knihovna Česká Třebová
 |knihovna.ceska-trebova.cz
 |1. 1. 2015
 |Clavius SQL
+|VuFind
 |Michal Denár
 |}

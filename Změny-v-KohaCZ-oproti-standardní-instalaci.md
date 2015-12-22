@@ -7,3 +7,4 @@ Na této stránce je popsáno, čím se naše verze liší od standardní verze.
 |Režim počítání prodloužení registrace podle toho, zda ještě platí nebo ne|není založen bug|[b808be](https://github.com/open-source-knihovna/KohaCZ/commit/b808be4a34874b5d9fa531b1737147d6f49764a4)||
 |Možnost prominout zbývající část poplatku při placení|Není založen bug|[a059951](https://github.com/open-source-knihovna/KohaCZ/commit/a059951fe79a78574078e58c436b6ec3ddb7d441)||
 |Možnost csv profilů při exportu z akvizice|[8612](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8612)||Potřebuje rebasovat|
+|Zobrazovat národní id autority v hledání autorit|není založen bug|[021f15e](https://github.com/open-source-knihovna/KohaCZ/commit/021f15e20639d79aa08da8d634670e970032c9ad)||

@@ -9,7 +9,9 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt
 
-  `cd /opt && git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
+  `cd /opt`
+
+  `git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
 
 3. Vytvořit v Koha uživatele, přes,kterého bude NCIP provádět transakce
 ### TODO
@@ -45,7 +47,9 @@ Kde vzít kódy jednotlivých oddělení ve vaší instalaci?
 
 Texty musí být v Unicode, takže je nutné provést konverzi příkazem:
 
-  `native2ascii toolkit.properties > toolkit.properties.temp && mv toolkit.properties.temp toolkit.properties`
+  `native2ascii toolkit.properties > toolkit.properties.temp`
+
+  `mv toolkit.properties.temp toolkit.properties`
 
 3. Kompilace Koha connectoru pro xcncip2toolkit po úspěšné konfiguraci:
  
@@ -57,7 +61,7 @@ Tento příkaz nesmí skončit chybou:
 
 4. Symlink waru do Tomcatu
 
-  ln -s /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/target/koha-web-0.0.1-SNAPSHOT.war /opt/apache-tomcat/webapps/koha-web.war
+  ln -s /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/target/koha-web-0.0.1-SNAPSHOT.war /var/lib/tomcat8/webapps/koha-web.war
 
 
 5. Doplnění instalace Kohy o potřebné soubory (rozšíření SVC API)

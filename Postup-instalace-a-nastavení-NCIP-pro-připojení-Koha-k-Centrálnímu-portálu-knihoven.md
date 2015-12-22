@@ -61,59 +61,30 @@ Tento příkaz nesmí skončit chybou:
 
 4. Symlink waru do Tomcatu
 
-  ln -s /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/target/koha-web-0.0.1-SNAPSHOT.war /var/lib/tomcat8/webapps/koha-web.war
+  `ln -s /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/target/koha-web-0.0.1-SNAPSHOT.war /var/lib/tomcat8/webapps/koha-web.war`
 
-
-5. Doplnění instalace Kohy o potřebné soubory (rozšíření SVC API)
-
-  wget -O /usr/share/koha/intranet/cgi-bin/svc/ncip https://github.com/jirislav/Koha/raw/master/svc/ncip
-
-  mkdir /usr/share/koha/lib/C4/NCIP
-
-  wget -O /usr/share/koha/lib/C4/NCIP/LookupItem.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/LookupItem.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/LookupItemSet.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/LookupItemSet.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/LookupUser.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/LookupUser.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/LookupRequest.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/LookupRequest.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/CancelRequestItem.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/CancelRequestItem.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/RequestItem.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/RequestItem.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/RenewItem.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/RenewItem.pm
-
-  wget -O /usr/share/koha/lib/C4/NCIP/NcipUtils.pm https://github.com/jirislav/Koha/raw/master/C4/NCIP/NcipUtils.pm
-
- wget -O /usr/share/koha/lib/C4/Reserves.pm https://github.com/jirislav/Koha/raw/master/C4/Reserves.pm
-
-6. Nastavit práva
-
-  chmod +x /usr/share/koha/intranet/cgi-bin/svc/ncip
-
-7. Certifikát TODO
+5. Certifikát TODO
 
   
-8. Nastavení portu, pro otestování si nastavte port, na kterém chcete vyzkoušet funkčnost NCIPu (pokud Vám stačí 8080, tak můžete tento krok přeskočit)
+6. Nastavení portu, pro otestování si nastavte port, na kterém chcete vyzkoušet funkčnost NCIPu (pokud Vám stačí 8080, tak můžete tento krok přeskočit)
 
   # Tento příklad nastaví port na 9080 (defaultně je 8080)
   sed -i "s_8080_9080_g" /opt/apache-tomcat/conf/server.xml
 
-9. Spustíme Tomcat
+7. Spustíme Tomcat
 
   tomcat-start
 
-10. Zkontrolujeme funkčnost Tomcatu
+8. Zkontrolujeme funkčnost Tomcatu
 
   ip a port, který jste zadali např. 9.9.9.9:8090
 
-11. Zkontrolujeme, že NCIP funguje
+9. Zkontrolujeme, že NCIP funguje
 
   ip_vaseho_serveru:port_ktery_jste_zvolili_v_nastaveni_Tomcatu/koha-web/
   např. 9.9.9.9:8090/koha-web/ 
 
-12. Měla by se zobrazit stránka Responderu a můžeme otestovat jeho odpovědi na několika požadavcích
+10. Měla by se zobrazit stránka Responderu a můžeme otestovat jeho odpovědi na několika požadavcích
 
   TODO
 

@@ -180,5 +180,3 @@ Vytvoří se dva soubory:
 
 Základní nastavení iptables:
 [https://gist.github.com/black23/4334e72cace83150fcb2 Příklad ke stažení]
-
-[[Kategorie:Koha]]

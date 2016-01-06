@@ -6,6 +6,13 @@
 !OPAC
 !Kontakt
 |-
+|Městská knihovna Litvínov
+|http://knihovna-uo.cz
+|1. 6. 2015
+|Clavius SQL
+|VuFind
+|Radek Šiman
+|-
 |Městská knihovna Ústí nad Orlicí
 |http://knihovna-uo.cz
 |1. 5. 2015

@@ -7,7 +7,7 @@
 !Kontakt
 |-
 |Městská knihovna Litvínov
-|http://knihovna-uo.cz
+|www.knihovna-litvinov.cz
 |1. 6. 2015
 |Clavius SQL
 |VuFind

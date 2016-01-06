@@ -6,7 +6,7 @@
 !OPAC
 !Kontakt
 |-
-|Městská knihovna Litvínov
+|Policejní akademie
 |www.polac.cz
 |1. 9. 2015
 |TinLib

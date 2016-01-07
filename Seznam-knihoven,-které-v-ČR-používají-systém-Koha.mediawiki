@@ -5,6 +5,13 @@
 !Způsob zprávy
 !Reference podá
 |-
+|Městská kniohvna Kostelec nad Orlicí
+|1. 1. 2016
+|Clavius
+|vlastní
+|Barbora Lichancová
+|-
+|-
 |Policejní akademie
 |1. 9. 2015
 |TinLib

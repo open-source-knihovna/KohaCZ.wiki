@@ -1,36 +1,31 @@
 {|
 !Název knihovny
-!Web
 !Od kdy používá systém Koha
 !Předchozí systém
-!OPAC
-!Kontakt
+!Způsob zprávy
+!Reference podá
 |-
 |Policejní akademie
-|www.polac.cz
 |1. 9. 2015
 |TinLib
-|http://kni.polac.cz/
+|vlastní
 |Barbora Lichancová
 |-
 |Městská knihovna Litvínov
-|www.knihovna-litvinov.cz
 |1. 6. 2015
 |Clavius SQL
-|VuFind
-|Radek Šiman
+|Rbit s.r.o.
+|Mgr. Marcela Gűttnerová
 |-
 |Městská knihovna Ústí nad Orlicí
-|http://knihovna-uo.cz
 |1. 5. 2015
 |Clavius SQL
-|VuFind
+|vlastní
 |Josef Moravec
 |-
 |Městská knihovna Česká Třebová
-|http://knihovna.ceska-trebova.cz
-|1. 1. 2015
+|5. 1. 2015
 |Clavius SQL
-|VuFind
+|vlastní
 |Michal Denár
 |}

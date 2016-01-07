@@ -9,7 +9,7 @@
 |1. 1. 2016
 |Clavius
 |vlastní
-|Barbora Lichancová
+|Iva Havlová
 |-
 |-
 |Policejní akademie
@@ -29,6 +29,12 @@
 |Clavius SQL
 |vlastní
 |Josef Moravec
+|-
+|Kniohovna na Křižovatce (KISK)
+|1. 1. 2015
+|vlastní
+|vlastní
+|PhDr. Martin Krčál
 |-
 |Městská knihovna Česká Třebová
 |5. 1. 2015

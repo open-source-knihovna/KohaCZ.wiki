@@ -16,7 +16,7 @@
 |1. 9. 2015
 |TinLib
 |vlastní
-|Barbora Lichancová
+|Mgr. Barbora Lichancová
 |-
 |Městská knihovna Litvínov
 |1. 6. 2015
@@ -28,7 +28,7 @@
 |1. 5. 2015
 |Clavius SQL
 |vlastní
-|Josef Moravec
+|PhDr. Jaka Kalousková
 |-
 |Kniohovna na Křižovatce (KISK)
 |1. 1. 2015
@@ -40,5 +40,5 @@
 |5. 1. 2015
 |Clavius SQL
 |vlastní
-|Michal Denár
+|Mgr. Gabriela Boháčková
 |}

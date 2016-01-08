@@ -1,79 +1,64 @@
 # Instalace
 Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozdíly bude funkční v dalších distribucích linuxu.
 
-## ## Prerekvizity
+## Prerekvizity
 
 1. Stáhnout a nainstalovat závislosti
 
 `apt-get install git maven openjdk-7-jdk tomcat8`
 
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt
-
-  `cd /opt`
-
-  `git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
+`cd /opt`
+`git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
 
 3. Vytvořit v Koha uživatele, přes,kterého bude NCIP provádět transakce
-### TODO
+**TODO**
   Typ čtenáře: API bots (BOT)
   Práva: cataloque
   Login a heslo
 
 ## Samotná instalace NCIP
 1. Kompilace jádra xcncip2toolkit
-  
-  `cd /opt/xcncip2toolkit/core/trunk`
+`cd /opt/xcncip2toolkit/core/trunk`
 
 Tento příkaz stáhne závislosti a skončí chybou: (to je očekávané chování)
-
-  `mvn install`
+`mvn install`
 
 Tento příkaz už chybou neskončí:
-
-  `mvn install -Dmaven.test.skip`
+`mvn install -Dmaven.test.skip`
 
 2. Nastavení Koha connectoru pro xcncip2toolkit
-
- `cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/src/main/resources/`
-
- `cp toolkit.properties.example toolkit.properties`
+`cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/src/main/resources/`
+`cp toolkit.properties.example toolkit.properties`
 
 Nastavte takto: 
-### TODO
+**TODO**
 
 Kde vzít kódy jednotlivých oddělení ve vaší instalaci?
-
-  `https://VASE_URL/cgi-bin/koha/admin/branches.pl`
+`https://VASE_URL(:port)/cgi-bin/koha/admin/branches.pl`
 
 Texty musí být v Unicode, takže je nutné provést konverzi příkazem:
-
-  `native2ascii toolkit.properties > toolkit.properties.temp`
-
-  `mv toolkit.properties.temp toolkit.properties`
+`native2ascii toolkit.properties > toolkit.properties.temp`
+`mv toolkit.properties.temp toolkit.properties`
 
 3. Kompilace Koha connectoru pro xcncip2toolkit po úspěšné konfiguraci:
- 
-  `cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/`
+ `cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/`
 
 Tento příkaz nesmí skončit chybou:
-
-  `mvn install -Dmaven.test.skip`
+`mvn install -Dmaven.test.skip`
 
 4. Symlink waru do Tomcatu
+`ln -s /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/target/koha-web-0.0.1-SNAPSHOT.war /var/lib/tomcat8/webapps/koha-web.war`
 
-  `ln -s /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/target/koha-web-0.0.1-SNAPSHOT.war /var/lib/tomcat8/webapps/koha-web.war`
-
-5. Certifikát TODO
+5. Certifikát 
+**TODO**
 
   
-6. Nastavení portu, pro otestování si nastavte port, na kterém chcete vyzkoušet funkčnost NCIPu (pokud Vám stačí 8080, tak můžete tento krok přeskočit)
-
-  # Tento příklad nastaví port na 9080 (defaultně je 8080)
-  sed -i "s_8080_9080_g" /opt/apache-tomcat/conf/server.xml
+6. Nastavení portu, pro otestování si nastavte port, na kterém chcete vyzkoušet funkčnost NCIPu (pokud Vám stačí 8080, tak můžete tento krok přeskočit). Tento příklad nastaví port na 9080 (defaultně je 8080).
+`sed -i "s_8080_9080_g" /opt/apache-tomcat/conf/server.xml`
 
 7. Spustíme Tomcat
-
-  tomcat-start
+`tomcat-start`
 
 8. Zkontrolujeme funkčnost Tomcatu
 

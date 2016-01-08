@@ -9,7 +9,7 @@
 |1. 1. 2016
 |Clavius
 |vlastní
-|Iva Havlová
+|Mgr. Iva Havlová
 |-
 |Policejní akademie
 |1. 9. 2015
@@ -40,6 +40,12 @@
 |nebyl
 |vlastní
 |Karel Matějka
+|-
+|Obecní knihovna Včelná
+|5. 1. 2015
+|?
+|vlastní
+|David Petr
 |-
 |Městská knihovna Česká Třebová
 |5. 1. 2015

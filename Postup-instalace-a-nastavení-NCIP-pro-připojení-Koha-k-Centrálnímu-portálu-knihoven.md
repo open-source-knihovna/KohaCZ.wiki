@@ -1,11 +1,11 @@
 # Instalace
 Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozdíly bude funkční v dalších distribucích linuxu.
 
-## Prerekvizity
+## ## Prerekvizity
 
 1. Stáhnout a nainstalovat závislosti
 
-  `sudo apt-get install git maven openjdk-7-jdk tomcat8`
+`apt-get install git maven openjdk-7-jdk tomcat8`
 
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt
 

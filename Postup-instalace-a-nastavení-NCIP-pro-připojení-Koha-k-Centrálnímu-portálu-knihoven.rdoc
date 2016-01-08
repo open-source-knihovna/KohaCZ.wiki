@@ -83,8 +83,8 @@ Pokud vás zajímá proces tvorby certifikátu můžete se podívat zde:
   http://stackoverflow.com/questions/21297139/how-do-you-sign-certificate-signing-request-with-your-certification-authority#answers
 
 14. Jděte do /etc/ssl a vytvořte
-
-  `HOME            = .
+<pre>
+  HOME            = .
   RANDFILE        = $ENV::HOME/.rnd
   [ req ]
   default_bits        = 2048
@@ -107,8 +107,8 @@ Pokud vás zajímá proces tvorby certifikátu můžete se podívat zde:
   emailAddress_default        = test@example.com
   [ server_req_extensions ]
   subjectKeyIdentifier        = hash
-  basicConstraints        = CA:FALSE`
-
+  basicConstraints        = CA:FALSE
+</pre>
 15. Spusťte  
 
   sudo openssl req -config /etc/ssl/private/openssl-server.cnf -nodes -newkey rsa:2048 -sha256 -out /etc/ssl/servercert.csr -outform PEM

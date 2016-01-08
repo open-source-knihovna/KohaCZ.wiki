@@ -55,7 +55,6 @@ Tento příkaz nesmí skončit chybou:
 5. Certifikát 
 **TODO**
 
-  
 6. Nastavení portu, pro otestování si nastavte port, na kterém chcete vyzkoušet funkčnost NCIPu (pokud Vám stačí 8080, tak můžete tento krok přeskočit). Tento příklad nastaví port na 9080 (defaultně je 8080).
 `sed -i "s_8080_9080_g" /opt/apache-tomcat/conf/server.xml`
 
@@ -155,15 +154,12 @@ Vytvoří se dva soubory:
 
   sed -i 's*PRG="\$0"*PRG="\$0"\nJAVA_OPTS="\$JAVA_OPTS -Djava.library.path=/opt/apache-tomcat/lib"*g' catalina.sh
 
-18. Rsatartujte Tomcat
-
-  tomcat-stop
-
-  tomcat-start
+**18. Restartujte Tomcat**
+* `tomcat-stop`
+* `tomcat-start`
 
 19. Správné nastavení tomcatu ověřte navštívením https://IP_STROJE_KDE_JE_TOMCAT:8443/ - mělo by se Vám zobrazit něco jako tento certifikát není důvěryhodný.
 
-20. Zabezpečte NCIP firewallem
-
+**20. Zabezpečte NCIP firewallem**
 Základní nastavení iptables:
 [https://gist.github.com/black23/4334e72cace83150fcb2 Příklad ke stažení]

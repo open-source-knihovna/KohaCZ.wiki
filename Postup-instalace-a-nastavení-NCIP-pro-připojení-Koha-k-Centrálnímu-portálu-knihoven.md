@@ -9,6 +9,7 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt
 `cd /opt`
+
 `git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
 
 3. Vytvořit v Koha uživatele, přes,kterého bude NCIP provádět transakce

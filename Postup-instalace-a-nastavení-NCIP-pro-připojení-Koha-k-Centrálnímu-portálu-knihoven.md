@@ -38,6 +38,7 @@ Kde vzít kódy jednotlivých oddělení ve vaší instalaci?
 `https://VASE_URL(:port)/cgi-bin/koha/admin/branches.pl`
 
 Texty musí být v Unicode, takže je nutné provést konverzi příkazem:
+
 `native2ascii toolkit.properties > toolkit.properties.temp`
 `mv toolkit.properties.temp toolkit.properties`
 

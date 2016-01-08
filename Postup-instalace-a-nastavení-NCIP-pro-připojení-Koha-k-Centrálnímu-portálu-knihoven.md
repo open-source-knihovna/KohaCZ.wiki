@@ -130,36 +130,25 @@ Vytvoří se dva soubory:
   
   wget -O /opt/apache-tomcat/conf/server.xml http://files.jkozlovsky.cz/server.xml
 
-17. Instalace APK
-
-  sudo apt-get install libssl-dev libapr1-dev
-
-  export TOMCAT_HOME='/opt/apache-tomcat
-
-  cd $TOMCAT_HOME
-
-  cd $TOMCAT_HOME/bin
-
-  tar -xf tomcat-native.tar.gz
-
-  cd tomcat-native-1.1.33-src/jni/native/
-
-  ./configure --with-apr=`which apr-1-config` --with-ssl=yes --prefix=$TOMCAT_HOME --with-java-home=/usr/lib/jvm/java-7-openjdk-amd64
-
-  make
-
-  sudo make install
-
-  cd $TOMCAT_HOME/bin
-
-  sed -i 's*PRG="\$0"*PRG="\$0"\nJAVA_OPTS="\$JAVA_OPTS -Djava.library.path=/opt/apache-tomcat/lib"*g' catalina.sh
+**17. Instalace APK**
+* `sudo apt-get install libssl-dev libapr1-dev`
+* `export TOMCAT_HOME='/opt/apache-tomcat`
+* `cd $TOMCAT_HOME`
+* `cd $TOMCAT_HOME/bin`
+* `tar -xf tomcat-native.tar.gz`
+* `cd tomcat-native-1.1.33-src/jni/native/`
+* `./configure --with-apr=`which apr-1-config` --with-ssl=yes --prefix=$TOMCAT_HOME --with-java-home=/usr/lib/jvm/java-7-openjdk-amd64`
+* `make`
+* `make install`
+* `cd $TOMCAT_HOME/bin`
+* `sed -i 's*PRG="\"*PRG="\"\nJAVA_OPTS="\$JAVA_OPTS -Djava.library.path=/opt/apache-tomcat/lib"*g' catalina.sh`
 
 **18. Restartujte Tomcat**
 * `tomcat-stop`
 * `tomcat-start`
 
-19. Správné nastavení tomcatu ověřte navštívením https://IP_STROJE_KDE_JE_TOMCAT:8443/ - mělo by se Vám zobrazit něco jako tento certifikát není důvěryhodný.
+**19. Správné nastavení tomcatu **
+Ověřte navštívením https://IP_STROJE_KDE_JE_TOMCAT:8443/ - mělo by se Vám zobrazit hláška o tom, že použitý certifikát není důvěryhodný.
 
 **20. Zabezpečte NCIP firewallem**
-Základní nastavení iptables:
-[https://gist.github.com/black23/4334e72cace83150fcb2 Příklad ke stažení]
+Příklad Základního nastavení iptables [ke stažení](https://gist.github.com/black23/4334e72cace83150fcb2)

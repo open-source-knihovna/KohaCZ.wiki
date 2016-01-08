@@ -125,10 +125,8 @@ Vytvoří se dva soubory:
   
   mkdir /opt/apache-tomcat/cert
 
-16. Konfigurace
-
-  
-  wget -O /opt/apache-tomcat/conf/server.xml http://files.jkozlovsky.cz/server.xml
+**16. Konfigurace**
+* `wget -O /opt/apache-tomcat/conf/server.xml http://files.jkozlovsky.cz/server.xml`
 
 **17. Instalace APK**
 * `sudo apt-get install libssl-dev libapr1-dev`

@@ -11,7 +11,6 @@
 |vlastní
 |Iva Havlová
 |-
-|-
 |Policejní akademie
 |1. 9. 2015
 |TinLib
@@ -35,6 +34,12 @@
 |vlastní
 |vlastní
 |PhDr. Martin Krčál
+|-
+|Knihovna Centra současného umění
+|5. 1. 2015
+|nebyl
+|vlastní
+|Karel Matějka
 |-
 |Městská knihovna Česká Třebová
 |5. 1. 2015

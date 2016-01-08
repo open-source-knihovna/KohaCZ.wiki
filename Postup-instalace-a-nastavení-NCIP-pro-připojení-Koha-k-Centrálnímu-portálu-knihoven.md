@@ -145,7 +145,7 @@ Vytvoří se dva soubory:
 * `tomcat-stop`
 * `tomcat-start`
 
-**19. Správné nastavení tomcatu **
+**19. Správné nastavení tomcatu**
 Ověřte navštívením https://IP_STROJE_KDE_JE_TOMCAT:8443/ - mělo by se Vám zobrazit hláška o tom, že použitý certifikát není důvěryhodný.
 
 **20. Zabezpečte NCIP firewallem**

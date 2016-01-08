@@ -84,7 +84,7 @@ Pokud vás zajímá proces tvorby certifikátu můžete se podívat zde:
 
 14. Jděte do /etc/ssl a vytvořte
 
-  HOME            = .
+  `HOME            = .
   RANDFILE        = $ENV::HOME/.rnd
   [ req ]
   default_bits        = 2048
@@ -107,7 +107,7 @@ Pokud vás zajímá proces tvorby certifikátu můžete se podívat zde:
   emailAddress_default        = test@example.com
   [ server_req_extensions ]
   subjectKeyIdentifier        = hash
-  basicConstraints        = CA:FALSE
+  basicConstraints        = CA:FALSE`
 
 15. Spusťte  
 

@@ -155,7 +155,9 @@ Příklad Základního nastavení iptables [ke stažení](https://gist.github.co
 V případě nejasností při instalaci nebo dotazů kontaktujte vývojový tým:
 
 michal.denar@ceska-trebova.cz
+
 kozlovsky@mzk.cz
 
 Otázky můžete klást také on-line na Gitter chatu
+
 [![Join the chat at https://gitter.im/open.source.knihovna/KohaCZ](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)

@@ -157,6 +157,6 @@ V případě nejasností při instalaci nebo dotazů kontaktujte vývojový tým
 * Michal Denár: michal.denar@ceska-trebova.cz
 * Jiří Kozlovský: kozlovsky@mzk.cz
 
-Otázky můžete klást také on-line na Gitteru
+Diskutovat můžete také on-line na našem Gitteru
 
 [![Join the chat at https://gitter.im/open.source.knihovna/KohaCZ](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)

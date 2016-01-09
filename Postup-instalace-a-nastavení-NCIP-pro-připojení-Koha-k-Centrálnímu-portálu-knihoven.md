@@ -154,8 +154,8 @@ Příklad Základního nastavení iptables [ke stažení](https://gist.github.co
 
 V případě nejasností při instalaci nebo dotazů kontaktujte vývojový tým:
 
-* michal.denar@ceska-trebova.cz
-* kozlovsky@mzk.cz
+* Michal Denár: michal.denar@ceska-trebova.cz
+* Jiří Kozlovský: kozlovsky@mzk.cz
 
 Otázky můžete klást také on-line na Gitteru
 

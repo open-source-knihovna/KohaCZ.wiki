@@ -153,7 +153,9 @@ Ověřte navštívením https://IP_STROJE_KDE_JE_TOMCAT:8443/ - mělo by se Vám
 Příklad Základního nastavení iptables [ke stažení](https://gist.github.com/black23/4334e72cace83150fcb2)
 
 V případě nejasností při instalaci nebo dotazů kontaktujte vývojový tým:
+
 michal.denar@ceska-trebova.cz
 kozlovsky@mzk.cz
 
+Otázky můžete klást také on-line na Gitter chatu
 [![Join the chat at https://gitter.im/open.source.knihovna/KohaCZ](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)

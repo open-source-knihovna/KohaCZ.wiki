@@ -1,7 +1,7 @@
 # Instalace
 Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozdíly bude funkční v dalších distribucích linuxu.
 
-## Snadná instalace s využítím Docker kontejneru
+## Snadná instalace XCNCIP2Toolkit s využítím Docker kontejneru
 1. Nainstalujte si Docker, [návod je například zde](https://docs.docker.com/installation/#installation)
 2. stáhněte si Dockerfile
 3. spusštte instalaci příkazem `./install-koha.sh`
@@ -25,7 +25,7 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
   Práva: cataloque
   Login a heslo
 
-## Samotná instalace NCIP
+## Samotná instalace XCNCIP2Toolkit
 1. Kompilace jádra xcncip2toolkit
 `cd /opt/xcncip2toolkit/core/trunk`
 

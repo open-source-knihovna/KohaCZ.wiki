@@ -12,13 +12,16 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 
 1. Stáhnout a nainstalovat závislosti `apt-get install git maven openjdk-7-jdk tomcat8`
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt `cd /opt`
+
 `git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
 
-3. Vytvořit v Koha uživatele, přes,kterého bude NCIP provádět transakce
+3. Vytvořit v Koha uživatele, přes kterého bude NCIP provádět transakce
 **TODO**
-  Typ čtenáře: API bots (BOT)
-  Práva: cataloque
-  Login a heslo
+<pre>
+Typ čtenáře: API bots (BOT)
+Práva uživatele: cataloque
+Login a heslo
+</pre>
 
 ## Samotná instalace XCNCIP2Toolkit
 1. Kompilace jádra xcncip2toolkit

@@ -3,7 +3,7 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 
 ## Snadná instalace s využítím Docker kontejneru
 1. Nainstalujte si Docker, [návod je například zde](https://docs.docker.com/installation/#installation)
-2. stáhněte si
+2. stáhněte si Dockerfile
 3. spusštte instalaci příkazem `./install-koha.sh`
 4. spusťte příkazem `./start.sh` (zastavit lze `./stop.sh`)
 5. NCIP běží na http://localhost:8080/koha-web/

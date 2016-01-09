@@ -1,4 +1,4 @@
-Na této stránce je popsáno, čím se naše verze liší od standardní verze. Cílem je aby těchto změn bylo co nejméně a byly postupně implementovány do komunitní distribuce systému.
+Na této stránce je seznam všech aktuálních změn v kódu, které jsme provedli oproti oficiální verzi Koha. Naším cílem je, aby těchto změn bylo co nejméně. Postupně se snažíme o jejich implementaci do komunitní distribuce systému. Kód pak prochází připomínkováním od dalších vývojářů a nakonec je i testován na kvalitu (QA). Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním repozitáři, aby bylo možné je využívat i v mezidobí, než se dostanou do oficiální verze.
 
 |Popis změny|Bug v Bugzilla|Commit|Stav|
 |-----|---|------|----|

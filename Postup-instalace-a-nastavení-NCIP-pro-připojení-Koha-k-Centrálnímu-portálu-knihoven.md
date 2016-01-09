@@ -11,10 +11,9 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 ## "Ruční" instalace bez Dockeru, prerekvizity
 
 1. Stáhnout a nainstalovat závislosti `apt-get install git maven openjdk-7-jdk tomcat8`
-2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt `cd /opt`
-
-`git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
-
+2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt 
+* `cd /opt`
+* `git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
 3. Vytvořit v Koha uživatele, přes kterého bude NCIP provádět transakce
 **TODO**
 <pre>

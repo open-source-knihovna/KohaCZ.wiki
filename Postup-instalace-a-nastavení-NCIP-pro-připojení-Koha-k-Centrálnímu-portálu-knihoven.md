@@ -6,7 +6,7 @@ Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozd
 2. stáhněte si Dockerfile
 3. spusštte instalaci příkazem `./install-koha.sh`
 4. spusťte příkazem `./start.sh` (zastavit lze `./stop.sh`)
-5. NCIP běží na http://localhost:8080/koha-web/
+5. Rozhraní XCNCIP2Toolkit běží na http://localhost:8080/koha-web/
 
 ## "Ruční" instalace bez Dockeru, prerekvizity
 

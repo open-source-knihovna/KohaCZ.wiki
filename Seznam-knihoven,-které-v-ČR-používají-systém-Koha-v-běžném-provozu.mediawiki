@@ -13,56 +13,63 @@
 |vlastní
 |Mgr. Iva Havlová
 |-
+|09.
 |Městská knihovna Jablonec nad Nisou
 |1. 11. 2015
 |Clavius SQL
 |eReading
 |Mgr. Zbyněk Duda
 |-
+|08.
 |Policejní akademie
 |1. 9. 2015
 |TinLib
 |vlastní
 |Mgr. Barbora Lichancová
 |-
+|07.
 |Městská knihovna Frenštát pod Radhoštěm
 |1. 9. 2015
 |Clavius
 |eReading
 |Ing. Edita Golová
 |-
+|06.
 |Městská knihovna Litvínov
 |1. 6. 2015
 |Clavius SQL
 |R-Bit Technology
 |Mgr. Marcela Gűttnerová
 |-
+|05.
 |Městská knihovna Ústí nad Orlicí
 |1. 5. 2015
 |Clavius SQL
 |vlastní
 |PhDr. Jana Kalousková
 |-
+|04.
 |Knihovna na Křižovatce (KISK)
 |5. 1. 2015
 |vlastní
 |vlastní
 |PhDr. Martin Krčál
 |-
+|03.
 |Knihovna Centra současného umění
 |5. 1. 2015
 |nebyl
 |vlastní
 |Karel Matějka
 |-
-|2.
+|02.
 |Obecní knihovna Včelná
 |5. 1. 2015
 |?
 |vlastní
 |David Petr
 |-
-|1.
+|01.
 |Městská knihovna Česká Třebová
 |5. 1. 2015
 |Clavius SQL

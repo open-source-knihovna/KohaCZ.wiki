@@ -1,4 +1,5 @@
 {|
+!Pořadí
 !Název knihovny
 !Od kdy používá systém Koha
 !Předchozí systém
@@ -53,12 +54,14 @@
 |vlastní
 |Karel Matějka
 |-
+|2.
 |Obecní knihovna Včelná
 |5. 1. 2015
 |?
 |vlastní
 |David Petr
 |-
+|1.
 |Městská knihovna Česká Třebová
 |5. 1. 2015
 |Clavius SQL

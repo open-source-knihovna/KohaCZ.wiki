@@ -2,7 +2,7 @@
 !Název knihovny
 !Od kdy používá systém Koha
 !Předchozí systém
-!Způsob zprávy
+!Způsob správy
 !Reference podá
 |-
 |Městská knihovna Kostelec nad Orlicí

@@ -5,7 +5,7 @@
 !Způsob zprávy
 !Reference podá
 |-
-|!Městská knihovna Kostelec nad Orlicí
+|Městská knihovna Kostelec nad Orlicí
 |1. 1. 2016
 |Clavius SQL
 |vlastní

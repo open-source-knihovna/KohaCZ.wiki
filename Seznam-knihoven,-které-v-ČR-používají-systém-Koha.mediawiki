@@ -17,6 +17,12 @@
 |vlastní
 |Mgr. Barbora Lichancová
 |-
+|Městská knihovna Frenštát pod Radhoštěm
+|1. 9. 2015
+|Clavius
+|eReading
+|Ing. Edita Golová
+|-
 |Městská knihovna Litvínov
 |1. 6. 2015
 |Clavius SQL

@@ -32,7 +32,7 @@
 |Městská knihovna Litvínov
 |1. 6. 2015
 |Clavius SQL
-|R-Bit Technology, s.r.o.
+|R-Bit Technology
 |Mgr. Marcela Gűttnerová
 |-
 |Městská knihovna Ústí nad Orlicí

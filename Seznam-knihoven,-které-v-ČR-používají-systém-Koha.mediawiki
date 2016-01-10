@@ -11,6 +11,12 @@
 |vlastní
 |Mgr. Iva Havlová
 |-
+|Městská knihovna Jablonec
+|1. 11. 2015
+|Clavius SQL
+|eReading
+|Mgr. Zbyněk Duda
+|-
 |Policejní akademie
 |1. 9. 2015
 |TinLib

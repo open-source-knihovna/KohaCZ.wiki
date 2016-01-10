@@ -67,4 +67,4 @@
 |}
 Poslední aktualizace 10. ledna 2016
 
-Pokud chcete, aby i vaše knihovna byla na tomto seznamu pošlete základní informace o instalaci e-mailem na info@knihovni-system-koha.cz. Pokud máte účet na Github, můžete záznam přidat svépomocí.
+Pokud chcete, aby i vaše knihovna byla na tomto seznamu, pošlete nám základní informace o instalaci e-mailem na info@knihovni-system-koha.cz. Pokud máte účet na Github, můžete záznam přidat svépomocí.

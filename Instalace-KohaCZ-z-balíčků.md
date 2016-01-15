@@ -1,4 +1,5 @@
 Instalace z balíčkoů je jednoduchá. Nejprve si stáhněte klíč:
+
 `wget -q -O- http://debian.knihovni-system-koha.cz/kohacz.asc | sudo apt-key add -`
 
 a přidejte si náš repozitář do zdrojů

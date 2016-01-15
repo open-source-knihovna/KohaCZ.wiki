@@ -2,7 +2,8 @@
 Instalace z balíčků je jednoduchá. Aktuálně jsou k dispozici balíčky pro architektury:
 * amd64
 * i386
-Využít je můžeze jak pro Debian Jessie, tak pro Ubuntu a z něj odvozené distribuce.
+
+Využít je můžete v operačních systémech Debian Jessie, tak v Ubuntu a z něj odvozených distribucích (Xubuntu, Linaro atd.)
 
 ### Zprovoznění instalace z balíčků na vašem serveru
 Nejprve si stáhněte klíč:

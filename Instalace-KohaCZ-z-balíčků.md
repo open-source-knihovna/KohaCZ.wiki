@@ -2,12 +2,16 @@ Instalace z balíčkoů je jednoduchá. Nejprve si stáhněte klíč:
 
 `wget -q -O- http://debian.knihovni-system-koha.cz/kohacz.asc | sudo apt-key add -`
 
-a přidejte si náš repozitář do zdrojů
 
+Dále si přidejte si náš repozitář do zdrojů
+
+pro amd64
 `echo 'deb http://debian.knihovni-system-koha.cz jessie main' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
 pro i386 (procesory na architektuře AMD Cortex)
+
 `echo 'deb http://debian.knihovni-system-koha.cz dists/jessie/main/binary-i386/' | sudo tee /etc/apt/sources.list.d/kohacz.list`
+
 obnovte seznam balíčků
 `apt-get update`
 

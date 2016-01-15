@@ -23,7 +23,7 @@ pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez z�
 **obnovte seznam balíčků**
 `apt-get update`
 
-**naistalujte Kohu**
+**nainstalujte Kohu**
 `apt-get install koha-common`
 
 **nebo ji aktualizujte na poslední verzi**

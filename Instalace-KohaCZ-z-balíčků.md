@@ -1,4 +1,11 @@
-Instalace z balíčkoů je jednoduchá. Nejprve si stáhněte klíč:
+### Obecně o balíčcích
+Instalace z balíčků je jednoduchá. Aktuálně jsou k dispozici balíčky pro architektury:
+* amd64
+* i386
+Využít je můžeze jak pro Debian Jessie, tak pro Ubuntu a z něj odvozené distribuce.
+
+### Zprovoznění instalace z balíčků na vašem serveru
+Nejprve si stáhněte klíč:
 
 `wget -q -O- http://debian.knihovni-system-koha.cz/kohacz.asc | sudo apt-key add -`
 
@@ -20,10 +27,6 @@ a naistalujte Kohu
 nebo ji aktualizujte na poslední verzi
 `apt-get upgrade koha-common`
 
-Balíčky jsou aktuálně dostupné pro architektury:
-* amd64
-* i386
-
-Služba je v testovacím režimu a nedoporučujeme zatím využití baláíčků v produkčních prostředích.
+Služba je v testovacím režimu a nedoporučujeme zatím využití balíčků v produkčních prostředích.
 
 

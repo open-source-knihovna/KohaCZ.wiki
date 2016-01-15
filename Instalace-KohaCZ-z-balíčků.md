@@ -12,11 +12,11 @@ Využít je můžete v operačních systémech Debian Jessie nebo Ubuntu a z ně
 
 **Dále si přidejte si náš repozitář do zdrojů**
 
-pro amd64
+pro amd64 a i386
 
 `echo 'deb http://debian.knihovni-system-koha.cz jessie main' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
-pro i386 (procesory na architektuře AMD Cortex)
+pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez záruky): 
 
 `echo 'deb http://debian.knihovni-system-koha.cz dists/jessie/main/binary-i386/' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 

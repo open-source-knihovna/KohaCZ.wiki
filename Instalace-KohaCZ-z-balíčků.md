@@ -23,7 +23,7 @@ pro i386 (procesory na architektuře AMD Cortex)
 **obnovte seznam balíčků**
 `apt-get update`
 
-**a naistalujte Kohu**
+**naistalujte Kohu**
 `apt-get install koha-common`
 
 **nebo ji aktualizujte na poslední verzi**

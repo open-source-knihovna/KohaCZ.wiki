@@ -12,4 +12,9 @@ Budete požádání o heslo, získáte ho od podpory firmy Cosmotron, která ban
 
 Poté zmáčkněte `CTRL + A` a pak jen `D` .. takto se odpojíte od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje. 
 
-Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ a můžete jej nadefinovat v intranetu Koha pod "New Z39.50/ZRU Update Server"
+Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
+
+Dále je nutné nastavit adresu serveru pro posílání záznamů. To docílíte v intranetu Koha s sekci Administrace/Další parametru/Z39.50/SRU servery, volba "Nový Z39.50/ZRU Update Server".
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |

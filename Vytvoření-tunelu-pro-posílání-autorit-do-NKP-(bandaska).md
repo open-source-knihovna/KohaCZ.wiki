@@ -18,4 +18,4 @@ Dále je nutné nastavit adresu serveru pro posílání záznamů. To docílíte
 
 | Adresa serveru |port |název báze |
 | ------------- | ----|------------- |
-| Content Cell  | |Content Cell  |
+| aleph.nkp.cz  | 9991 |AUT-UTF  |

@@ -12,4 +12,6 @@ Až se Vás to zeptá na heslo, tak zadejte:
 
 `BN326/*-`
 
-Poté zmáčkněte `CTRL + A` a pak jen `D` .. takto se odpojíte od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje.
+Poté zmáčkněte `CTRL + A` a pak jen `D` .. takto se odpojíte od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje. 
+
+Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ a můžete jej nadefinovat v intranetu Koha pod "New Z39.50/ZRU Update Server"

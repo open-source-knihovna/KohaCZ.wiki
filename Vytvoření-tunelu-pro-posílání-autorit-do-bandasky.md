@@ -8,9 +8,7 @@ Vytvořte tunel do bandasky pomocí ssh na portu 8888:
 
 `screen ssh -p 57779 -L 8888:vega.nkp.cz:7777 bandaska@vega.nkp.cz`
 
-Až se Vás to zeptá na heslo, tak zadejte:
-
-`BN326/*-`
+Pokud se Vás to zeptá na heslo, získáte ho od podpory Cosmotronu.
 
 Poté zmáčkněte `CTRL + A` a pak jen `D` .. takto se odpojíte od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje. 
 

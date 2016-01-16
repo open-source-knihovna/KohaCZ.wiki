@@ -1,3 +1,5 @@
+Funkcionalita nutná pro zasílání záznamů zatím není součástí oficiáního balíčku, úprava zatím prochází schvalovacím procesem a testováním. Pokud chcete tuto funkci používat musíte použít balíčak vytvořený z repozitáře KohaCZ.
+
 ### Prerekvizity
 
 Nainstalujte si na server `screen`, což umožní snadnou správu procesů na pozadí spuštěných z terminálu:

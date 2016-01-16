@@ -1,4 +1,4 @@
-### ## Návod pro Debian
+### Návod pro Debian
 
 Nainstalujte si na server `screen`, což umožní snadnou správu procesů na pozadí spuštěných z terminálu:
 

@@ -15,6 +15,7 @@ Poté zmáčkněte `CTRL + A` a pak jen `D` .. takto se odpojíte od procesu zal
 Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
 
 Dále je nutné nastavit adresu serveru pro posílání záznamů. To docílíte v intranetu Koha s sekci Administrace/Další parametru/Z39.50/SRU servery, volba "Nový Z39.50/ZRU Update Server".
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |

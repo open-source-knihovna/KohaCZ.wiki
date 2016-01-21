@@ -15,7 +15,7 @@ Vytvořte nového čtenáře a pojmenujte ho nápadně, aby nedošlo k záměně
  
 X catalogue **Je nutné pro všechny knihovníky** Umožňit přístup do intranetu a katalogu knihovny
 
-Uchovejte ID tohto speciálního čtenáře a jeho přístupové heslo. Bude je potřebovat při nastavení NCIP.
+Uchovejte ID tohoto speciálního čtenáře a jeho přístupové heslo. Údaje budete potřebovat při nastavení NCIP.
 
 ## Instalace ve virtualizovaném Docker prostředí
 1. nainstalujte si Docker [návod](https://docs.docker.com/installation/#installation)

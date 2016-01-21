@@ -1,6 +1,8 @@
 Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozdíly bude funkční v dalších distribucích linuxu.
 
+## Jak na to?
 V podstatě máte dvě jednoduché možnosti rychlé instalace:
+
 1. Za pomocí virtualizovaného prostředí Docker a připraveného buildu
 2. Za pomocí BASH skriptu přímo do OS, ve kterém skript spustíte
 
@@ -8,10 +10,10 @@ V podstatě máte dvě jednoduché možnosti rychlé instalace:
 1. nainstalujte si Docker [návod](https://docs.docker.com/installation/#installation)
 2. stáhněte si obsah [obsah tohoto adresáře](https://github.com/eXtensibleCatalog/xcncip2toolkit/tree/master/dockerfile) na stroj, kde chcete NCIP provozovat (to lze snadno provést pomocí příkazu `git pull https://github.com/eXtensibleCatalog/xcncip2toolkit.git`, čímz stáhnete celý projekt a pak stačí vejít do dockerfile adresáře)
 3. spusťte Docker instalaci příkazem `./install-koha.sh` a vyplňte pole, na která se Vás instalace zeptá
-4. jakmile nespatříte žádný ERROR, pak spusťte Docker kontejner příkazem `./start.sh` (zastavit lze `./stop.sh`)
+4. jakmile nespatříte žádný ERROR, pak spusťte Docker kontejner příkazem `./start.sh` (zastavit lze `./stop.sh`) pakliže nějaký ERROR spatříte, obraťte se na `mail@jkozlovsky.cz` nebo zde založte issue
 5. rozhraní XCNCIP2Toolkit běží na http://localhost:8080/koha-web/
 
-## "Ruční" instalace bez Dockeru, prerekvizity
+## "Ruční" instalace bez Dockeru či BASH skriptu
 
 1. Stáhnout a nainstalovat závislosti `apt-get install git maven openjdk-7-jdk tomcat8`
 2. Naklonovat xcncip2toolkit z Gitu do adresáře /opt 
@@ -25,22 +27,40 @@ Práva uživatele: cataloque
 Login a heslo
 </pre>
 
-## Samotná instalace XCNCIP2Toolkit
-1. Kompilace jádra xcncip2toolkit
+4. Kompilace jádra xcncip2toolkit
 `cd /opt/xcncip2toolkit/core/trunk`
 
-Tento příkaz stáhne závislosti a skončí chybou: (to je očekávané chování)
+Tento příkaz stáhne závislosti a skončí chybou: (to je bohužel očekávané chování převzaté od organizace eXtensibleCatalog spravující NCIP protokol a jeho xcncip2toolkit implementaci)
 `mvn install`
 
-Tento příkaz už chybou neskončí:
+Tento příkaz už chybou neskončí (pokud ano, tak jen u projektu example a initiator, což Vás v podstatě nemusí zajímat a můžete předpokládat kompilaci za zdařilou):
 `mvn install -Dmaven.test.skip`
 
-2. Nastavení Koha connectoru pro xcncip2toolkit
+5. Nastavení Koha connectoru pro xcncip2toolkit
 `cd /opt/xcncip2toolkit/connectors/koha/3.xx/trunk/web/src/main/resources/`
 `cp toolkit.properties.example toolkit.properties`
 
 Nastavte takto: 
-**TODO**
+<pre>
+# Koha Configuration
+AgencyUnstructuredAddress=**Adresa Vaši knihovny**
+AgencyTranslatedName=**Český název Vaši knihovny**
+AgencyId=**SIGLA Vaši knihovny**
+
+# Set this link to your client's registration site
+UserRegistrationLink=**URL pro online registraci do Vaši knihovny** (ponechte prázdné pokud takovou službu nemáte)
+
+# OPACServer must be in format without backslash at the end & does have to include either https:// or http://
+IntranetServer=**URL Vašeho intranetu včetně specifikace zda se jedná o http či https!**
+IntranetPort=**port, na kterém běží Váš intranet**
+
+AdminName=**uživatelské jméno NCIP bota**
+AdminPass=**heslo NCIP bota**
+
+# Time in hours needed to transfer item after being requested from specific branch (format is: "BranchCode:Hours, BranchCode:Hours")
+TransferBranchTime=**Mapování Vašich oddělení a doby, která je průměrně nutná k přichystání výpůjčky při žádosti o výpůjčku v tomto oddělení v hodinách**
+Příklad: DOSP:1, SPBE:48, P:24
+</pre>
 
 Kde vzít kódy jednotlivých oddělení ve vaší instalaci?
 `https://VASE_URL(:port)/cgi-bin/koha/admin/branches.pl`

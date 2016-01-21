@@ -100,12 +100,12 @@ Tento příkaz nesmí skončit chybou:
 
   Pro začátek stačí Kliknout na LookupAgency a potvrdit poslání .. pokud se ve spodním okně objeví adresa a české jméno knihovny, které jste definovali v nastavení, pak je vše OK a můžete adresu svého xcncip2toolkitu poslat na otestování vývojovému a testovacímu týmu CPK na `ncip@mzk.cz`
 
-Doporučujeme pokračovat na stránce [zabezpečení NCIP toolkitu]
+Doporučujeme pokračovat na stránce [zabezpečení NCIP toolkitu](https://github.com/open-source-knihovna/KohaCZ/wiki/Zabezpe%C4%8Den%C3%AD-NCIP-toolkitu)
 
 V případě nejasností při instalaci nebo dotazů kontaktujte vývojový tým:
 
 * Michal Denár: michal.denar@ceska-trebova.cz
-* Jiří Kozlovský: kozlovsky@mzk.cz
+* Jiří Kozlovský: mail@jkozlovsky.cz
 
 Diskutovat můžete také on-line na našem Gitteru
 

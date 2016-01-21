@@ -15,6 +15,15 @@ Třetí, relativně pomalou metodou je instalace krok za krokem, což Vám umož
 4. jakmile nespatříte žádný ERROR, pak spusťte Docker kontejner příkazem `./start.sh` (zastavit lze `./stop.sh`) pakliže nějaký ERROR spatříte, obraťte se na `mail@jkozlovsky.cz` nebo zde založte issue
 5. rozhraní XCNCIP2Toolkit běží na http://localhost:8080/koha-web/
 
+## Instalace BASH skriptem
+1. stáhněte si [tento soubor](https://github.com/open-source-knihovna/KohaCZ/tree/master/xcncip2toolkit-install.sh) a spusťte jej:
+
+`curl -Ls https://github.com/open-source-knihovna/KohaCZ/tree/master/xcncip2toolkit-install.sh | bash`
+
+2. vyplňte potřebné údaje a případně řeště vzniklé problémy jako může být například již obsazený port (zvolte jiný), nedostatek místa na úložišti (cca 3GB !) atd ..
+
+3. až skript dokončí svou práci, navštivte URL, kterou Vám nabídne v konzoli pro ověření funkčnosti
+
 ## "Ruční" instalace bez Dockeru či BASH skriptu
 
 1. Stáhnout a nainstalovat závislosti `apt-get install git maven openjdk-7-jdk tomcat8`
@@ -22,11 +31,11 @@ Třetí, relativně pomalou metodou je instalace krok za krokem, což Vám umož
 * `cd /opt`
 * `git clone https://github.com/eXtensibleCatalog/xcncip2toolkit.git`
 3. Vytvořit v Koha uživatele, přes kterého bude NCIP provádět transakce
-**TODO**
+
 <pre>
 Typ čtenáře: API bots (BOT)
 Práva uživatele: cataloque
-Login a heslo
+Login a heslo dle libosti a poznačit na později ..
 </pre>
 
 4. Kompilace jádra xcncip2toolkit
@@ -67,7 +76,7 @@ Příklad: DOSP:1, SPBE:48, P:24
 Kde vzít kódy jednotlivých oddělení ve vaší instalaci?
 `https://VASE_URL(:port)/cgi-bin/koha/admin/branches.pl`
 
-Texty musí být v Unicode, takže je vhodné za účelem zachování české diakritiky v nastavení právě vytvořený konfigurační soubor toolkit.properties na něj převést těmito dvěma příkazy:
+Texty musí být v Unicode, takže je vhodné za účelem zachování české diakritiky v nastavení právě vytvořený konfigurační soubor toolkit.properties do tohoto formátu převést těmito dvěma příkazy:
 
 `native2ascii toolkit.properties > toolkit.properties.temp`
 `mv toolkit.properties.temp toolkit.properties`

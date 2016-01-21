@@ -29,7 +29,7 @@ Uchovejte ID tohoto speciálního čtenáře a jeho přístupové heslo. Údaje 
 ## Instalace BASH skriptem
 1. stáhněte si [tento soubor](https://github.com/open-source-knihovna/KohaCZ/tree/master/xcncip2toolkit-install.sh) a spusťte jej:
 
-`curl -Ls https://github.com/open-source-knihovna/KohaCZ/tree/master/xcncip2toolkit-install.sh | bash`
+`cd /tmp && wget -Nq https://github.com/open-source-knihovna/KohaCZ/raw/master/xcncip2toolkit-install.sh && bash xcncip2toolkit-install.sh`
 
 2. vyplňte potřebné údaje a případně řeště vzniklé problémy jako může být například již obsazený port (zvolte jiný), nedostatek místa na úložišti (cca 3GB !) atd ..
 

@@ -1,11 +1,10 @@
-# Instalace
 Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozdíly bude funkční v dalších distribucích linuxu.
 
-## Snadná instalace XCNCIP2Toolkit s využítím Docker kontejneru
-1. nainstalujte si Docker, [návod je například zde](https://docs.docker.com/installation/#installation)
-2. stáhněte si obsah [obsah tohoto adresáře](https://github.com/eXtensibleCatalog/xcncip2toolkit/tree/master/dockerfile) na stroj, kde chcete NCIP provozovat.
-3. spusštte instalaci příkazem `./install-koha.sh`
-4. spusťte příkazem `./start.sh` (zastavit lze `./stop.sh`)
+## Instalace ve virtualizovaném Docker prostředí
+1. nainstalujte si Docker [návod](https://docs.docker.com/installation/#installation)
+2. stáhněte si obsah [obsah tohoto adresáře](https://github.com/eXtensibleCatalog/xcncip2toolkit/tree/master/dockerfile) na stroj, kde chcete NCIP provozovat (to lze snadno provést pomocí příkazu `git pull https://github.com/eXtensibleCatalog/xcncip2toolkit.git`, čímz stáhnete celý projekt a pak stačí vejít do dockerfile adresáře)
+3. spusťte Docker instalaci příkazem `./install-koha.sh` a vyplňte pole, na která se Vás instalace zeptá
+4. jakmile nespatříte žádný ERROR, pak spusťte Docker kontejner příkazem `./start.sh` (zastavit lze `./stop.sh`)
 5. rozhraní XCNCIP2Toolkit běží na http://localhost:8080/koha-web/
 
 ## "Ruční" instalace bez Dockeru, prerekvizity

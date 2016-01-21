@@ -11,8 +11,9 @@ Třetí, relativně pomalou metodou je instalace krok za krokem, což Vám umož
 ## Nastavení v systému Koha
 
 Vytvořte si speciální kategorii, která bude využívána jen pro transakce přes API, pojmenujte ji například API_bots.
-Vytvořte nového čtenáře a pojmenujte ho nápadně, aby nedošlo k záměně. Dále přejděte k nastavení oprávnění a povolte přístup dp intranetu.
- 
+Vytvořte nového čtenáře a pojmenujte ho nápadně, aby nedošlo k záměně. Dále přejděte k nastavení oprávnění a povolte přístup do intranetu.
+
+Zaškrtněte: 
 X catalogue **Je nutné pro všechny knihovníky** Umožňit přístup do intranetu a katalogu knihovny
 
 Uchovejte ID tohoto speciálního čtenáře a jeho přístupové heslo. Údaje budete potřebovat při nastavení NCIP.

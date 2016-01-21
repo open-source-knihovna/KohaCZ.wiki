@@ -1,5 +1,9 @@
 Poznámka: níže opsaný postup funguje v systému Debian, ale s mírnými rozdíly bude funkční v dalších distribucích linuxu.
 
+V podstatě máte dvě jednoduché možnosti rychlé instalace:
+1. Za pomocí virtualizovaného prostředí Docker a připraveného buildu
+2. Za pomocí BASH skriptu přímo do OS, ve kterém skript spustíte
+
 ## Instalace ve virtualizovaném Docker prostředí
 1. nainstalujte si Docker [návod](https://docs.docker.com/installation/#installation)
 2. stáhněte si obsah [obsah tohoto adresáře](https://github.com/eXtensibleCatalog/xcncip2toolkit/tree/master/dockerfile) na stroj, kde chcete NCIP provozovat (to lze snadno provést pomocí příkazu `git pull https://github.com/eXtensibleCatalog/xcncip2toolkit.git`, čímz stáhnete celý projekt a pak stačí vejít do dockerfile adresáře)

@@ -8,6 +8,15 @@ V podstatě máte dvě jednoduché možnosti rychlé instalace:
 
 Třetí, relativně pomalou metodou je instalace krok za krokem, což Vám umožní nahlédnout a pochopit postupy instalace a mít větší kontrolu nad tím, co vše do svého systému instalujete. Tato metoda je rozepsána nejníže.
 
+## Nastavení v systému Koha
+
+Vytvořte si speciální kategorii, která bude využívána jen pro transakce přes API, pojmenujte ji například API_bots.
+Vytvořte nového čtenáře a pojmenujte ho nápadně, aby nedošlo k záměně. Dále přejděte k nastavení oprávnění a povolte přístup dp intranetu.
+ 
+X catalogue **Je nutné pro všechny knihovníky** Umožňit přístup do intranetu a katalogu knihovny
+
+Uchovejte ID tohto speciálního čtenáře a jeho přístupové heslo. Bude je potřebovat při nastavení NCIP.
+
 ## Instalace ve virtualizovaném Docker prostředí
 1. nainstalujte si Docker [návod](https://docs.docker.com/installation/#installation)
 2. stáhněte si obsah [obsah tohoto adresáře](https://github.com/eXtensibleCatalog/xcncip2toolkit/tree/master/dockerfile) na stroj, kde chcete NCIP provozovat (to lze snadno provést pomocí příkazu `git pull https://github.com/eXtensibleCatalog/xcncip2toolkit.git`, čímz stáhnete celý projekt a pak stačí vejít do dockerfile adresáře)
@@ -23,6 +32,7 @@ Třetí, relativně pomalou metodou je instalace krok za krokem, což Vám umož
 2. vyplňte potřebné údaje a případně řeště vzniklé problémy jako může být například již obsazený port (zvolte jiný), nedostatek místa na úložišti (cca 3GB !) atd ..
 
 3. až skript dokončí svou práci, navštivte URL, kterou Vám nabídne v konzoli pro ověření funkčnosti
+
 
 ## "Ruční" instalace bez Dockeru či BASH skriptu
 

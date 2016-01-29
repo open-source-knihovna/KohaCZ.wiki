@@ -70,19 +70,19 @@
 |Karel Matějka
 |-
 |02.
-|Obecní knihovna Včelná
-|5. 1. 2015
-|?
-|vlastní
-|David Petr
-|-
-|01.
 |Městská knihovna Česká Třebová
 |5. 1. 2015
 |Clavius SQL
 |vlastní
 |Mgr. Gabriela Boháčková
+|-
+|01.
+|Obecní knihovna Včelná
+|5. 1. 2015
+|?
+|vlastní
+|David Petr
 |}
-Poslední aktualizace 10. ledna 2016
+Poslední aktualizace 29. ledna 2016
 
 Pokud chcete, aby i vaše knihovna byla na tomto seznamu, pošlete nám základní informace o instalaci e-mailem na info@knihovni-system-koha.cz. Pokud máte účet na Github, můžete záznam přidat svépomocí.

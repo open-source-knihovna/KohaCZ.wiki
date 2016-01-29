@@ -3,7 +3,7 @@
 !Název knihovny
 !Od kdy používá systém Koha
 !Předchozí systém
-!Způsob správy vlastní/firma)
+!Způsob správy (vlastní/firma)
 !Reference podá
 |-
 |11.

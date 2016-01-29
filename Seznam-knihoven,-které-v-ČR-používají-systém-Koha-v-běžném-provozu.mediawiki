@@ -10,7 +10,7 @@
 |Městská knihovna Polička
 |28. 1. 2016
 |Clavius
-|TeamLibrary
+|firma: TeamLibrary
 |Mgr. Jan Jukl
 |-
 |10.
@@ -45,7 +45,7 @@
 |Městská knihovna Litvínov
 |1. 6. 2015
 |Clavius SQL
-|R-Bit Technology
+|firma: R-Bit Technology
 |Mgr. Marcela Gűttnerová
 |-
 |05.

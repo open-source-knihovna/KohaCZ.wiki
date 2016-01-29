@@ -24,7 +24,7 @@
 |Městská knihovna Jablonec nad Nisou
 |1. 11. 2015
 |Clavius SQL
-|eReading
+|Firma: eReading
 |Mgr. Zbyněk Duda
 |-
 |08.
@@ -38,7 +38,7 @@
 |Městská knihovna Frenštát pod Radhoštěm
 |1. 9. 2015
 |Clavius
-|eReading
+|Firma: eReading
 |Ing. Edita Golová
 |-
 |06.

@@ -6,6 +6,13 @@
 !Způsob správy
 !Reference podá
 |-
+|11.
+|Městská knihovna Polička
+|28. 1. 2016
+|Clavius SQL
+|TeamLibrary
+|Mgr. Jan Jukl
+|-
 |10.
 |Městská knihovna Kostelec nad Orlicí
 |1. 1. 2016

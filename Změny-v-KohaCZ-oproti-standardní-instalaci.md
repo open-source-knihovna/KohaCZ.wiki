@@ -10,7 +10,6 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Možnost csv profilů při exportu z akvizice|[8612](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8612)||Potřebuje rebasovat|
 |Zobrazovat národní id autority v hledání autorit|není založen bug|[021f15e](https://github.com/open-source-knihovna/KohaCZ/commit/021f15e20639d79aa08da8d634670e970032c9ad)|podpole $7 je CZ specialita, změna pravděpodobně nemá šanci projít QA|
 |Zobrazovat pole 678 v hledání autorit|není založen bug|[aad4ab4](https://github.com/open-source-knihovna/KohaCZ/commit/aad4ab4496e7d2d8bd224150ee5711136185c3de)|podpole $7 je CZ specialita, změna pravděpodobně nemá šanci projít QA|
-|Reset hesla|[8753](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8753)||Potřebuje otestovat a podepsat|
 |Podpůrné služby pro NCIP|[13930](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=13930)|[76f0fe5](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|Potřebuje otestovat a podepsat|
 |Odpisy s úbytkovým číslem|[14594](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14594)|[76f0e53](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|NEW|
 |Možnost exportovat podle času změny, nejen podle data|není založen bug|[c147af3](https://github.com/open-source-knihovna/KohaCZ/commit/c147af321cf8f363a32fc79a9cef6ccbfba45293)||

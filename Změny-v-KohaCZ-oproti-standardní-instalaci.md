@@ -13,4 +13,5 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Podpůrné služby pro NCIP|[13930](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=13930)|[76f0fe5](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|Potřebuje otestovat a podepsat|
 |Odpisy s úbytkovým číslem|[14594](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14594)|[76f0e53](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|NEW|
 |Možnost exportovat podle času změny, nejen podle data|není založen bug|[c147af3](https://github.com/open-source-knihovna/KohaCZ/commit/c147af321cf8f363a32fc79a9cef6ccbfba45293)||
-Stav: leden 2016
+|Aktualizace národních autorit||||
+Stav: únor 2016

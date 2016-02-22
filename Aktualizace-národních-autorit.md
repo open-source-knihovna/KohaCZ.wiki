@@ -2,7 +2,7 @@
 V balíčku je připraveno vše potřebné, je třeba jenom nadefinovat Z39.50 server:
 Koha -> Administrace -> Z39.50/SRU servery -> Nový Z39.50 Server pro Update
 ![Nastavení serveru](https://lh3.googleusercontent.com/zZmzPLX_DnsqSvgT-qTCQazO34wNUcO3oWZzythkZpvuA-pUw8z6WGLrHPQ-2zOiwtl7pzVfAXQMV5o0cbnjTAme6AnOgsluQHboVvVwtAoLCUGdpzSH0aKgog4QtctOz16_c_VEzjcozXNgdU5QXTaYL7eAO4RqEGiCisCkg932h7IpATbnvjP7jdzcaBxIYX14GcamBjN2JpgXHZXQjmiEwpgF5cay1lPATP6W8sveSlnQZnXcGjpFTi0VKcGeopgBEHk2RA0VIPhrEstLxkeBHHqsRqzypb2O6F03G7ak5RQyjrnQRtJC36v7KyPtyf07X6H0TxuzGiXsz4cK4lhbHsD5XemT6P9lKli9DJ3aQpQQ8pOrAI-_9rqrtzDcIO4AdT0KTR8OyvobEJit_XewE65ntFlcjnSitj6WaDL6TCJCyxQ0kAy7eBcUh2di-x1d8pgDo7WCiOeeeZLYQJb0922Z7ytPhXWPv2Oxq3cUYZ9X95boyfpeNuS5m4szMg3qRz9XyXykgOsjOw3bdGeQqThbAzPX4pIsil8POyC-IYu6DySejxo6YhjhW7RAv326=w816-h953-no)
+Nezapomeňte doplnit Vaše heslo (a správné přihlašovací jméno) do bandasky!
 
 
-
-Použití
+Pou# žití

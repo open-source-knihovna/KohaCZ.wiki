@@ -5,4 +5,4 @@ Koha -> Administrace -> Z39.50/SRU servery -> Nový Z39.50 Server pro Update
 Nezapomeňte doplnit Vaše heslo (a správné přihlašovací jméno) do bandasky!
 
 
-Pou# žití
+# Použití

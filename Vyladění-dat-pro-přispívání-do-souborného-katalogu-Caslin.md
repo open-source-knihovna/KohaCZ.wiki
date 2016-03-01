@@ -9,10 +9,10 @@ V tomto [commitu](https://github.com/open-source-knihovna/KohaCZ/commit/91667a6d
 Tato úprava bude k dispozici od verze balíčku **3.22.04kohacz2**.
 
 # Nastavení katalogizačního modulu pro bezproblémovou a "blbuvzdornou" katalogizaci
-## Výchozí hodnota pole 910$a by měla být sigla vaší knihovny
+* **Výchozí hodnota pole 910$a by měla být sigla vaší knihovny**
 
 # Vyhledání a oprava chybných katalogizačních dat
-## Pole 910a musí obsahovat správnou siglu
+* **Pole 910a musí obsahovat správnou siglu**
 filtr je možné vytvořit jako SQL výstup:
 
     SELECT 

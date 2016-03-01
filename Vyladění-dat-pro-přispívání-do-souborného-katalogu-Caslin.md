@@ -8,11 +8,12 @@ V tomto commitu 91667a6d8716f9e4a155e0c90db51cb6af35d99d byla přidáná základ
 Tato úprava bude k dispozici od verze balíčku 3.22.04.
 
 # Nastavení katalogizačního modulu pro bezproblémovou a "blbuvzdornou katalogizaci"
-1. Výchozí hodnota pole 910$a by měla být sigla vaší knihovny
+## Výchozí hodnota pole 910$a by měla být sigla vaší knihovny
 
 # Vyhledání a oprava chybných katalogizačních dat
-1. Pole 910a musí obsahovat správnou siglu
+## Pole 910a musí obsahovat správnou siglu
 filtr je možné vytvořit jako SQL výstup:
+
     SELECT 
         b.biblionumber, 
         ExtractValue(bi.marcxml, '//datafield[@tag="910"]/subfield[@code="a"]') AS sigla

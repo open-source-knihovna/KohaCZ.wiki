@@ -6,6 +6,13 @@
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|12.
+|Muzeum regionu Valašsko - knihovna
+|1. 2. 2016
+|Kp-win
+|vlastní
+|
+|-
 |11.
 |Městská knihovna Polička
 |28. 1. 2016

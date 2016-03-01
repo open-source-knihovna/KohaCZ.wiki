@@ -12,7 +12,14 @@ Pro použití nastavte v administraci Z39.50 serverů cestu k šabloně (/etc/ko
 
 
 # Nastavení katalogizačního modulu pro bezproblémovou a "blbuvzdornou" katalogizaci
+
 **Výchozí hodnota pole 910$a by měla být sigla vaší knihovny**
+
+**Při kopírování textů z webu (např. anotací) se stane, že pole obsahují nepřípustné znaky, konkrétně znak "pomlčka".** Tento javascript při opuštění pole zařídí, aby se pomlčky nahradili spojovníky (vložte do _IntranetUserJS_):
+
+    $("#cat_addbiblio textarea, #cat_addbiblio input").blur(function() {
+        $(this).val($(this).val().replace("–", "-"));
+    });
 
 # Vyhledání a oprava chybných katalogizačních dat
 **Pole 910a musí obsahovat správnou siglu**
@@ -31,6 +38,13 @@ Pro opravu si vytvoříme modifikační šablonu (_Nástroje -> modifikační š
 
 Následně stačí z výstupu vykopírovat biblinumber všech chybných záznamů a použí nástoj pro hromadnou úpravu záznamů.
 
+**Nahrazení pomlček spojovníky v databázi - POZOR NENÍ OTESTOVÁNO:**
 
+    UPDATE BIBLIOITEMS SET marcxml = REPLACE(marcxml, '–', '-');
 
+Příkaz pro zjištění případného efektu takovéto náhrady:
+
+    SELECT marcxml, REPLACE(marcxml, 0xE28093, '-') FROM biblioitems
+    WHERE marcxml LIKE CONCAT("%", 0xE28093, "%")
+    LIMIT 10;
 

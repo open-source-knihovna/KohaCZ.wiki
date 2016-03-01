@@ -13,6 +13,7 @@ Tato úprava bude k dispozici od verze balíčku **3.22.04kohacz2**.
 
 # Vyhledání a oprava chybných katalogizačních dat
 **Pole 910a musí obsahovat správnou siglu**
+
 filtr je možné vytvořit jako SQL výstup:
 
     SELECT 

@@ -1,13 +1,14 @@
 Zachovat absolutní čistotu a perfektní "kondici" dat není triviální, ale nanejvýš žádoucí ;) Primárním referenčním cílem pro nás je souborný katalog Caslin. Dosažení čistoty dat lze rozdělit do tří oblastí:
+
 1. Zajištění, aby do katalogu při přebírání záznamu neprošli chyby a nežádoucí data
 2. Zabezpečení katalogizačního procesu tak, aby eliminoval v co největší míře případne opomenutí katalogizátorů
 3. Dokázat vyfiltrovat chybná data a opravit je (ideálně hromadně/automatizovaně)
 
 # Modifikace přebíraných záznamů
 V tomto [commitu](https://github.com/open-source-knihovna/KohaCZ/commit/91667a6d8716f9e4a155e0c90db51cb6af35d99d) byla přidáná základní šablona pro modifikaci dat přicházejících ze Z39.50 serverů národní knihovny. Zatím obsahuje jedinou úpravu - odstranění pole 910. To obsahuje v podpoli $a siglu  vlastínka záznamu a při přebírání z Caslinu tam jsou višchni vlastníci, což je nežádoucí.
-Tato úprava bude k dispozici od verze balíčku 3.22.04.
+Tato úprava bude k dispozici od verze balíčku **3.22.04**.
 
-# Nastavení katalogizačního modulu pro bezproblémovou a "blbuvzdornou katalogizaci"
+# Nastavení katalogizačního modulu pro bezproblémovou a "blbuvzdornou" katalogizaci
 ## Výchozí hodnota pole 910$a by měla být sigla vaší knihovny
 
 # Vyhledání a oprava chybných katalogizačních dat
@@ -22,7 +23,7 @@ filtr je možné vytvořit jako SQL výstup:
     WHERE b.frameworkcode != "MVS"
     HAVING sigla != "UOG001"
 
-Pro opravu si vytvoříme modifikační šablonu (Nástroje -> modifikační šablony MARC), ta bude obsahovat dvě akce: smazání všech polí 910 a aktualizace pole 910 a na hodnotu vaší sigly
+Pro opravu si vytvoříme modifikační šablonu (_Nástroje -> modifikační šablony MARC_), ta bude obsahovat dvě akce: smazání všech polí 910 a aktualizace pole 910 a na hodnotu vaší sigly
 
 Následně stačí z výstupu vykopírovat biblinumber všech chybných záznamů a použí nástoj pro hromadnou úpravu záznamů.
 

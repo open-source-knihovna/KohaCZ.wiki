@@ -13,6 +13,7 @@ _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
 | OAI-PMH:MaxCount| **50**    |
 
 Poskytovaný konfigurační [soubor](https://github.com/open-source-knihovna/KohaCZ/blob/master/etc/oaiconf.yaml)
+Soubor by měl mít práva 644.
 
 ### Nastavení OAI setu
 
@@ -34,6 +35,11 @@ V případě, že chceme set přegenoravat (před shrabováním)
 `/usr/share/koha/bin/migration_tool/build_oai_sets.pl -i`
 
 **Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu.
+
+### Test funkčnosti
+Váš OAI provider nyní běží na URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl
+
+`OAI-PMH xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2016-03-02T20:11:03Z</responseDate><request>http://opac.moderniknihovna.cz/opac/oai.pl</request><error code="badVerb">No verb supplied</error></OAI-PMH>`
 
 ### Specifika setu pro CPK
 

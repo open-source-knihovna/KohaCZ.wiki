@@ -4,13 +4,13 @@
 _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
 
-Volby
-* OAI-PMH **povolit**
-* OAI-PMH:archiveID **sigla_knihovny**
-* OAI-PMH:AutoUpdateSets **povolit**
-* OAI-PMH:ConfFile **/etc/koha/oaiconf.yaml** (poskytuje balíček KohaCZ)
-* OAI-PMH:DeletedRecord **nikdy nebude vymazána (persistent)**
-*  OAI-PMH:MaxCount **50**
+| Volba       | hodnota           |
+| ------------- |:-------------:|
+| OAI-PMH      | **povolit** |
+| OAI-PMH:archiveID      | **sigla_knihovny**      |
+| OAI-PMH:AutoUpdateSets | **povolit**     |
+| OAI-PMH:DeletedRecord| **nikdy nebude vymazána (persistent)**     |
+| OAI-PMH:MaxCount| **50**    |
 
 Poskytovaný konfigurační [soubor](https://github.com/open-source-knihovna/KohaCZ/blob/master/etc/oaiconf.yaml)
 

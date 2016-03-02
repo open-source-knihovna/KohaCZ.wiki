@@ -11,3 +11,5 @@ _Koha -> Administrace -> Z39.50/SRU servery -> Nový Z39.50 Server pro Update_
 
 # Použití
 TO DO
+
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

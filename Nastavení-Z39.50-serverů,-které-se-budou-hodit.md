@@ -1,0 +1,11 @@
+Zdeje seznam několika základních Z-serverů, které se vám mohou hodit při katalogizaci v systému Koha
+
+| Server       | hostitel: port           | databáze |syntaxe | kódování |typ záznamu | typ serveru
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| **Autority NKP**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50
+| **CASLIN**    | aleph.nkp.cz:9991 |skc-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **CNB**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **MZK biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **Souborný katalog periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **Library of Congress**    | lx2.loc.gov:210 |LCDB |USMARC | UTF8 |bibliografický | Z39.50
+| **Library of Congress Authority**    | 140.147.249.67:210 |NAF |USMARC | UTF8 |bibliografický | Z39.50

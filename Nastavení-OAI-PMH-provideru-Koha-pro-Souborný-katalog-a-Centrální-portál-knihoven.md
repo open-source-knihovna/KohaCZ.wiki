@@ -27,4 +27,13 @@ Dále musíme nastavit mapování (Definovat mapování), které stanoví množi
 
 
 
-# Použití
+### Generování setu
+Prvotní vytvoření setu provedeme z příkazové řádky zadáním
+
+`/usr/share/koha/bin/migration_tool/build_oai_sets.pl -r`
+
+V případě, že chceme set přegenoravat (před shrabováním)
+`
+/usr/share/koha/bin/migration_tool/build_oai_sets.pl -i`
+
+**Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu.

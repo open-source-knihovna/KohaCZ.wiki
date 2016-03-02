@@ -49,6 +49,8 @@ Výsledek by pak měl vypadat nějak takto
 
 ![Priklad OAI vystupu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_example.jpg)
 
+Pokud vše funguje, můžete přejít na domluvu s Národní knihovnou, která je [popsána v tomto článku.](https://github.com/open-source-knihovna/KohaCZ/wiki/Spolupr%C3%A1ce-se-Souborn%C3%BDm-katalogem-Caslin)
+
 ### Specifika setu pro CPK
 
 CPK vyžaduje používání holdingového pole 996 podle dohodnutého mapování. Do OAI setu je tedy nutné vkládat i jednotky zapsané v poli 996. Musíme tedy:

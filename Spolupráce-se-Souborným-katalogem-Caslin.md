@@ -1,4 +1,6 @@
-# Dohoha s Národní knihovnou
+Nejprve vyřešte technické prekvizitivy
+
+# Dohoda s Národní knihovnou
 ### Pokud již vaše knihovny záznamy posílala
 Pokud se přechodem na Koha nezměnila zásadním způsobem struktura záznamů, je to jednoduché. Stačí zaslat e-mailem (skc@nkp.cz) informaci o tom, že nově budete poskatovat záznamy přes OAI provider a uvést jeho URL. Kolegové z NKP se ozvou a domluví se na testovacím shrabování, které prověří technickou stránku věci. Pokud bude vše v pořádku domluvíte si frekvenci (doporučujeme týdenní). Určitě bude nutné sdělit i URL katalogu. Po každém shrabování příjde e-mail s výsledkem. Dozvíte se kolik záznamů prošlo kontrolou a bylo vloženo do SKC a kolik jich bylo vráceno kvůli chybě. Vřele doporučujeme takové záznamy opravit. Automaticky se zařadí do dalšího setu a pokud nebude objevena další chyba, záznam bude do Souborného katalogu přijat.
 

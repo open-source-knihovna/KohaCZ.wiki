@@ -9,4 +9,6 @@ Může se stát, že se struktura záznamů s přechodem změní. Například do
 ### Pokud chcete záznam začít posílat
 TO DO
 
+Všichni chceme sdílet kvalitní metadata. Pokud je to i váš zájem můžete se inspirovat [v tomto článku](https://github.com/open-source-knihovna/KohaCZ/wiki/Vylad%C4%9Bn%C3%AD-dat-pro-p%C5%99isp%C3%ADv%C3%A1n%C3%AD-do-souborn%C3%A9ho-katalogu-Caslin), jak je čistit a jinak zkvalitňovat.
+
 **Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

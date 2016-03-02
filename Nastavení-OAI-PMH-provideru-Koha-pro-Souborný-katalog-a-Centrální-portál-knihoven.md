@@ -7,7 +7,7 @@ _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
 | Volba       | hodnota           |
 | ------------- |:-------------:|
 | OAI-PMH      | **povolit** |
-| OAI-PMH:archiveID      | **sigla**  (např. ABA001    |
+| OAI-PMH:archiveID      | **sigla**  (např. ABA001)    |
 | OAI-PMH:AutoUpdateSets | **povolit**     |
 | OAI-PMH:DeletedRecord| **nikdy nebude vymazána (persistent)**     |
 | OAI-PMH:MaxCount| **50**    |

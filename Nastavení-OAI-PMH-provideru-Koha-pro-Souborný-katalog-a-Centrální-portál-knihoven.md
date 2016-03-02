@@ -12,6 +12,8 @@ Volby
 * OAI-PMH:DeletedRecord persistent
 *  OAI-PMH:MaxCount 50
 
+Příklad konfiguračního souboru v [YAML](https://gist.github.com/black23/5d1845d03ad5988c57c9)
+
 Nastavení OAI setu:
 
 _Koha -> Administrace -> Konfigurace OAI -> Nový Soubor_

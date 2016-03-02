@@ -24,10 +24,6 @@ Dále musíme nastavit mapování (Definovat mapování), které stanoví množi
 
 ![Mapovani OAI](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_mapovani.jpg)
 
-**Důležité:** In progress
-
-
-
 ### Generování setu
 Prvotní vytvoření setu provedeme z příkazové řádky zadáním
 
@@ -38,3 +34,7 @@ V případě, že chceme set přegenoravat (před shrabováním)
 `/usr/share/koha/bin/migration_tool/build_oai_sets.pl -i`
 
 **Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu.
+
+### Specifika setu pro CPK
+
+**Pomohl vám tento návod?** Sdílejte své zkušenosti na KohaCZ wiki. Děkujeme. 

@@ -8,11 +8,11 @@ Volby
 * OAI-PMH **povolit**
 * OAI-PMH:archiveID **sigla_knihovny**
 * OAI-PMH:AutoUpdateSets **povolit**
-* OAI-PMH:ConfFile **/home/koha/oaiconf.yaml**
+* OAI-PMH:ConfFile **/etc/koha/oaiconf.yaml** (poskytuje balíček KohaCZ)
 * OAI-PMH:DeletedRecord **nikdy nebude vymazána (persistent)**
 *  OAI-PMH:MaxCount **50**
 
-Příklad konfiguračního souboru v [YAML](https://gist.github.com/black23/5d1845d03ad5988c57c9)
+Poskytovaný konfigurační [soubor](https://github.com/open-source-knihovna/KohaCZ/blob/master/etc/oaiconf.yaml)
 
 ### Nastavení OAI setu
 

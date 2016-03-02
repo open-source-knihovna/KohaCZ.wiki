@@ -43,6 +43,7 @@ Váš OAI provider nyní běží na http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai
 
 Můžete vyzkoušet zadat pokusný dotaz, který by již měl vypsat data, upravte datum a název setu:
 http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl?verb=ListRecords&set=NKP&metadataPrefix=marccpk&from=2016-01-01
+
 Výsledek by pak měl vypadat nějak takto
 
 ![Priklad OAI vystupu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_example.jpg)

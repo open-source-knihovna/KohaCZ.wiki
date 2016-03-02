@@ -39,7 +39,7 @@ V případě, že chceme set přegenoravat (před shrabováním)
 ### Test funkčnosti
 Váš OAI provider nyní běží na http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl Po zadání dostanete výsledek odpovídající prázdnému dotazu
 
-![Priklad OAI vystupu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_bad:verb.jpg)
+![Vyslede bad verb](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_bad_verb.jpg)
 
 Můžete vyzkoušet zadat pokusný dotaz, který by již měl vypsat data, upravte datum a název setu:
 http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl?verb=ListRecords&set=NKP&metadataPrefix=marccpk&from=2016-01-01

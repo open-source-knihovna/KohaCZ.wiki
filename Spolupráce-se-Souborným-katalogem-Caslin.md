@@ -8,3 +8,5 @@ Může se stát, že se struktura záznamů s přechodem změní. Například do
 
 ### Pokud chcete záznam začít posílat
 TO DO
+
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

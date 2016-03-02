@@ -1,6 +1,9 @@
 # Nastavení
-Spuštění OAI provideru v Koha
+Spuštění OAI provideru
+
 _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
+![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
+
 
 Nastavení OAI setu:
 

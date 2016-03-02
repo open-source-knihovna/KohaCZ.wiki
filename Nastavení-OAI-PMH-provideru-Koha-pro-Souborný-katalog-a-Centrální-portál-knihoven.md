@@ -1,7 +1,7 @@
 # Nastavení
 ### Spuštění OAI provideru
 
-_Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
+_Administrace -> Společná nastavení systému -> Webové služby -> OAI-PMH_
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
 
 | Volba       | hodnota           |
@@ -9,6 +9,7 @@ _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
 | OAI-PMH      | **povolit** |
 | OAI-PMH:archiveID      | **sigla**  (např. ABA001)    |
 | OAI-PMH:AutoUpdateSets | **povolit**     |
+| OAI-PMH:ConfFile | **/etc/koha/oaiconf.yaml**|
 | OAI-PMH:DeletedRecord| **nikdy nebude vymazána (persistent)**     |
 | OAI-PMH:MaxCount| **50**    |
 
@@ -30,7 +31,7 @@ Prvotní vytvoření setu provedeme z příkazové řádky zadáním
 
 `/usr/share/koha/bin/migration_tool/build_oai_sets.pl -r`
 
-V případě, že chceme set přegenoravat (před shrabováním)
+V případě, že chceme set přegeneravat (před shrabováním)
 
 `/usr/share/koha/bin/migration_tool/build_oai_sets.pl -i`
 
@@ -53,6 +54,7 @@ Výsledek by pak měl vypadat nějak takto
 CPK vyžaduje používání holdingového pole 996 podle dohodnutého mapování. Do OAI setu je tedy nutné vkládat i jednotky zapsané v poli 996. Musíme tedy:
 
 * vytvořit set CPK
+* nastavit mapování (podobně jako u set pro souborný katalog)
 * vytvořit v souboru oaiconf.yaml nový metadatový formát (např. marccpk)
 * vytvořit xsl šablonu, která správně mapuje data do pole 996 (ModifyMARCforCPK.xsl), [vzor upravte podle svých požadavků](https://gist.github.com/black23/5a06c6fecea6414fb43f)
 

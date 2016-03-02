@@ -9,7 +9,7 @@ Volby
 * OAI-PMH:archiveID **sigla_knihovny**
 * OAI-PMH:AutoUpdateSets **povolit**
 * OAI-PMH:ConfFile **/home/koha/oaiconf.yaml**
-* OAI-PMH:DeletedRecord **persistent**
+* OAI-PMH:DeletedRecord **nikdy nebude vymazána (persistent)**
 *  OAI-PMH:MaxCount **50**
 
 Příklad konfiguračního souboru v [YAML](https://gist.github.com/black23/5d1845d03ad5988c57c9)

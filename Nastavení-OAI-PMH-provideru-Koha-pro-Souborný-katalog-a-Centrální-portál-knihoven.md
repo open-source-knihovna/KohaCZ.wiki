@@ -37,10 +37,10 @@ V případě, že chceme set přegenoravat (před shrabováním)
 
 ### Specifika setu pro CPK
 
-CPK vyžaduje používání holdingového pole 996 podle dohodnutého mapování. Do OAI setu je tedy nutné dávat i jednotky zapsané v poli 996. Musíme tedy:
+CPK vyžaduje používání holdingového pole 996 podle dohodnutého mapování. Do OAI setu je tedy nutné vkládat i jednotky zapsané v poli 996. Musíme tedy:
 
 * vytvořit set CPK
 * vytvořit v souboru oaiconf.yaml nový metadatový formát (např. marccpk)
-* vytvořit xsl šablonu, která správně mapuje data do pole 996 (ModifyMARCforCPK.xsl), [https://gist.github.com/black23/5a06c6fecea6414fb43f](vzor)
+* vytvořit xsl šablonu, která správně mapuje data do pole 996 (ModifyMARCforCPK.xsl), [vzor upravte podle svých požadavků](https://gist.github.com/black23/5a06c6fecea6414fb43f)
 
 **Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

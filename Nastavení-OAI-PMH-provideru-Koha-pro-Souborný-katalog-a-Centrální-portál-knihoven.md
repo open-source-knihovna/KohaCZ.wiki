@@ -1,5 +1,8 @@
 # Nastavení
-Nejprve je třeba nastavit OAT set:
+Spuštění OAI provideru v Koha
+_Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
+
+Nastavení OAI setu:
 
 _Koha -> Administrace -> Konfigurace OAI -> Nový Soubor_
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_NKP.jpg)

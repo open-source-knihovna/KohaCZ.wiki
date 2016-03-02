@@ -17,6 +17,7 @@ Příklad konfiguračního souboru v [YAML](https://gist.github.com/black23/5d18
 ### Nastavení OAI setu
 
 _Koha -> Administrace -> Konfigurace OAI -> Nový Soubor_
+
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_NKP.jpg)
 
 Dále musíme nastavit mapování (Definovat mapování), které stanoví množinu dokumentů, které budou v OAI setu. Příklad uvádí případ, kdy do setu chcete zahrnout jen ty záznamy, které mají v poli 993 a podpoli $y hodnotu KN. Což znamená jen monografie. Další podmínky přidáte kliknutím na "OR".
@@ -33,7 +34,7 @@ Prvotní vytvoření setu provedeme z příkazové řádky zadáním
 `/usr/share/koha/bin/migration_tool/build_oai_sets.pl -r`
 
 V případě, že chceme set přegenoravat (před shrabováním)
-`
-/usr/share/koha/bin/migration_tool/build_oai_sets.pl -i`
+
+`/usr/share/koha/bin/migration_tool/build_oai_sets.pl -i`
 
 **Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu.

@@ -37,9 +37,15 @@ V případě, že chceme set přegenoravat (před shrabováním)
 **Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu.
 
 ### Test funkčnosti
-Váš OAI provider nyní běží na URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl
+Váš OAI provider nyní běží na http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl
 
 `OAI-PMH xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2016-03-02T20:11:03Z</responseDate><request>http://opac.moderniknihovna.cz/opac/oai.pl</request><error code="badVerb">No verb supplied</error></OAI-PMH>`
+
+Můžete vyzkoušet zadat pokusný dotaz, který by již měl vypsat data, upravte datum a název setu:
+http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl?verb=ListRecords&set=NKP&metadataPrefix=marccpk&from=2016-01-01
+Výsledekby pak měl vypadat nějak takto
+
+![Priklad OAI vystupu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_example.jpg)
 
 ### Specifika setu pro CPK
 

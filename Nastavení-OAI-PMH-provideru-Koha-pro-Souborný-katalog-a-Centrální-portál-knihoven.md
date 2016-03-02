@@ -5,12 +5,12 @@ _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
 
 Volby
-* OAI-PMH povolit
-* OAI-PMH:archiveID sigla
-* OAI-PMH:AutoUpdateSets povolit
-* OAI-PMH:ConfFile /home/koha/oaiconf.yaml
-* OAI-PMH:DeletedRecord persistent
-*  OAI-PMH:MaxCount 50
+* OAI-PMH **povolit**
+* OAI-PMH:archiveID **sigla_knihovny**
+* OAI-PMH:AutoUpdateSets **povolit**
+* OAI-PMH:ConfFile **/home/koha/oaiconf.yaml**
+* OAI-PMH:DeletedRecord **persistent**
+*  OAI-PMH:MaxCount **50**
 
 Příklad konfiguračního souboru v [YAML](https://gist.github.com/black23/5d1845d03ad5988c57c9)
 

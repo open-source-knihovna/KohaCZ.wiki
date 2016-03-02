@@ -37,4 +37,4 @@ V případě, že chceme set přegenoravat (před shrabováním)
 
 ### Specifika setu pro CPK
 
-**Pomohl vám tento návod?** Sdílejte své zkušenosti na KohaCZ wiki. Děkujeme. 
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

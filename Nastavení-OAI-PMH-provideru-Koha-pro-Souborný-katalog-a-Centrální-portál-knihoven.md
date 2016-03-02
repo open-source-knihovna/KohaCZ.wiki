@@ -4,6 +4,9 @@ Spuštění OAI provideru
 _Administrace/Společná nastavení systému/Webové služby/OAI-PHM_
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
 
+Volby
+ OAI-PMH povolit
+ OAI-PMH:archiveID sigla
 
 Nastavení OAI setu:
 

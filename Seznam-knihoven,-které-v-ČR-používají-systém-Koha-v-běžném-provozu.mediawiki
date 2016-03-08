@@ -6,12 +6,19 @@
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|13.
+|Městská knihovna Antonína Marka Turnov
+|7. 3. 2016
+|Clavius
+|firma: TeamLibrary
+|
+|-
 |12.
 |Muzeum regionu Valašsko - knihovna
 |1. 2. 2016
 |Kp-win
 |vlastní
-|
+|Mgr. et Mgr. Jaroslav Kříž
 |-
 |11.
 |Městská knihovna Polička

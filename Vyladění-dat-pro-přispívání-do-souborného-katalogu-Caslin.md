@@ -49,3 +49,18 @@ Příkaz pro zjištění případného efektu takovéto náhrady:
     WHERE marcxml LIKE CONCAT("%", 0xE28093, "%")
     LIMIT 10;
 
+
+**Odstranění nežádoucích polí**
+
+Občas se stane, že některé pole není v MARC21 standardu definováno (a tudíž ani přijímáno do SK) a přesto se nachází v datech.
+Obecný princip jak takové záznamy vyfiltrovat a opravit hromadně je tento:
+
+1. vyfiltrujeme chybné záznamy  databáze např. takto (lze uložit jako SQL výstup), příklad pro pole **020$b**
+
+    `SELECT biblionumber FROM biblioitems WHERE ExtractValue(marcxml, '//datafield[@tag="020"]//subfield[@code="b"]')!="";`
+
+2. Vytvoříme si modifikační šablonu, kde nadefinujeme odstranění požadovaného pole/polí
+
+3. Přes hromadnou úpravu záznamu všechny chybné opravíme
+
+Prozatím jsme zaznamenali výskyt těchto nežádoucích polí: 020$b

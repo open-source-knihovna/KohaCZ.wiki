@@ -69,11 +69,17 @@ Prozatím jsme zaznamenali výskyt těchto nežádoucích polí: 020$b
 
 **Kontrola chybně vyplněného konspektu**
 
-    SELECT biblionumber, 
-      ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="2"]') as konsp2,
-      ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="9"]') as konsp9,
-      ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="a"]') as konspa,
-      ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="x"]') as konspx
-    FROM biblioitems
-    HAVING (konsp2 != "" or konsp9 != "" or konspa != "" or konspx != "")
-       AND (konsp2 = "" or konsp9 = "" or konspa = "" or konspx = "")
+    SELECT biblionumber FROM
+      (SELECT biblionumber, 
+        ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="2"]') as konsp2,
+        ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="9"]') as konsp9,
+        ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="a"]') as konspa,
+        ExtractValue(marcxml, '//datafield[@tag="072"]//subfield[@code="x"]') as konspx
+      FROM biblioitems
+      HAVING (konsp2 != "" or konsp9 != "" or konspa != "" or konspx != "")
+         AND (konsp2 = "" or konsp9 = "" or konspa = "" or konspx = "")
+      ) a;
+
+Toto vypíše všechny záznamy s chybně vyplněným konspektem, upravit je potom můžeme pomocé hromadné úpravy záznamu, nastavíme-li šablonu podle následujícího obrázku, měla by odchytit většinu chyb:
+
+![Modifikační šablona pro normalizaci konspektového pole 072](http://knihovni-system-koha.cz/images/pictures_wiki/KonspektModifikacniSablona2.png)

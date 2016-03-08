@@ -10,7 +10,7 @@
 |Městská knihovna Antonína Marka Turnov
 |7. 3. 2016
 |Clavius
-|firma: TeamLibrary
+|firma: TeamLibrary s. r. o.
 |Mgr. et Mgr. Jaroslav Kříž
 |-
 |12.
@@ -24,7 +24,7 @@
 |Městská knihovna Polička
 |28. 1. 2016
 |Clavius
-|firma: TeamLibrary
+|firma: TeamLibrary s. r. o.
 |Mgr. Jan Jukl
 |-
 |10.
@@ -38,7 +38,7 @@
 |Městská knihovna Jablonec nad Nisou
 |1. 11. 2015
 |Clavius SQL
-|firma: eReading
+|firma: TeamLibrary s. r. o.
 |Mgr. Zbyněk Duda
 |-
 |08.
@@ -52,7 +52,7 @@
 |Městská knihovna Frenštát pod Radhoštěm
 |1. 9. 2015
 |Clavius
-|firma: eReading
+|firma: TeamLibrary s. r. o.
 |Ing. Edita Golová
 |-
 |06.

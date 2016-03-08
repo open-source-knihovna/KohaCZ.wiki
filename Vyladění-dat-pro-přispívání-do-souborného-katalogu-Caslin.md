@@ -18,7 +18,8 @@ Pro použití nastavte v administraci Z39.50 serverů cestu k šabloně (/etc/ko
 **Při kopírování textů z webu (např. anotací) se stane, že pole obsahují nepřípustné znaky, konkrétně znak "pomlčka".** Tento javascript při opuštění pole zařídí, aby se pomlčky nahradili spojovníky (vložte do _IntranetUserJS_):
 
     $("#cat_addbiblio textarea, #cat_addbiblio input").blur(function() {
-        $(this).val($(this).val().replace("–", "-"));
+        $(this).val($(this).val().replace(/[\u2010-\u2017]/g, "-"));
+        $(this).val($(this).val().replace(/[\u0080-\u009F\u00A0\u2000-\u200F\u2020-\u202F\u2060-\u206F]/g, ""));
     });
 
 # Vyhledání a oprava chybných katalogizačních dat

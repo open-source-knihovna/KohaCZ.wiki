@@ -63,4 +63,6 @@ Obecný princip jak takové záznamy vyfiltrovat a opravit hromadně je tento:
 
 3. Přes hromadnou úpravu záznamu všechny chybné opravíme
 
+4. Ujistěte se, že tato nežádoucí pole nejsou definována v žádné katalogizační šabloně.
+
 Prozatím jsme zaznamenali výskyt těchto nežádoucích polí: 020$b

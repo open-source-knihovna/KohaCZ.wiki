@@ -14,6 +14,7 @@ V případě, že chcete začít využívat systém Koha, který je provozován 
 * rozsah placených služeb
 * sankce za nesplnění podmínek ze strany poskytovatele
 * důvody a podmínky, za kterých je možné předčasně odstoupit od smluvy
+* definice maximální přípustné doby nedostupnosti systému (v kuse a ročně) a sankce za jejich překročení
 
 ## Za co můžete platit?
 

@@ -44,7 +44,7 @@ Spolehlivý poskytovatel:
 * zná knihovnické prostředí, standardy a terminologii
 * umí přizpůsobit systém vašim specifickým požadavkům
 * komunikuje
-* umí vaši knihovnu zapojit do kooperativních projektů jako je SOuborný katalog a CPK
+* umí vaši knihovnu zapojit do kooperativních projektů jako je Souborný katalog a CPK
 * se podílí na udržování a zlepšování systému Koha (vývoj, překlad, dokumentace atp.)
 * má férový přístup a nad konkurenci vítězí výhradně kvalitou a rozsahem svých služeb
 * nabízí řešení místo tvrzení "nejde to"

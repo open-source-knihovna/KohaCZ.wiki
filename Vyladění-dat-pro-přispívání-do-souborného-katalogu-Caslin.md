@@ -4,6 +4,10 @@ Zachovat absolutní čistotu a perfektní "kondici" dat není triviální, ale n
 2. Zabezpečení katalogizačního procesu tak, aby eliminoval v co největší míře případne opomenutí katalogizátorů
 3. Dokázat vyfiltrovat chybná data a opravit je (ideálně hromadně/automatizovaně)
 
+# Základní nastavení
+* pole 040 a leader (RDA)
+
+
 # Modifikace přebíraných záznamů
 V tomto [commitu](https://github.com/open-source-knihovna/KohaCZ/commit/91667a6d8716f9e4a155e0c90db51cb6af35d99d) byla přidáná základní šablona pro modifikaci dat přicházejících ze Z39.50 serverů národní knihovny. Zatím obsahuje jedinou úpravu - odstranění pole 910. To obsahuje v podpoli $a siglu  vlastínka záznamu a při přebírání z Caslinu tam jsou všichni vlastníci, což je nežádoucí.
 Tato úprava bude k dispozici od verze balíčku **3.22.04kohacz2**.

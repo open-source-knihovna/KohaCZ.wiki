@@ -41,7 +41,7 @@ Spolehlivý poskytovatel:
 * převede kompletně data z původního systému
 * vnímá knihovnu jako zákazníka, tedy na prvním místě, bude se vám snažit vyjít vstříc
 * poskytne školení pro vaše zaměstnance a dokumentaci
-* umí zajistit sleciální školení (katalogizace, MVS, regionální funkce atp.) 
+* umí zajistit speciální školení (katalogizace, MVS, regionální funkce atp.) 
 * zná knihovnické prostředí, standardy a terminologii
 * umí přizpůsobit systém vašim specifickým požadavkům
 * komunikuje

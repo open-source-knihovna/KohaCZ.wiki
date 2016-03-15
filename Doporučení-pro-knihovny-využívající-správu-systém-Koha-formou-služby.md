@@ -9,7 +9,7 @@ V případě, že chcete začít využívat systém Koha, který je provozován 
 
 ## Co by měla smlouva řešit?
 * pravidelné zálohování systému (1x denně je dostatečné pro obecní knihovnu, 1x hodinu pro městskou)
-* neomezený přístup k aktuální záloze, ideálně standardní metodou koha-run-backups
+* neomezený přístup k aktuální záloze, ideálně vzniklé standardní metodou koha-run-backups. Taková záloha umožní téměř okamžité zprovoznění systému na jiném serveru, pokud takové řešení situace vyžaduje.
 * vztah poskytovatele k osobním údajům vašich uživatelů
 * rozsah placených služeb
 * sankce za nesplnění podmínek ze strany poskytovatele

@@ -8,12 +8,12 @@ V případě, že chcete začít využívat systém Koha, který je provozován 
 * tuto formu provozování knihovního systému doporučujeme ošetřit kvalitní smlouvou, je nutné minializovat riziko ztráty vašich dat a přístupu k nim
 
 ## Co by měla smlouva řešit?
-* pravidelné zálohování systému (1x denně je dostatečné pro obecní knihovnu, 1x hodinu pro městskou)
+* pravidelné zálohování systému (1x denně je dostatečné pro obecní knihovnu, 1x za hodinu pro městskou)
 * neomezený přístup k aktuální záloze, ideálně vzniklé standardní metodou koha-run-backups. Taková záloha umožní téměř okamžité zprovoznění systému na jiném serveru, pokud takové řešení situace vyžaduje.
 * vztah poskytovatele k osobním údajům vašich uživatelů
 * rozsah placených služeb
 * sankce za nesplnění podmínek ze strany poskytovatele
-* důvody a podmínky, za kterých je možné předčasně odstoupit od smluvy
+* důvody a podmínky, za kterých je možné odstoupit od smluvy
 * definice maximální přípustné doby nedostupnosti systému (v kuse a ročně) a sankce za jejich překročení
 
 ## Za co můžete platit?

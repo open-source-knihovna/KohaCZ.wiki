@@ -6,6 +6,13 @@
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|14.
+|Knihovna K3 Bohumín
+|11. 3. 2016
+|Clavius SQL
+|firma: R-Bit Technology, s.r.o.
+|Ing. Magdaléna Fedorowiczová
+|-
 |13.
 |Městská knihovna Antonína Marka Turnov
 |7. 3. 2016
@@ -59,7 +66,7 @@
 |Městská knihovna Litvínov
 |1. 6. 2015
 |Clavius SQL
-|firma: R-Bit Technology
+|firma: R-Bit Technology, s.r.o.
 |Mgr. Marcela Gűttnerová
 |-
 |05.

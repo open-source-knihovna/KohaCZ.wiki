@@ -1,5 +1,5 @@
 ## Správa formou služby na serveru knihovny
-Pokud běží systém na serveru knihovny a předmětem služby mohou být jen konkrétní úkony spojené s instalací systému, jeho nastavení a převodu dat. Není možné účtovat poplatky za systém jako takový. **V případě, že chcete provozovat systém an virtuálním serveru doporučujeme, aby si tento pronajala přímo knihovna.** Tak zachováte přístup ke svým datům vždy pod maximální kontrolou. Máte také možnost kdykoli změnit poskytovatele správy bez toho, aby to mělo vliv na dostupnost systému a data.
+Pokud běží systém na serveru knihovny a předmětem služby mohou být jen konkrétní úkony spojené s instalací systému, jeho nastavení a převodu dat. Není možné účtovat poplatky za systém jako takový. **V případě, že chcete provozovat systém na virtuálním serveru doporučujeme, aby si tento pronajala přímo knihovna.** Tak zachováte přístup ke svým datům vždy pod maximální kontrolou. Máte také možnost kdykoli změnit poskytovatele správy bez toho, aby to mělo vliv na dostupnost systému a data.
 
 ## Specifika poskytování systému formou služby na serveru poskytovatele
 V případě, že chcete začít využívat systém Koha, který je provozován na serveru poskytovatele, uvědomte si si tyto důležité aspekty:

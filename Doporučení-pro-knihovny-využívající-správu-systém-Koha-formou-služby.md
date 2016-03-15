@@ -32,7 +32,7 @@ V ceně by naopak mělo být:
 * nastavení stanic obsluhy
 * aktualizace systému
 
-_Pokud nechcete platit zbytečně mnoho, oslovte konkurenci nebo zvažte vlastní správu. I malé knihovny ji zvládají, proč ne vy?_
+_Pokud nechcete platit zbytečně mnoho, oslovte konkurenci nebo zvažte vlastní správu. I malé knihovny ji zvládají, proč ne vy? Z povahy věci by mělo být levnější provozovat otevřený systém, protože na jeho vývoj a údržbu přispívá mnoho subjektů._
 
 ## Jak vybrat kvalitního poskytovatele? 
 

@@ -1,14 +1,17 @@
-## Specifika poskytování systému formou služby
+## Správa formou služby na serveru knihovny
+Pokud běží systém na serveru knihovny a předmětem služby mohou být jen konkrétní úkony spojené s instalací systému, jeho nastavení a převodu dat. Není možné účtovat poplatky za systém jako takový. V případě, že chcete provozovat systém an virtuálním serveru doporučujeme, aby si tento pronajala přímo knihovna. Tak zachováte přístup ke svým datům vždy pod maximální kontrolou. Máte také možnost kdykoli změnit poskytovatele správy bez toho, aby to mělo vliv na dostupnost systému a data.
+
+## Specifika poskytování systému formou služby na serveru poskytovatele
 V případě, že chcete začít využívat systém Koha, který je provozován na serveru poskytovatele, uvědomte si si tyto důležité aspekty:
 * veškerá data dáváte k dispozici třetí straně
-* nebudete mít nad systémem stejnou kontrolu jako když běží na vašem vlastním serveru
-* tuto formu provozování knihovního systému musíte ošetřit kvalitní smlouvou, je nutné minializovat ztrátu vašich dat a přístupu k nim
+* nebudete mít nad systémem stejnou kontrolu, jako když běží na vašem vlastním serveru
+* tuto formu provozování knihovního systému doporučujeme ošetřit kvalitní smlouvou, je nutné minializovat riziko ztráty vašich dat a přístupu k nim
 
 ## Co by měla smlouva řešit?
 * pravidelné zálohování systému (1x denně je dostatečné pro obecní knihovnu, 1x hodinu pro městskou)
 * neomezený přístup k aktuální záloze, ideálně standardní metodou koha-backup
 * vztah poskytovatele k osobním údajům vašich uživatelů
-* rozsahh placených služeb
+* rozsah placených služeb
 * sankce za nesplnění podmínek ze strany poskytovatele
 * důvody a podmínky, za kterých je možné předčasně odstoupit od smluvy
 
@@ -19,13 +22,14 @@ Koha je otevřený software, který je k dispozici zdarma. Poskytovatel si můž
 * převod dat ze stávajícího systému
 * nastavení systému podle konrétních požadavků knihovny
 * úpravy v rozhraní systému nad rámec funkcí ve standardní distribuci
-* pronájem serveru
+* pronájem serveru, pokud je systém provozován u poskytovatele
 
 V ceně by naopak mělo být:
 * základní zaškolení obsluhy
 * zálohování dat
 * české katalogizační šablony
 * nastavení stanic obsluhy
+* aktualizace systému
 
 _Pokud nechcete platit zbytečně mnoho, oslovte konkurenci nebo zvažte vlastní správu. I malé knihovny ji zvládají, proč ne vy?_
 
@@ -33,7 +37,8 @@ _Pokud nechcete platit zbytečně mnoho, oslovte konkurenci nebo zvažte vlastn�
 
 Spolehlivý poskytovatel:
 * vám rád poskytne několik referencí, jiní zákazníci vám jistě sdělí své zkušenosti
-* má knihovnu na prvním místě a bude se vám snažit vyjít vstříc
+* převede kompletně data z původního systému
+* vnímá knihovnu jako zákazníka, tedy na prvním místě, bude se vám snažit vyjít vstříc
 * poskytne školení pro vaše zaměstnance a dokumentaci
 * umí zajistit sleciální školení (katalogizace, MVS, regionální funkce atp.) 
 * zná knihovnické prostředí, standardy a terminologii
@@ -42,5 +47,6 @@ Spolehlivý poskytovatel:
 * umí vaši knihovnu zapojit do kooperativních projektů jako je SOuborný katalog a CPK
 * se podílí na udržování a zlepšování systému Koha (vývoj, překlad, dokumentace atp.)
 * má férový přístup a nad konkurenci vítězí výhradně kvalitou a rozsahem svých služeb
+* nabízí řešení místo tvrzení "nejde to"
 
 _Ověřte si reference také u české komunity Koha na info@knihovni-system-koha.cz, jsme knihovníci a systém známe již od roku 2012. Jsme na vaší straně._

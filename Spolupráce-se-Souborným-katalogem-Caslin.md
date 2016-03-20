@@ -10,7 +10,9 @@ Pokud se přechodem na Koha nezměnila zásadním způsobem struktura záznamů,
 Může se stát, že se struktura záznamů s přechodem změní. Například dojde k přečíslování polí 001 je nutné pracovníky NKP o této změně informovat a dodat jim konverzní tabulku, aby mohlo dojít k opravě záznamů, které jsou již v SKC navazané na vaši knihovnu. Musí být zachován prolink do vašeho nového katalogu.
 
 ### Pokud chcete záznam začít posílat
-V tomto případě bude nejlepší kontaktovat paní PhDr. Evu Svobodovou (eva.svobodova@nkp.cz) a domluvit s ní postup.
+V tomto případě bude nejlepší kontaktovat paní PhDr. Evu Svobodovou mailem: eva.svobodova@nkp.cz) nebo telefonicky na čísle 221 663 207. Určitě si svámi domluví správný postup.
+
+***
 
 Všichni chceme sdílet kvalitní metadata. Pokud je to i váš zájem můžete se inspirovat [v tomto článku](https://github.com/open-source-knihovna/KohaCZ/wiki/Vylad%C4%9Bn%C3%AD-dat-pro-p%C5%99isp%C3%ADv%C3%A1n%C3%AD-do-souborn%C3%A9ho-katalogu-Caslin), jak je čistit a jinak zkvalitňovat.
 

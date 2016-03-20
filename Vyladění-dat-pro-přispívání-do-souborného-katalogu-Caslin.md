@@ -12,8 +12,6 @@ Zachovat absolutní čistotu a perfektní "kondici" dat není triviální, ale n
 V tomto [commitu](https://github.com/open-source-knihovna/KohaCZ/commit/91667a6d8716f9e4a155e0c90db51cb6af35d99d) byla přidáná základní šablona pro modifikaci dat přicházejících ze Z39.50 serverů národní knihovny. Zatím obsahuje jedinou úpravu - odstranění pole 910. To obsahuje v podpoli $a siglu  vlastínka záznamu a při přebírání z Caslinu tam jsou všichni vlastníci, což je nežádoucí.
 Tato úprava bude k dispozici od verze balíčku **3.22.04kohacz2**.
 
-Pomohl vám tento návod? Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.
-
 Pro použití nastavte v administraci Z39.50 serverů cestu k šabloně (/etc/koha/xslt/ModifyZ3950pulledRecord.xsl). Při stahování záznamů je potom šablona automaticky aplikována - katalogizátor její použití ani nezaznamená.
 
 
@@ -89,3 +87,6 @@ Prozatím jsme zaznamenali výskyt těchto nežádoucích polí: 020$b
 Toto vypíše všechny záznamy s chybně vyplněným konspektem, upravit je potom můžeme pomocé hromadné úpravy záznamu, nastavíme-li šablonu podle následujícího obrázku, měla by odchytit většinu chyb:
 
 ![Modifikační šablona pro normalizaci konspektového pole 072](http://knihovni-system-koha.cz/images/pictures_wiki/KonspektModifikacniSablona2.png)
+
+
+Pomohl vám tento návod? Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

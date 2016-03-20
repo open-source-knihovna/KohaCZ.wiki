@@ -19,3 +19,5 @@ Nyní máte připravené prostředí a můžete přistoupit k samotnému testov�
 
 * najděte se bug, který chcete testovat
 *  
+
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

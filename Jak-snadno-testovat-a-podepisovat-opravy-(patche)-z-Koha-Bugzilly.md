@@ -1,1 +1,16 @@
-In progress
+_In progress._
+
+# Proč testovat a podepisovat opravy?
+Určitě se shodneme, že chceme mít Kohu bez chyb a s rostoucím počtem nových funkcionalit. Jenže to se neobejde bez hlášení chyb, ale hlavně bez testování oprav, případně nového kódu. K tomu účelu se dají požít tzv. [Sandboxy](https://wiki.koha-community.org/wiki/Sandboxes) nebo GIT. Sandoxy jsou snadnou cestou, ale komplexnější opravy se tudy otestovat většinou nedají. Přikláníme se tedy k té druhé možnosti, tedy GITu.
+
+# Postup testování ve Virtualboxu
+Abychom vám celý postup zjednodušili, připravili jsme aplianci pro Virtualbox. Pokud nemáte ještě účet do Koha Bugzilly, [zřiďte si jej zde.](https://bugs.koha-community.org/bugzilla3/createaccount.cgi) 
+
+## Příprava prostředí pro testování
+* [stáhněte](https://www.virtualbox.org/wiki/Downloads) a naintalujte si poslední verzi Virtualboxu
+* stáhněte si aplianci Koha DevBox
+* naimportujte ji do Virtualboxu
+* spusťte DevBox
+* poznamenejte si hesla (správce root/root, uživatel koha/koha)
+* přihlaste se do DevBoxu buď přímo ve Virtualboxu (root/root) nebo přes SSH (ssh koha@IP_DEV_BOXu)
+

@@ -10,7 +10,7 @@ Pokud se přechodem na Koha nezměnila zásadním způsobem struktura záznamů,
 Může se stát, že se struktura záznamů s přechodem změní. Například dojde k přečíslování polí 001 je nutné pracovníky NKP o této změně informovat a dodat jim konverzní tabulku, aby mohlo dojít k opravě záznamů, které jsou již v SKC navazané na vaši knihovnu. Musí být zachován prolink do vašeho nového katalogu.
 
 ### Pokud chcete záznam začít posílat
-V tomto případě bude nejlepší kontaktovat paní PhDr. Evu Svobodovou mailem: eva.svobodova@nkp.cz) nebo telefonicky na čísle 221 663 207. Určitě si svámi domluví správný postup.
+V tomto případě bude nejlepší kontaktovat paní PhDr. Evu Svobodovou mailem: eva.svobodova@nkp.cz) nebo telefonicky na čísle 221 663 207. Určitě si s vámi domluví správný postup.
 
 ***
 

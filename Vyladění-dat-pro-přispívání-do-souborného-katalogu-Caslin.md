@@ -89,4 +89,4 @@ Toto vypíše všechny záznamy s chybně vyplněným konspektem, upravit je pot
 ![Modifikační šablona pro normalizaci konspektového pole 072](http://knihovni-system-koha.cz/images/pictures_wiki/KonspektModifikacniSablona2.png)
 
 
-Pomohl vám tento návod? Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

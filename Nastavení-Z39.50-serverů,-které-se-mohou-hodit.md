@@ -14,4 +14,4 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 
 Pokud potřebujete získávat záznamy z dalších zdrojů, které neposkytují Z39.50 přímo, můžete k tomu využít Jednotkou informační bránu. Tam si můžete vytvořit vlastní set z jednoho nebo více zdrojů. Více o této službě [na webu JIB.](http://info.jib.cz/pro-knihovny/prebirani-zaznamu/prebirani-zaznamu-prostrednictvim-jib)
 
-**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

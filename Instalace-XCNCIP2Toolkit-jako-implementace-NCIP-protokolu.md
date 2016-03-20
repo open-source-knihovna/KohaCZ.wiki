@@ -131,3 +131,5 @@ V případě nejasností při instalaci nebo dotazů kontaktujte vývojový tým
 Diskutovat můžete také on-line na našem Gitteru
 
 [![Join the chat at https://gitter.im/open.source.knihovna/KohaCZ](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+Pomohl vám tento návod? Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

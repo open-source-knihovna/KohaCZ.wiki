@@ -1,7 +1,7 @@
 **Zasílání záznamů do Souborného katalogu je jedním ze základních požadavků na knihovnu, která žádá o grant z progamu VISK. Pokud tedy již z programu nějaké finance čerpáte nebo projekt teprve připravujete, následujícím krokům se nevyhnete. Buďte kolegiální a sdílejte své záznamy, protože to ostatním knihovnám šetří práci při katalogizaci a vyřizování MVS.**
 Nejprve vyřešte technické prekvizitivy, které jsou [popsány v tomto článku](https://github.com/open-source-knihovna/KohaCZ/wiki/Nastaven%C3%AD-OAI-PMH-provideru-Koha-pro-Souborn%C3%BD-katalog-a-Centr%C3%A1ln%C3%AD-port%C3%A1l-knihoven).
 
-_Jen připomínáme, že od 1. května 2016 platí v ČR katalogizační pravidla RDA a požadovaný formát metadat je MARC21._
+_Jen připomínáme, že od 1. května 2015 platí v ČR [katalogizační pravidla RDA](https://www.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/rda) a požadovaný formát metadat je MARC21._
 
 # Dohoda s Národní knihovnou
 ### Pokud již vaše knihovny záznamy posílala

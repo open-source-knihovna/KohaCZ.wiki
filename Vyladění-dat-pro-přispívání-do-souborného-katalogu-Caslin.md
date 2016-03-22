@@ -1,6 +1,6 @@
 Zachovat absolutní čistotu a perfektní "kondici" dat není triviální, ale nanejvýš žádoucí ;) Primárním referenčním cílem pro nás je souborný katalog Caslin. Dosažení čistoty dat lze rozdělit do tří oblastí:
 
-1. Zajištění, aby do katalogu při přebírání záznamu neprošli chyby a nežádoucí data
+1. Zajištění, aby do katalogu při přebírání záznamu nedošlo k uložení nechtěných údajů, chyb a nežádoucích dat
 2. Zabezpečení katalogizačního procesu tak, aby eliminoval v co největší míře případne opomenutí katalogizátorů
 3. Dokázat vyfiltrovat chybná data a opravit je (ideálně hromadně/automatizovaně)
 

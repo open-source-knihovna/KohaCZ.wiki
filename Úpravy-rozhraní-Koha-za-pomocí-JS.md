@@ -5,6 +5,8 @@ Koha disponuje možností vkládat Javascript do stránek a měnit tak funkciona
 | **RDA autocomplete**    | Pole RDA 336, 337, 338 pro modul katalogizace formou rozbalovátka, které doplní zbytek souvisejících podpolí  |http://pastebin.com/BasME6GC
 | **Roletky pro indikátory**    | Autocomplete pro vyplnování indikátorů v katalogizaci.  |http://pastebin.com/5YTj9uSR
 | **ObálkyKnih v OPAC Kohy**    | Obálky v OPACu  |http://pastebin.com/0G8qRaGh
+| **Skrytí SQL příkazu ve výstupech**    | Zpřehlední výstupy tím, že skryje SQL příkaz  |`#sql_output { display: none; 
+}`
 
 Množství dalších úprav je [dostupných na Wiko Koha](https://wiki.koha-community.org/wiki/JQuery_Library) komunity.
 

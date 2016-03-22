@@ -6,3 +6,5 @@ Koha disponuje možností vkládat Javascript do stránek a měnit tak funkciona
 | **Roletky pro indikátory**    | Autocomplete pro vyplnování indikátorů v katalogizaci.  |https://gist.github.com/xmorave2/00c2fd77a47e1da85864
 
 Množství dalších úprav je [dostupných na Wiko Koha](https://wiki.koha-community.org/wiki/JQuery_Library) komunity.
+
+**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

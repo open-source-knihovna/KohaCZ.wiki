@@ -7,6 +7,6 @@ Koha disponuje možností vkládat Javascript do stránek a měnit tak funkciona
 | **ObálkyKnih v OPAC Kohy**    | Obálky v OPACu  |http://pastebin.com/0G8qRaGh
 | **Skrytí SQL příkazu ve výstupech**    | Zpřehlední výstupy tím, že skryje SQL příkaz  |http://pastebin.com/tFNV5Tqu
 
-Množství dalších úprav je [dostupných na Wiko Koha](https://wiki.koha-community.org/wiki/JQuery_Library) komunity.
+Množství dalších úprav je [dostupných na wiki Koha](https://wiki.koha-community.org/wiki/JQuery_Library) komunity.
 
 **Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

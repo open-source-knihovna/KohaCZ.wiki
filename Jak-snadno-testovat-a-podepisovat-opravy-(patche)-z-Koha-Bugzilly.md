@@ -15,6 +15,12 @@ Abychom vám celý postup zjednodušili, připravili jsme aplianci pro Virtualbo
 * poznamenejte si hesla (správce root/root, uživatel koha/koha)
 * přihlaste se do DevBoxu buď přímo ve Virtualboxu (root/root) nebo přes SSH (ssh koha@IP_DEV_BOXu)
 
+Nastevte GIT
+* zadejte `git config --global user.name "vaše jméno"`
+* zadejte `git config --global user.email "vas@email.com"`
+* zadejte`git config --global bz-tracker.bugs.koha-community.org.bz-user uživatelské jméno Bugzilla`
+* zadejte `git config --global bz-tracker.bugs.koha-community.org.bz-password heslo do Bugzilly`
+
 ## Testujeme = zanecháváme svoji stopu v Koha komunitě
 Nyní máte připravené prostředí a můžete přistoupit k samotnému testování. Vždy se dodržte "Test plan" (testovací plán), který by měl připravit tvůrce funkcionality nebo opravy. Pokud chybí raději požádejte tvůrce, aby jej vytvořil. Jen on ví, co se v kódu měnil a musí se tedy vyzkoušet.
 

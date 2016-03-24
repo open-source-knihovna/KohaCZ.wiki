@@ -9,7 +9,7 @@ Abychom vám celý postup zjednodušili, připravili jsme aplianci pro Virtualbo
 
 ## Příprava prostředí pro testování
 * [stáhněte](https://www.virtualbox.org/wiki/Downloads) a naintalujte si poslední verzi Virtualboxu
-* stáhněte si aplianci Koha DevBox
+* stáhněte si aplianci [Koha DevBox](https://owncloud.cesnet.cz/index.php/s/7Afz4xBe55WwBqn)
 * naimportujte ji do Virtualboxu
 * spusťte DevBox
 * poznamenejte si hesla (správce root/root, uživatel koha/koha)

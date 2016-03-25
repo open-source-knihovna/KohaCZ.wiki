@@ -10,3 +10,9 @@
 * z Clavia SQL
 * z Clavia DBF
 
+### Interoperabilita
+* [nastavení OAI-PMH](https://github.com/open-source-knihovna/KohaCZ/wiki/Nastaven%C3%AD-OAI-PMH-provideru-Koha-pro-Souborn%C3%BD-katalog-a-Centr%C3%A1ln%C3%AD-port%C3%A1l-knihoven) provideru
+* [NCIP](https://github.com/open-source-knihovna/KohaCZ/wiki/Instalace-XCNCIP2Toolkit-jako-implementace-NCIP-protokolu), Centrální portál knihoven
+* vhodné [zdroje Z39.50](https://github.com/open-source-knihovna/KohaCZ/wiki/Nastaven%C3%AD-Z39.50-server%C5%AF,-kter%C3%A9-se-mohou-hodit)
+
+

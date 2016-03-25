@@ -4,7 +4,7 @@
 ### Obecné
 * Český manuál k aktuální verzi systému Koha (3.22) [[naleznete zde|http://translate.koha-community.org/manual/3.22/cs/html-desktop]]. Překlad zatím není dokončen. Pomoci s překladem můžete [zde](http://translate.koha-community.org/cs/man322/)
 * Tuto Wiki můžete prohlížet také přes rozšíření pro Chrome [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
-* zeptejte se na technické záležitost české komunity online přes [![Gitter](https://badges.gitter.im/open-source-knihovna/KohaCZ.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+* zeptejte se na technické záležitost české komunity online přes [![Gitter](https://badges.gitter.im/open-source-knihovna/KohaCZ.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) = nutná registrace na Githubu.
 
 ### Převod dat do Kohy
 * z [KP-WIN](https://github.com/open-source-knihovna/KohaCZ/wiki/P%C5%99echod-z-KpWin-SQL)

@@ -6,7 +6,7 @@
 * Tuto Wiki můžete přes rozšíření pro Chrome [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 
 ### Převod dat do Kohy
-* z KP-WIN
+* z [KP-WIN](https://github.com/open-source-knihovna/KohaCZ/wiki/P%C5%99echod-z-KpWin-SQL)
 * z Clavia SQL
 * z Clavia DBF
 

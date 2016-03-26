@@ -1,9 +1,9 @@
 '''<pre>Tato stránka je ve výstavbě a nelze ji prozatím doporučit jako postup hodný následování.</pre>'''
 
 == Bibliografické záznamy ==
-Export provedeme tak, že otevřeme modul katalogizace (např. v menu Katalogizace -> Monografie) a potom z lišty nástrojů použijeme ikonu složky se zelenou šipkou nahoru - export. Vybereme potřebné parametry a chvíli čekáme. Nikde není vidět postup ale časem program zahlásí že je hotovo a kolik záznamů bylo vyexportováno.
+Export provedeme tak, že otevřeme modul katalogizace (např. v menu Katalogizace -> Monografie) a potom z lišty nástrojů použijeme ikonu složky se zelenou šipkou nahoru - export. Vybereme potřebné parametry a chvíli čekáme. Nikde není vidět postup, ale časem program zahlásí, že je hotovo a kolik záznamů bylo vyexportováno.
 
-Jako kódování češtiny je použito Win 1250, je třeba pomocí MarcEdit překódovat do UTF-8 nejlépe. Potom je potřeba udělat několik úprav dat, než bude možné je do Kohy importovat.
+Jako kódování češtiny je použito WIN 1250, je třeba překódovat do UTF-8 nejlépe za pomocí program MarcEdit. Potom je potřeba uprovést několik úprav dat, než bude možné je do Kohy importovat.
 *zformátovat datum v poli 980d (datum vložení svazky) z formátu "D.M.YYYY" do "YYYY-MM-DD" (iso). Použijeme funkci Tools->Edit subfield v MarcEdit. Vybereme pole 980, podpole d, do Field Data a Replace With vyplníme postupně tyto tři dvojice řetězců a pokaždé poté stiskneme tlačítko Replace Text. Musíme mít zaškrtnuté "Use regular expression" 
 {|
 !Field Data

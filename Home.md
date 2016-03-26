@@ -4,6 +4,7 @@
 ### Obecné
 * Český manuál k aktuální verzi systému Koha (3.22) [[naleznete zde|http://translate.koha-community.org/manual/3.22/cs/html-desktop]]. Překlad zatím není dokončen. Pomoci s překladem můžete [zde](http://translate.koha-community.org/cs/man322/)
 * Tuto Wiki můžete prohlížet také přes rozšíření pro Chrome [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
+* pokud se chcete naučit pracovat s GIT, stáhněte si tuhle [e-knihu](https://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf) od CZ-NIC
 * zeptejte se na technické záležitost české komunity online přes [![Gitter](https://badges.gitter.im/open-source-knihovna/KohaCZ.svg)](https://gitter.im/open-source-knihovna/KohaCZ?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) = nutná registrace na Githubu
 
 ### Převod dat do Kohy

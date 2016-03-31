@@ -91,6 +91,7 @@ Toto vypíše všechny záznamy s chybně vyplněným konspektem, upravit je pot
 **Označení vymazaných titulů**
 
 Pokud odepíšete poslední jednotku od titulu, je potřeba dát vědět Soubornému katalogu, že již daný titul nemáte ve fondu. Toho docílíte jednoduchou úpravou záznamu titulu. Do pole 910, podpole $p vložíte výraz "ODPIS". Pole pak vypadá nějak takto:
+
 910   $avase_sigla $x12345 $pODPIS
 
 Tuto změnu můžete provádět ručně nebo ji automatizovat za pomocí nástorje na hromadnou změnu záznamů.

@@ -10,8 +10,6 @@
 
 ### Převod dat do Kohy
 * z [KP-WIN](https://github.com/open-source-knihovna/KohaCZ/wiki/P%C5%99echod-z-KpWin-SQL)
-* z Clavia SQL
-* z Clavia DBF
 
 ### Interoperabilita
 * [nastavení OAI-PMH](https://github.com/open-source-knihovna/KohaCZ/wiki/Nastaven%C3%AD-OAI-PMH-provideru-Koha-pro-Souborn%C3%BD-katalog-a-Centr%C3%A1ln%C3%AD-port%C3%A1l-knihoven) provideru

@@ -37,7 +37,8 @@ _Pokud nechcete platit zbytečně mnoho, oslovte konkurenci nebo zvažte vlastn�
 ## Jak vybrat kvalitního poskytovatele? 
 
 Spolehlivý poskytovatel:
-* vám rád poskytne několik referencí, jiní zákazníci vám jistě sdělí své zkušenosti
+* vám rád poskytne několik referencí, kolegyně a kolegové z jiných knihoven vám jistě rádi sdělí své zkušenosti a doporuční kvalitního poskytovatele
+* cenová politika poskytovatele je transparetnní a vychází z rozsahu poskytnutých služeb = systém jako takový je zdarma
 * převede kompletně data z původního systému
 * vnímá knihovnu jako zákazníka, tedy na prvním místě, bude se vám snažit vyjít vstříc
 * poskytne školení pro vaše zaměstnance a dokumentaci
@@ -46,8 +47,8 @@ Spolehlivý poskytovatel:
 * umí přizpůsobit systém vašim specifickým požadavkům
 * komunikuje
 * umí vaši knihovnu zapojit do kooperativních projektů jako je Souborný katalog a CPK
-* se podílí na udržování a zlepšování systému Koha (vývoj, překlad, dokumentace atp.)
-* má férový přístup a nad konkurenci vítězí výhradně kvalitou a rozsahem svých služeb
+* se podílí na udržování a zlepšování systému Koha (vývoj, překlad, dokumentace atp.), protože jde o dílo mnoha spolupracujích subjektů
+* má férový přístup a nad konkurenci vítězí výhradně kvalitou, cenovou nabídkou a rozsahem svých služeb
 * nabízí řešení místo tvrzení "nejde to"
 
 _Ověřte si reference také u české komunity Koha na info@knihovni-system-koha.cz, jsme knihovníci a systém známe již od roku 2012. Jsme na vaší straně._

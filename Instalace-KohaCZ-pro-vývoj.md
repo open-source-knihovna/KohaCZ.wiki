@@ -72,7 +72,9 @@ Návod je napsán pro systém Debian jessie
     EOF
 
 `sudo mkdir -p /root/.vim/autoload /root/.vim/bundle`
+
 `sudo ln -s /home/$USER/.vim/autoload/pathogen.vim /root/.vim/autoload/`
+
 `sudo ln -s /home/$USER/.vim/bundle/vdebug /root/.vim/bundle/`
 
     sudo tee -a /root/.vimrc <<EOF

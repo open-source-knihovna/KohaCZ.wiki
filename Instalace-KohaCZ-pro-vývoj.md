@@ -10,11 +10,17 @@ Návod je napsán pro systém Debian jessie
 
 `sudo mv /tmp/KohaCZ /etc/koha/`
 
-`sudo a2enmod rewrite cgi mpm_itk && sudo service apache2 restart`
+`sudo a2dismod mpm_event mpm_worker && sudo a2enmod rewrite mpm_prefork mpm_itk cgi && sudo service apache2 start`
 
 `sudo koha-create --create-db test`
 
-`sudo cp /etc/koha/KohaCZ/installer/data/apache-dev.conf /etc/apache2/sites-available/996-koha.local.conf`
+`cd /etc/koha/KohaCZ/installer/data/mysql && cat kohastructure.sql sysprefs.sql  | sudo mysql --defaults-extra-file=/etc/mysql/koha-common.cnf koha_test`
+
+`sudo sed -ie '5931,5947d' /usr/share/koha/intranet/cgi-bin/installer/data/mysql/updatedatabase.pl`
+
+`sudo dpkg-reconfigure koha-common`
+
+`sudo cp /etc/koha/KohaCZ/installer/data/apache-dev.conf /etc/apache2/sites-available/test.conf`
 
 `sudo sed -i 's_/usr/share/koha/lib_/etc/koha/KohaCZ:/opt/Komodo-PerlRemoteDebugging-4.4.1-20896-linux-x86_g' /etc/koha/apache-shared.conf`
 
@@ -41,10 +47,6 @@ Návod je napsán pro systém Debian jessie
 `echo "Listen 8080" | sudo tee -a /etc/apache2/ports.conf`
 
 `echo "127.0.1.1 koha.local" | sudo tee -a /etc/hosts`
-
-`sudo rm /etc/apache2/sites-available/test.conf && sudo ln -s /etc/apache2/sites-available/996-koha.local.conf /etc/apache2/sites-available/test.conf`
-
-`sudo a2ensite 996-koha.local.conf && sudo a2dissite test.conf`
 
     sudo tee /usr/local/bin/tailkoha-intra <<EOF
     #!/bin/sh

@@ -28,6 +28,16 @@ Návod je napsán pro systém Debian jessie
 
 `sudo sed -i 's_/usr/share/koha/opac/cgi-bin/opac/_/etc/koha/KohaCZ/opac/_g' /etc/koha/apache-shared-opac.conf`
 
+`sudo sed -i 's_/usr/share/koha/intranet/cgi-bin_/etc/koha/KohaCZ/_g' /etc/koha/sites/test/koha-conf.xml`
+
+`sudo sed -i 's_/usr/share/koha/opac/cgi-bin/opac_/etc/koha/KohaCZ/opac/_g' /etc/koha/sites/test/koha-conf.xml`
+
+`sudo sed -i 's_/usr/share/koha/opac/htdocs/opac-tmpl_/etc/koha/KohaCZ/koha-tmpl/opac-tmpl/_g' /etc/koha/sites/test/koha-conf.xml`
+
+`sudo sed -i 's_/usr/share/koha/intranet/htdocs/intranet-tmpl_/etc/koha/KohaCZ/koha-tmpl/intranet-tmpl/_g' /etc/koha/sites/test/koha-conf.xml`
+
+`sudo sed -i 's_/usr/share/koha/intranet/htdocs/intranet-tmpl/prog/en/includes/_/etc/koha/KohaCZ/koha-tmpl/_g' /etc/koha/sites/test/koha-conf.xml`
+
 `echo "Listen 8080" | sudo tee -a /etc/apache2/ports.conf`
 
 `echo "127.0.1.1 koha.local" | sudo tee -a /etc/hosts`

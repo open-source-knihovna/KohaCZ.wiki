@@ -71,4 +71,22 @@ Návod je napsán pro systém Debian jessie
     call pathogen#helptags()
     EOF
 
+`sudo mkdir -p /root/.vim/autoload /root/.vim/bundle`
+`sudo ln -s /home/$USER/.vim/autoload/pathogen.vim /root/.vim/autoload/`
+`sudo ln -s /home/$USER/.vim/bundle/vdebug /root/.vim/bundle/`
+
+    sudo tee -a /root/.vimrc <<EOF
+    execute pathogen#infect()
+    syntax on
+    colorscheme industry
+    filetype plugin indent on
+
+    call pathogen#helptags()
+    EOF
+
 `sudo service apache2 restart`
+
+    echo "Installation is complete ! :)" && \
+    echo "Now go to http://koha.local:8080 & enter these credentials:" && \
+    echo "Username: $(sudo xmlstarlet sel -t -v 'yazgfs/config/user' /etc/koha/sites/test/koha-conf.xml)" && \
+    echo "Password: $(sudo xmlstarlet sel -t -v 'yazgfs/config/pass' /etc/koha/sites/test/koha-conf.xml)"

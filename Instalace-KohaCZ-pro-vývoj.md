@@ -1,0 +1,74 @@
+Návod je napsán pro systém Debian jessie
+----------------------------------------
+`wget -q -O- http://debian.koha-community.org/koha/gpg.asc | sudo apt-key add -`
+
+`echo "deb http://debian.koha-community.org/koha stable main" | sudo tee /etc/apt/sources.list.d/koha.list`
+
+`sudo apt-get update && sudo apt-get install mysql-server koha-common koha-deps koha-perldeps git vim apache2 sudo sed curl`
+
+`cd /tmp && git clone https://github.com/open-source-knihovna/KohaCZ.git`
+
+`sudo mv /tmp/KohaCZ /etc/koha/`
+
+`sudo a2enmod rewrite cgi mpm_itk && sudo service apache2 restart`
+
+`sudo koha-create --create-db test`
+
+`sudo cp /etc/koha/KohaCZ/installer/data/apache-dev.conf /etc/apache2/sites-available/996-koha.local.conf`
+
+`sudo sed -i 's_/usr/share/koha/lib_/etc/koha/KohaCZ:/opt/Komodo-PerlRemoteDebugging-4.4.1-20896-linux-x86_g' /etc/koha/apache-shared.conf`
+
+`sudo sed -i 's_/usr/share/koha/intranet/htdocs_/etc/koha/KohaCZ/koha-tmpl_g' /etc/koha/apache-shared-intranet.conf`
+
+`sudo sed -i 's_/usr/share/koha/intranet/cgi-bin/search.pl_/etc/koha/KohaCZ/catalogue/search.pl_g' /etc/koha/apache-shared-intranet.conf`
+
+`sudo sed -i 's_/usr/share/koha/intranet/cgi-bin/_/etc/koha/KohaCZ/_g' /etc/koha/apache-shared-intranet.conf`
+
+`sudo sed -i 's_/usr/share/koha/opac/htdocs_/etc/koha/KohaCZ/koha-tmpl_g' /etc/koha/apache-shared-opac.conf`
+
+`sudo sed -i 's_/usr/share/koha/opac/cgi-bin/opac/_/etc/koha/KohaCZ/opac/_g' /etc/koha/apache-shared-opac.conf`
+
+`echo "Listen 8080" | sudo tee -a /etc/apache2/ports.conf`
+
+`echo "127.0.1.1 koha.local" | sudo tee -a /etc/hosts`
+
+`sudo rm /etc/apache2/sites-available/test.conf && sudo ln -s /etc/apache2/sites-available/996-koha.local.conf /etc/apache2/sites-available/test.conf`
+
+`sudo a2ensite 996-koha.local.conf && sudo a2dissite test.conf`
+
+    sudo tee /usr/local/bin/tailkoha-intra <<EOF
+    #!/bin/sh
+    tailf -n 30 /var/log/koha/test/intranet-error.log
+    EOF
+
+`sudo chmod +x /usr/local/bin/tailkoha-intra`
+
+    sudo tee /usr/local/bin/tailkoha-opac <<EOF
+    #!/bin/sh
+    tailf -n 30 /var/log/koha/test/opac-error.log
+    EOF
+
+`sudo chmod +x /usr/local/bin/tailkoha-opac`
+
+`sudo chmod g+r /var/log/koha -R && sudo chgrp test-koha /var/log/koha -R && sudo usermod -a -G test-koha "$USER"`
+
+`cd /tmp && wget http://downloads.activestate.com/Komodo/releases/archive/4.x/4.4.1/remotedebugging/Komodo-PerlRemoteDebugging-4.4.1-20896-linux-x86.tar.gz && tar xzf Komodo-PerlRemoteDebugging-4.4.1-20896-linux-x86.tar.gz`
+
+`sudo mv Komodo-PerlRemoteDebugging-4.4.1-20896-linux-x86* /opt/`
+
+`sudo apt-get install vim-python-jedi`
+
+`mkdir -p ~/.vim/autoload ~/.vim/bundle && curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim`
+
+`cd ~/.vim/bundle && git clone https://github.com/joonty/vdebug.git`
+
+    tee -a ~/.vimrc <<EOF
+    execute pathogen#infect()
+    syntax on
+    colorscheme industry
+    filetype plugin indent on
+
+    call pathogen#helptags()
+    EOF
+
+`sudo service apache2 restart`

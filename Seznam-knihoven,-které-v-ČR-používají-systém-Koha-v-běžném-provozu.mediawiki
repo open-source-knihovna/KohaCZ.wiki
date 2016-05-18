@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě 24 českách knihoven.
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě !24 českých knihoven všech typů.
 
 {|
 !Pořadí

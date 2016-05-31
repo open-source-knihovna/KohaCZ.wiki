@@ -1,0 +1,22 @@
+# KohaCon16, Soluň, Řecko
+
+## Souhrn dostupných prezentací a informací
+### den 1., 30. května 2016
+* [New users, old problems? : Aristotle University Library staff’s satisfaction of Koha](http://blog.bigballofwax.co.nz/2016/05/30/kohacon16-day-1-new-users-old-problems-aristotle-university-library-staffs-satisfaction-of-koha/) : Aristotle University Library staff’s satisfaction of Koha
+* [EBSCO Discovery Service Koha Plugin: New Features and Apps](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-ebsco-discovery-service-koha-plugin-new-features-and-apps/): New Features and Apps
+* [Migrating from WinISIS to Koha – a case study](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-migrating-from-winisis-to-koha-a-case-study/)a – a case study
+* [HORIZON to Koha data migration: technical issues and challenges](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/): the Dimitris & Aliki Perrotis Library case
+* [Setting up a new ILS using Koha: the case of the National Library of Greece](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/)
+* [Let's Encrypt Koha!](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
+
+### den 2., 31. května 2016
+* Koha Community Organisation[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
+* [Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
+* [Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/)
+* [How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/)
+* Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
+* [Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA
+* Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/)
+* 
+
+### den 3., 1. června 2016

@@ -2,7 +2,7 @@
 
 ## Souhrn dostupných prezentací a informací
 ### den 1., 30. května 2016
-* [http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-1-the-application-of-foss-in-libraries-a-hope-through-the-crisis/](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-1-the-application-of-foss-in-libraries-a-hope-through-the-crisis/): a hope through the crisis | [Prezentace v PDF](http://www.slideshare.net/tsiavos/coha-con2016pdf)
+* [The application of FOSS in Libraries: a hope through the crisis: a hope through the crisis](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-1-the-application-of-foss-in-libraries-a-hope-through-the-crisis/) | [Prezentace v PDF](http://www.slideshare.net/tsiavos/coha-con2016pdf)
 * [New users, old problems? : Aristotle University Library staff’s satisfaction of Koha](http://blog.bigballofwax.co.nz/2016/05/30/kohacon16-day-1-new-users-old-problems-aristotle-university-library-staffs-satisfaction-of-koha/) : Aristotle University Library staff’s satisfaction of Koha
 * [EBSCO Discovery Service Koha Plugin: New Features and Apps](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-ebsco-discovery-service-koha-plugin-new-features-and-apps/): New Features and Apps
 * [Migrating from WinISIS to Koha – a case study](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-migrating-from-winisis-to-koha-a-case-study/)a – a case study

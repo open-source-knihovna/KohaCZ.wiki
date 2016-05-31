@@ -12,7 +12,7 @@
 * Mirko Tietgen/[Let's Encrypt Koha!](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-lets-encrypt-koha/)
 
 ### den 2., 31. května 2016
-* Paul Poulain and Jonathan Druart /n[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-community-organisation/)
+* Paul Poulain and Jonathan Druart/[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-community-organisation/)
 * [Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
 * Stefano Bargioni /[Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/) | [Prezentace](https://docs.google.com/presentation/d/1TDWnll6zJbtF8cdVBCcI41bMvMmNyUc3mBHKmCrF3-U/edit#slide=id.p)
 * Sonia Bouis/[How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/)

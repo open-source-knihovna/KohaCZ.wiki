@@ -14,7 +14,7 @@
 ### den 2., 31. května 2016
 * Koha Community Organisation[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
 * [Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
-* [Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/)
+* Stefano Bargioni /[Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/)
 * Sonia Bouis/[How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/)
 * Filippos Kolovos/Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
 * Despoina Gkogkou/[Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA

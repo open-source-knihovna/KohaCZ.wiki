@@ -16,7 +16,7 @@
 * [Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
 * [Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/)
 * [How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/)
-* Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
+* Filippos Kolovos: Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
 * [Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA
 * Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/)
 * [Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience

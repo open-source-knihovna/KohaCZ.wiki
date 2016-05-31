@@ -20,6 +20,7 @@
 * Despoina Gkogkou/[Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA
 * Sher Afzal Khan/Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/)
 * Galetsi Panagiota/[Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience
+* Ann-Marie Breaux/[Koha and Books: the YBP Advantage](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-and-books-the-ybp-advantage/)
 
 ### den 3., 1. června 2016
 * TO DO

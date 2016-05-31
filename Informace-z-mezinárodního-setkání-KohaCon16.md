@@ -9,7 +9,7 @@
 * [Migrating from WinISIS to Koha – a case study](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-migrating-from-winisis-to-koha-a-case-study/)a – a case study
 * [HORIZON to Koha data migration: technical issues and challenges](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/): the Dimitris & Aliki Perrotis Library case
 * [Setting up a new ILS using Koha: the case of the National Library of Greece](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/)
-* [Let's Encrypt Koha!](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
+* Mirko Tietgen/[Let's Encrypt Koha!](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
 
 ### den 2., 31. května 2016
 * Koha Community Organisation[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)

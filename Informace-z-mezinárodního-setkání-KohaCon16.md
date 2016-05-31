@@ -22,3 +22,4 @@
 * [Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience
 
 ### den 3., 1. června 2016
+* TO DO

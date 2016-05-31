@@ -2,7 +2,7 @@
 
 ## Souhrn dostupných prezentací a informací
 ### den 1., 30. května 2016
-* Theodoros Theodoropoulos: [Opting for an open source ILS](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-2-opting-for-an-open-source-ils-auth-librarys-transition-to-koha/) : AUTh Library’s transition to Koha
+* Theodoros Theodoropoulos/[Opting for an open source ILS](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-2-opting-for-an-open-source-ils-auth-librarys-transition-to-koha/) : AUTh Library’s transition to Koha
 * [The application of FOSS in Libraries: a hope through the crisis: a hope through the crisis](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-1-the-application-of-foss-in-libraries-a-hope-through-the-crisis/) | [Prezentace v PDF](http://www.slideshare.net/tsiavos/coha-con2016pdf)
 * [New users, old problems? : Aristotle University Library staff’s satisfaction of Koha](http://blog.bigballofwax.co.nz/2016/05/30/kohacon16-day-1-new-users-old-problems-aristotle-university-library-staffs-satisfaction-of-koha/) : Aristotle University Library staff’s satisfaction of Koha
 * [EBSCO Discovery Service Koha Plugin: New Features and Apps](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-ebsco-discovery-service-koha-plugin-new-features-and-apps/): New Features and Apps
@@ -16,8 +16,8 @@
 * [Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
 * [Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/)
 * [How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/)
-* Filippos Kolovos: Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
-* [Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA
+* Filippos Kolovos/Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
+* Despoina Gkogkou/[Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA
 * Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/)
 * [Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience
 

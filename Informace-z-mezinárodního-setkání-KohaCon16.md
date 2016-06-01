@@ -23,4 +23,5 @@
 * Ann-Marie Breaux/[Koha and Books: the YBP Advantage](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-and-books-the-ybp-advantage/)
 
 ### den 3., 1. června 2016
-* TO DO
+* [BIBFRAME: MARC replacement and much more!](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-bibframe-marc-replacement-and-much-more/)
+* 

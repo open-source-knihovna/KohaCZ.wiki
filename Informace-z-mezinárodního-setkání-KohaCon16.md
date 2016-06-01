@@ -29,3 +29,4 @@
 * Paul Poulain/[Managing digital and physical collections: interfacing Coral and Koha](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-managing-digital-and-physical-collections-interfacing-coral-and-koha/)
 * Ron Burns/[A new open source library platform: building and integrating microservices](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day3-a-new-open-source-library-platform-building-and-integrating-microservices/)
 * Georgia Katsarou/[10 years of Koha in Greece: from solitude to solidarity?](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day-3-10-years-of-koha-in-greece-from-solitude-to-solidarity/)
+* Sofia Zapounidou/[Working towards a Koha Greek Users’ Group](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day-3-working-towards-a-koha-greek-users-group/)

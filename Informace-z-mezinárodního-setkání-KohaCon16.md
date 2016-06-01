@@ -26,3 +26,4 @@
 * [BIBFRAME: MARC replacement and much more!](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-bibframe-marc-replacement-and-much-more/)
 * Sonia Bouis/[Koha Sandboxes](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-koha-sandboxes/)
 * Mengü Yazıcıoğlu/Largest Koha Installation, [Experiences of 1126 Public Libraries of Turkey](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-largest-koha-installation-experiences-of-1126-public-libraries-of-turkey/)
+* Paul Poulain/[Managing digital and physical collections: interfacing Coral and Koha](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-managing-digital-and-physical-collections-interfacing-coral-and-koha/)

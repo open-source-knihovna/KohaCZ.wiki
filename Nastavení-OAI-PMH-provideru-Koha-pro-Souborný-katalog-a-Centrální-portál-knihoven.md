@@ -23,8 +23,9 @@ _Koha -> Administrace -> Konfigurace OAI -> Nový Soubor_
 | Volba       | hodnota           |
 | ------------- |:-------------:|
 | setSpec      | **NKP** |
-| SetName      | **souborný katalog** |
+| SetName      | **Souborný katalog** |
 
+Takto pak vypadá vyplněná tabulka s parametru OAI setu:
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_NKP.jpg)
 
 Dále musíme nastavit mapování (Definovat mapování), které stanoví množinu dokumentů, které budou v OAI setu. Příklad uvádí případ, kdy do setu chcete zahrnout jen ty záznamy, které mají v poli 993 a podpoli $y hodnotu (kód typu dokumentu), která do OAI chcete zahrnout. Našem příkladě je to "KN", což znamená jen monografie. Kód zadejte podle své instalace. Další podmínky přidáte kliknutím na "OR".

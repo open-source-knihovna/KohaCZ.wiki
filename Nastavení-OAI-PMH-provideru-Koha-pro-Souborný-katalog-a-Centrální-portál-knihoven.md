@@ -42,6 +42,7 @@ V případě, že chceme set přegeneravat (před shrabováním)
 `/usr/share/koha/bin/migration_tools/build_oai_sets.pl -i`
 
 **Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu. Například může vypadat takto:
+
 `40 18 * * * root koha-foreach --enabled /usr/share/koha/bin/migration_tools/build_oai_sets.pl -i -r
 `
 ### Test funkčnosti

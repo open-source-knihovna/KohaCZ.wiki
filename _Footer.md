@@ -1,1 +1,1 @@
-www.knihovni-system-koha.cz | www.koha-community.cz
+www.koha.cz | www.koha-community.cz

@@ -22,7 +22,7 @@ _Koha -> Administrace -> Konfigurace OAI -> Nový Soubor_
 
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_NKP.jpg)
 
-Dále musíme nastavit mapování (Definovat mapování), které stanoví množinu dokumentů, které budou v OAI setu. Příklad uvádí případ, kdy do setu chcete zahrnout jen ty záznamy, které mají v poli 993 a podpoli $y hodnotu (kód typu dokumentu), která do OAI chcete zahrnout. Našem příkladě je to "KN" Kód zadejte podle své instalace. Což znamená jen monografie. Další podmínky přidáte kliknutím na "OR".
+Dále musíme nastavit mapování (Definovat mapování), které stanoví množinu dokumentů, které budou v OAI setu. Příklad uvádí případ, kdy do setu chcete zahrnout jen ty záznamy, které mají v poli 993 a podpoli $y hodnotu (kód typu dokumentu), která do OAI chcete zahrnout. Našem příkladě je to "KN", což znamená jen monografie. Kód zadejte podle své instalace. Další podmínky přidáte kliknutím na "OR".
 
 ![Mapovani OAI](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_mapovani.jpg)
 

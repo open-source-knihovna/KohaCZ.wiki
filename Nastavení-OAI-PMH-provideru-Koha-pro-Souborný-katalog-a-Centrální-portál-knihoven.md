@@ -19,6 +19,7 @@ Soubor by měl mít práva 644.
 ### Nastavení OAI setu
 
 _Koha -> Administrace -> Konfigurace OAI -> Nový Soubor_
+Např.: setSpec: NKP, SetName: “Souborný katalog”
 
 ![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_NKP.jpg)
 

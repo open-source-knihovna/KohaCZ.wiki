@@ -41,8 +41,9 @@ V případě, že chceme set přegeneravat (před shrabováním)
 
 `/usr/share/koha/bin/migration_tools/build_oai_sets.pl -i`
 
-**Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu.
-
+**Poznámka:** Automatizovat přegenerování můžete docílit snadno, přidáním příkazu do CRONu. Například může vypadat takto:
+`40 18 * * * root koha-foreach --enabled /usr/share/koha/bin/migration_tools/build_oai_sets.pl -i -r
+`
 ### Test funkčnosti
 Váš OAI provider nyní běží na http://URL_vaseho_Koha_OPAC/cgi-bin/koha/oai.pl Po zadání dostanete výsledek odpovídající prázdnému dotazu
 

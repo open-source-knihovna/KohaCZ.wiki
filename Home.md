@@ -10,7 +10,7 @@
 
 ### Převod dat do Kohy
 * z [KP-WIN](https://github.com/open-source-knihovna/KohaCZ/wiki/P%C5%99echod-z-KpWin-SQL)
-* [konverzní skript](https://gist.github.com/black23/34647ba2e43e0a10ba29fb7f34b34800) v Pythonu na konverzi TAGových záznamů do formátu čitelného MarcEditem, použijete (nejenú při příjmu regionálních výměnných souborů, kde se nestandardizovaný TAG používá.
+* [konverzní skript](https://gist.github.com/black23/34647ba2e43e0a10ba29fb7f34b34800) v Pythonu na konverzi TAGových záznamů do formátu čitelného MarcEditem, použijete například při příjmu regionálních výměnných souborů. Právě pro přenos záznamů v rámci regionálních výměnných souborů používají některé české knihovní systémy, místo stardardizovaných (ISO 2709) nebo strojově čitelných formátů (MARCXML), nestandardizovaný TAGový formát.
 
 ### Interoperabilita
 * [nastavení OAI-PMH](https://github.com/open-source-knihovna/KohaCZ/wiki/Nastaven%C3%AD-OAI-PMH-provideru-Koha-pro-Souborn%C3%BD-katalog-a-Centr%C3%A1ln%C3%AD-port%C3%A1l-knihoven) provideru

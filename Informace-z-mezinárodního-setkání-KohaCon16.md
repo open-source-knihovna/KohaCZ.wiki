@@ -2,7 +2,7 @@
 
 ## Souhrn dostupných prezentací a informací
 ### den 1., 30. května 2016
-* Theodoros Theodoropoulos/[Opting for an open source ILS](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-2-opting-for-an-open-source-ils-auth-librarys-transition-to-koha/) : AUTh Library’s transition to Koha
+* Theodoros Theodoropoulos/[Opting for an open source ILS](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-2-opting-for-an-open-source-ils-auth-librarys-transition-to-koha/) : AUTh Library’s transition to Koha | [video](http://www.livemedia.com/video/236763)
 * Prodromos Tsiavos/[The application of FOSS in Libraries: a hope through the crisis: a hope through the crisis](http://blog.bigballofwax.co.nz/2016/05/30/kohacon-day-1-the-application-of-foss-in-libraries-a-hope-through-the-crisis/) | [Prezentace v PDF](http://www.slideshare.net/tsiavos/coha-con2016pdf)
 * Ionna Milotsi/[New users, old problems? : Aristotle University Library staff’s satisfaction of Koha](http://blog.bigballofwax.co.nz/2016/05/30/kohacon16-day-1-new-users-old-problems-aristotle-university-library-staffs-satisfaction-of-koha/) : Aristotle University Library staff’s satisfaction of Koha
 * Alvet Miranda/[EBSCO Discovery Service Koha Plugin: New Features and Apps](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-ebsco-discovery-service-koha-plugin-new-features-and-apps/): New Features and Apps

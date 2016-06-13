@@ -10,7 +10,7 @@
 * Iro Sotiriadou/[HORIZON to Koha data migration: technical issues and challenges](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/): the Dimitris & Aliki Perrotis Library case | [video](http://www.livemedia.com/video/236828)
 * Mathios Stratis/[Setting up a new ILS using Koha: the case of the National Library of Greece](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/) | [video](http://www.livemedia.com/video/236845)
 * Mirko Tietgen/[Let's Encrypt Koha!](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-lets-encrypt-koha/) | [video](http://www.livemedia.com/video/236847)
-* Round table [video](http://www.livemedia.com/video/236850)
+* Round table | [video](http://www.livemedia.com/video/236850)
 
 ### den 2., 31. května 2016
 * Paul Poulain, Jonathan Druart/[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-community-organisation/) | [video](http://www.livemedia.com/video/236899)
@@ -22,13 +22,16 @@
 * Sher Afzal Khan/Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/) | [video](http://www.livemedia.com/video/237015)
 * Galetsi Panagiota & Chrisoula Karakitsiou/[Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience | [video](http://www.livemedia.com/video/237017)
 * Ann-Marie Breaux/[Koha and Books: the YBP Advantage](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-and-books-the-ybp-advantage/) | [video](http://www.livemedia.com/video/237066)
-* Round table [video](http://www.livemedia.com/video/237070)
+* Round table | [video](http://www.livemedia.com/video/237070)
 
 ### den 3., 1. června 2016
-* Joy Nelson, Jesse Weaver/[BIBFRAME: MARC replacement and much more!](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-bibframe-marc-replacement-and-much-more/)
-* Sonia Bouis/[Koha Sandboxes](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-koha-sandboxes/)
-* Mengü Yazıcıoğlu/Largest Koha Installation, [Experiences of 1126 Public Libraries of Turkey](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-largest-koha-installation-experiences-of-1126-public-libraries-of-turkey/)
-* Paul Poulain/[Managing digital and physical collections: interfacing Coral and Koha](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-managing-digital-and-physical-collections-interfacing-coral-and-koha/)
-* Ron Burns/[A new open source library platform: building and integrating microservices](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day3-a-new-open-source-library-platform-building-and-integrating-microservices/)
-* Georgia Katsarou/[10 years of Koha in Greece: from solitude to solidarity?](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day-3-10-years-of-koha-in-greece-from-solitude-to-solidarity/)
-* Sofia Zapounidou/[Working towards a Koha Greek Users’ Group](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day-3-working-towards-a-koha-greek-users-group/)
+* Christopher Cormack/Growing the Koha Community | [video](http://www.livemedia.com/video/237213)
+* Joy Nelson, Jesse Weaver/[BIBFRAME: MARC replacement and much more!](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-bibframe-marc-replacement-and-much-more/)| [video](http://www.livemedia.com/video/238220)
+* Sonia Bouis/[Koha Sandboxes](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-koha-sandboxes/) | [video](http://www.livemedia.com/video/238235)
+* Mengü Yazıcıoğlu/Largest Koha Installation, [Experiences of 1126 Public Libraries of Turkey](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-largest-koha-installation-experiences-of-1126-public-libraries-of-turkey/) | [video](http://www.livemedia.com/video/238239)
+* Paul Poulain/[Managing digital and physical collections: interfacing Coral and Koha](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-managing-digital-and-physical-collections-interfacing-coral-and-koha/) | [video](http://www.livemedia.com/video/238245)
+* Ron Burns/[A new open source library platform: building and integrating microservices](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day3-a-new-open-source-library-platform-building-and-integrating-microservices/) | [video](http://www.livemedia.com/video/238259)
+* Georgia Katsarou/[10 years of Koha in Greece: from solitude to solidarity?](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day-3-10-years-of-koha-in-greece-from-solitude-to-solidarity/) | [video](http://www.livemedia.com/video/238260)
+* Sofia Zapounidou/[Working towards a Koha Greek Users’ Group](http://blog.bigballofwax.co.nz/2016/06/02/kohacon16-day-3-working-towards-a-koha-greek-users-group/) | [video](http://www.livemedia.com/video/238267)
+* Diskuze | [video](http://www.livemedia.com/video/238272)
+* Round table | [video](http://www.livemedia.com/video/238285)

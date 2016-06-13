@@ -10,6 +10,7 @@
 * Iro Sotiriadou/[HORIZON to Koha data migration: technical issues and challenges](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/): the Dimitris & Aliki Perrotis Library case | [video](http://www.livemedia.com/video/236828)
 * Mathios Stratis/[Setting up a new ILS using Koha: the case of the National Library of Greece](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-setting-up-a-new-ils-using-koha-the-case-of-the-national-library-of-greece/) | [video](http://www.livemedia.com/video/236845)
 * Mirko Tietgen/[Let's Encrypt Koha!](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-1-lets-encrypt-koha/) | [video](http://www.livemedia.com/video/236847)
+* Round table [video](http://www.livemedia.com/video/236850)
 
 ### den 2., 31. května 2016
 * Paul Poulain, Jonathan Druart/[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-community-organisation/)

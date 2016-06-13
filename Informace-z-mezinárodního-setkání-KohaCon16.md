@@ -13,15 +13,16 @@
 * Round table [video](http://www.livemedia.com/video/236850)
 
 ### den 2., 31. května 2016
-* Paul Poulain, Jonathan Druart/[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-community-organisation/)
-* [Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/)
-* Stefano Bargioni /[Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/) | [Prezentace](https://docs.google.com/presentation/d/1TDWnll6zJbtF8cdVBCcI41bMvMmNyUc3mBHKmCrF3-U/edit#slide=id.p)
-* Sonia Bouis/[How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/)
-* Filippos Kolovos/Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) 
-* Despoina Gkogkou/[Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA
-* Sher Afzal Khan/Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/)
-* Galetsi Panagiota/[Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience
-* Ann-Marie Breaux/[Koha and Books: the YBP Advantage](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-and-books-the-ybp-advantage/)
+* Paul Poulain, Jonathan Druart/[Koha Community Organisation](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-community-organisation/) | [video](http://www.livemedia.com/video/236899)
+* Brendan Gallagher/[Koha International Fund ](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-koha-international-fund/) | [video](http://www.livemedia.com/video/236900)
+* Stefano Bargioni /[Promoting Koha the Open Source Way: the Koha Gruppo Italiano](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-promoting-koha-the-open-source-way-the-koha-gruppo-italiano/) | [Prezentace](https://docs.google.com/presentation/d/1TDWnll6zJbtF8cdVBCcI41bMvMmNyUc3mBHKmCrF3-U/edit#slide=id.p) | [video](http://www.livemedia.com/video/236973)
+* Sonia Bouis/[How a local Koha users association can promote and support Koha](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-how-a-local-koha-users-association-can-promote-and-support-koha/) | [video](http://www.livemedia.com/video/236976)
+* Filippos Kolovos/Migrating to Koha. [University of Macedonia Library Experience](http://blog.bigballofwax.co.nz/2016/05/31/kohacon16-day-2-migrating-to-koha-university-of-macedonia-library-experience/) | [video](http://www.livemedia.com/video/236986)
+* Despoina Gkogkou/[Increasing traceability of physical library items through Koha](http://blog.bigballofwax.co.nz/2016/06/01/increasing-traceability-of-physical-library-items-through-koha-the-case-of-selida/): the case of SELIDA | [video](http://www.livemedia.com/video/237010)
+* Sher Afzal Khan/Koha Implementation projects: [An Experience from Pakistan](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-implementation-projects-an-experience-from-pakistan/) | [video](http://www.livemedia.com/video/237015)
+* Galetsi Panagiota & Chrisoula Karakitsiou/[Koha in FEMM-TH Library](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-in-femm-th-library-an-open-source-integrated-library-system-experience/). An Open Source Integrated Library System experience | [video](http://www.livemedia.com/video/237017)
+* Ann-Marie Breaux/[Koha and Books: the YBP Advantage](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-2-koha-and-books-the-ybp-advantage/) | [video](http://www.livemedia.com/video/237066)
+* Round table [video](http://www.livemedia.com/video/237070)
 
 ### den 3., 1. června 2016
 * Joy Nelson, Jesse Weaver/[BIBFRAME: MARC replacement and much more!](http://blog.bigballofwax.co.nz/2016/06/01/kohacon16-day-3-bibframe-marc-replacement-and-much-more/)

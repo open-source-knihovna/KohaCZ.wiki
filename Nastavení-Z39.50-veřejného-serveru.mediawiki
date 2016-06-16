@@ -1,0 +1,2 @@
+V souboru /etc/koha/sites/instance_name/koha-conf.xml `<listen id="publicserver">tcp:@:9998</listen>`
+

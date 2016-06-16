@@ -60,5 +60,4 @@ Options: search present delSet triggerResourceCtrl scan sort extendedServices na
 
 Elapsed: 0.002333
 
-
-
+### 9. otestujte připojení  Z-klientem (například z jiné instalace Koha)

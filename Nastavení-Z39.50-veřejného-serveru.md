@@ -23,15 +23,19 @@
 `<host>localhost</host>`
 
 
-### v /etc/koha/sites/jmeno_instance/zebra-biblios-dom.cfg zakomentujte sekce heslo
+### v /etc/koha/sites/jmeno_instance/zebra-biblios-dom.cfg zakomentujte sekci heslo
 
 `#passwd: /etc/koha/sites/instance_name/zebra.passwd`
 
 
-### poté restartujet Zebru
+### poté restartujte Zebru
 
 `koha-restart-zebra jmeno_instance`
 `<port>9998</port>`
 
+### ve firewallu Debianu povolte port, který jste nastavili výše
+
+`iptables -I INPUT 1 -p tcp --dport 9998 -j ACCEPT`
+`iptables-save`
 
 

@@ -1,9 +1,10 @@
-Zdeje seznam několika základních Z-serverů, které se vám mohou hodit při katalogizaci v systému Koha.
+Zde je seznam několika základních Z-serverů, které se vám mohou hodit při katalogizaci v systému Koha.
 
 Nastavíte v _Administrace/Z39.50/SRU servery_
 
 | Server       | hostitel: port           | databáze |syntaxe | kódování |typ záznamu | typ serveru
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| **SPIDER**    | spider.koha.cloud:9991 |biblios |USMARC | UTF8 | bibliografický | Z39.50
 | **Autority NKP**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50
 | **CASLIN**    | aleph.nkp.cz:9991 |skc-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **CNB**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50

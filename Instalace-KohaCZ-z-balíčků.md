@@ -1,3 +1,5 @@
+Nejnovější verze balíčku je KohaCZ 3.22.7
+
 ### Obecně o balíčcích
 Instalace z balíčků je jednoduchá. Aktuálně jsou k dispozici balíčky pro architektury:
 * amd64

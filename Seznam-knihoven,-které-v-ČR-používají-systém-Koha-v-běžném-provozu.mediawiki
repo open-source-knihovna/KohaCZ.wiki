@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''52 českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''53 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -7,6 +7,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|53.
+|Svobodná knihovna
+|2016
+|žádný
+|vlastní: dobrovolníci
+|http://knihovna.s.cz
 |-
 |45. - 52.
 |8 obecních a místních knihoven regionu lanškrounsko

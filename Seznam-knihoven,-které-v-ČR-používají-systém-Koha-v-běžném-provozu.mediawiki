@@ -8,6 +8,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|54.
+|Městská knihovna Varnsdorf
+|2016
+|žádný
+|firma: R-Bit Technology, s.r.o.
+|Ing. Ilona Martinovská
+|-
 |53.
 |Svobodná knihovna
 |2016

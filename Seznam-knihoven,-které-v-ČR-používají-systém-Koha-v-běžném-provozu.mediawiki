@@ -97,7 +97,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |1. 9. 2015
 |TinLib
 |vlastní
-|Mgr. Barbora Lichancová
+|Mgr. Michal Fojtík
 |-
 |07.
 |Městská knihovna Frenštát pod Radhoštěm

@@ -11,7 +11,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |54.
 |Městská knihovna Varnsdorf
 |2016
-|žádný
+|ClavusSQL
 |firma: R-Bit Technology, s.r.o.
 |Ing. Ilona Martinovská
 |-

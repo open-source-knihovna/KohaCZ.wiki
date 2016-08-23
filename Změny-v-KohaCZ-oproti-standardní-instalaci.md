@@ -7,7 +7,7 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Sjednocení vkládání informací o platbách do statistik|Není založen bug|[c661282](https://github.com/open-source-knihovna/KohaCZ/commit/c6612825e9d19bef0f15fa4d22b6dac8c2890dec)||
 |Režim počítání prodloužení registrace podle toho, zda ještě platí nebo ne|není založen bug|[b808be](https://github.com/open-source-knihovna/KohaCZ/commit/b808be4a34874b5d9fa531b1737147d6f49764a4)||
 |Možnost prominout zbývající část poplatku při placení|Není založen bug|[a059951](https://github.com/open-source-knihovna/KohaCZ/commit/a059951fe79a78574078e58c436b6ec3ddb7d441)|celý modul plateb chceme přepracovat|
-|Možnost csv profilů při exportu z akvizice|[8612](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8612)||Potřebuje rebasovat|
+|Možnost csv profilů při exportu z akvizice|[8612](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8612)||Failed QA|
 |Zobrazovat národní id autority v hledání autorit|není založen bug|[021f15e](https://github.com/open-source-knihovna/KohaCZ/commit/021f15e20639d79aa08da8d634670e970032c9ad)|podpole $7 je CZ specialita, změna pravděpodobně nemá šanci projít QA|
 |Zobrazovat pole 678 v hledání autorit|není založen bug|[aad4ab4](https://github.com/open-source-knihovna/KohaCZ/commit/aad4ab4496e7d2d8bd224150ee5711136185c3de)|podpole $7 je CZ specialita, změna pravděpodobně nemá šanci projít QA|
 |Podpůrné služby pro NCIP|[13930](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=13930)|[76f0fe5](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|Potřebuje otestovat a podepsat|

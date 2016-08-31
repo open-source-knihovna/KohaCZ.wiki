@@ -8,13 +8,6 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|54.
-|Městská knihovna Varnsdorf
-|15. 8. 2016
-|ClaviusSQL
-|firma: R-Bit Technology, s.r.o.
-|Ing. Ilona Martinovská
-|-
 |53.
 |Svobodná knihovna
 |2016

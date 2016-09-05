@@ -2,10 +2,14 @@
 ### Instalace ovladače pro Perl
 Nejprve stáhněte požadovaný ovladač z CPAN repozitáře, například
 
-`CPAN install SMS::Send::CZ::Neogate`
+`cpan install SMS::Send::CZ::Neogate`
+nebo
+`cpan install SMS::Send::CZ::Smsmidlet`
+
 
 V repozitáři CPAN jsou nyní k dispozici ovladače pro tyto české služby:
-*  CZ::Neogate (www.smsbrana.cz)
+*  CZ::Neogate (http://www.smsbrana.cz)
+*  CZ::Smsmidlet (http://smsmidlet.com)
 
 Dále nastavte Kohu tak, aby využila ovladače k posílání SMS. Je nutné správně vepsat název ovladače (včetně dvojteček) a dále uživatelské jméno a heslo. To vám sdělí poskytovatel služby. 
 
@@ -31,5 +35,5 @@ Zvolte pokročilé přihlašování přes HASH a omezte možnost odesílání z 
 
 _Pokud máte zájem o vytvoření ovladače pro jinou službu, napište na info@koha.cz._
 
-
-
+### SMSmidlet
+Přihlašte se do služby a klikněte na menu Nastavení

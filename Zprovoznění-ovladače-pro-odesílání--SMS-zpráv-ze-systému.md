@@ -1,14 +1,30 @@
-# Nastavení
+# Nastavení Koha
 ### Instalace ovladače pro Perl
 Nejprve stáhněte požadovaný ovladač z CPAN repozitáře, například
 
-  CPAN install SMS::Send::CZ::Neogate
+`CPAN install SMS::Send::CZ::Neogate`
 
-V repozitáři CPAN jsou k dispozici ovladače pro tyto české služby:
+V repozitáři CPAN jsou nyní k dispozici ovladače pro tyto české služby:
 *  CZ::Neogate (www.smsbrana.cz)
 
-Pokud máte zájem o vytvoření ovladače pro jinou službu, napište na info@koha.cz.
+Dále nastavte Kohu tak, aby využila ovladače k posílání SMS. Je nutné správně vepsat název ovladače (včetně dvojteček) a dále uživatelské jméno a heslo. To vám sdělí poskytovatel služby. 
 
 _Administrace -> Čtenáři -> Základní ->  SMSSendDriver_
 ![Nastaveni SMS](http://knihovni-system-koha.cz/images/pictures_wiki/sms_driver.png)
+
+# Nastavení na straně služby
+### Neogenia
+Přihlašte se do služby a klikněte na menu Nastavení účtu
+
+![Nastaveni SMS](http://knihovni-system-koha.cz/images/pictures_wiki/neogenia_setup.png)
+
+_Nastavení účtu -> SMS Connect -> SMS connect přes HTTP_
+
+![Nastaveni SMS](http://knihovni-system-koha.cz/images/pictures_wiki/connect.jpg)
+
+Zvolte pokročilé přihlašování přes HASH a omezte možnost odesílání z vašeho účtu pouze z vaší IP.
+
+_Pokud máte zájem o vytvoření ovladače pro jinou službu, napište na info@koha.cz._
+
+
 

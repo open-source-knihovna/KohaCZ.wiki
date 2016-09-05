@@ -13,8 +13,9 @@ _Administrace -> Čtenáři -> Základní ->  SMSSendDriver_
 ![Nastaveni SMS](http://knihovni-system-koha.cz/images/pictures_wiki/sms_driver.png)
 
 Dále vytvořte odpovídající texty u všechy typů oznámení, které chcete posílat jako SMS. Nezapomínejte, že SMS má délku jen 160 znaků.
+
 _Nástroje -> Oznámení a potvrzení_
-![Text SMS](http://knihovni-system-koha.cz/images/pictures_wiki/SMS_text.png)
+![Text SMS](http://knihovni-system-koha.cz/images/pictures_wiki/sms_text.png)
 
 # Nastavení na straně služby
 ### Neogenia

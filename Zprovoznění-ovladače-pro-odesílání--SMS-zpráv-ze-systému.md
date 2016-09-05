@@ -36,7 +36,7 @@ Zvolte pokročilé přihlašování přes HASH a omezte možnost odesílání z 
 ### SMSmidlet
 Přihlašte se do služby a klikněte na menu Nastavení
 
-![Nastaveni SMS](http://knihovni-system-koha.cz/images/pictures_wiki/smsmidelt-nastaveni.png)
+![Nastavení](http://knihovni-system-koha.cz/images/pictures_wiki/smsmidlet-nastaveni.png)
 
 _Nastavní -> SMSAGENT -> nastavení IP Vašeho serveru - omezení přístupu_
 

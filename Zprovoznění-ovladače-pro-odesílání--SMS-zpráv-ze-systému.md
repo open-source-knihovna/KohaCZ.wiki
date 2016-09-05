@@ -38,7 +38,9 @@ Přihlašte se do služby a klikněte na menu Nastavení
 
 ![Nastavení](http://knihovni-system-koha.cz/images/pictures_wiki/smsmidlet-nastaveni.png)
 
-_Nastavní -> SMSAGENT -> nastavení IP Vašeho serveru - omezení přístupu_
+_Nastavení -> SMSAGENT -> nastavení IP Vašeho serveru - omezení přístupu_
+
+![Omezení přístupu](http://knihovni-system-koha.cz/images/pictures_wiki/smsmidlet-ip.png)
 
 Omezte možnost odesílání z vašeho účtu pouze z vaší IP.
 

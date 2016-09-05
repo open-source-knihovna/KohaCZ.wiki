@@ -36,9 +36,9 @@ Zvolte pokročilé přihlašování přes HASH a omezte možnost odesílání z 
 ### SMSmidlet
 Přihlašte se do služby a klikněte na menu Nastavení
 
-_Nastavní -> SMSAGENT -> nastavení IP Vašeho serveru - omezení přístupu 
+_Nastavní -> SMSAGENT -> nastavení IP Vašeho serveru - omezení přístupu_
 
-_Omezte možnost odesílání z vašeho účtu pouze z vaší IP.
+Omezte možnost odesílání z vašeho účtu pouze z vaší IP.
 
 ***
 _Pokud máte zájem o vytvoření ovladače pro jinou službu, napište na info@koha.cz._

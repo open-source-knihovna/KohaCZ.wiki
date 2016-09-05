@@ -1,4 +1,4 @@
-# Nastavení Koha
+# Instalace ovladače a nastavení Koha
 ### Instalace ovladače pro Perl
 Nejprve stáhněte požadovaný ovladač z CPAN repozitáře, například
 

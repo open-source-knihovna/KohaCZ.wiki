@@ -1,13 +1,22 @@
 # Instalace ovladače a nastavení Koha
 ### Instalace ovladače pro Perl
-Nejprve stáhněte požadovaný ovladač z CPAN repozitáře, například
+Pokud máte v systému k dispozic repozitář KohaCZ (=instalovali jste "českou" Kohu), můžete drivery nainstalovat standardní cestou:
+
+`apt-get install libsms-send-cz-neogate-perl`
+
+nebo 
+
+`apt-get install libsms-send-cz-smsmidlet-perl`
+
+Jinak využijte CPAN repozitáře, například
 
 `cpan install SMS::Send::CZ::Neogate`
+
 nebo
+
 `cpan install SMS::Send::CZ::Smsmidlet`
 
-
-V repozitáři CPAN jsou nyní k dispozici ovladače pro tyto české služby:
+V současné době jsou k dispozici ovladače pro tyto české služby:
 *  CZ::Neogate (http://www.smsbrana.cz)
 *  CZ::Smsmidlet (http://smsmidlet.com)
 

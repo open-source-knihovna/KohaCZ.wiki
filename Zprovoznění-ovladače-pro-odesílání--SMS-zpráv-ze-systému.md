@@ -1,6 +1,6 @@
 # Instalace ovladače a nastavení Koha
 ### Instalace ovladače pro Perl
-Pokud máte v systému k dispozic repozitář KohaCZ (=instalovali jste "českou" Kohu), můžete drivery nainstalovat standardní cestou:
+Pokud máte v systému k dispozici repozitář KohaCZ (=instalovali jste "českou" Kohu), můžete drivery nainstalovat standardní cestou:
 
 `apt-get install libsms-send-cz-neogate-perl`
 

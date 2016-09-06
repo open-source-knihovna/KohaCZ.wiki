@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''53 českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''54 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -7,6 +7,14 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|54.
+|Městská knihovna Vansdorf
+|2016
+|Clavius SQL
+|firma: R-Bit Technology, s.r.o.
+|Ing. Ilona Martinovská
+|-
 |-
 |53.
 |Svobodná knihovna

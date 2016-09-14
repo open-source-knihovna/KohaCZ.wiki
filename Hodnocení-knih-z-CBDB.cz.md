@@ -9,10 +9,9 @@ Hodnocení knih z databáze CBDB se do VuFindu přidá ve dvou krocích.
 
     `<? $this->headLink()->appendStylesheet('cbdb/detail.css'); ?>`
  * inicializační parametry javascriptového volání CBDB.cz
-
-    `<script type="text/javascript">
-
+```
+    <script type="text/javascript">
       cbdb_param_rating["is_counter"] = 1;
     </script>`
-
+```
  * vloží se HTML kód potřebný pro zobrazení hodnocení

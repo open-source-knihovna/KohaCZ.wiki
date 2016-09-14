@@ -15,3 +15,6 @@ Hodnocení knih z databáze CBDB se do VuFindu přidá ve dvou krocích.
      </script>
 ```
  * vloží se HTML kód potřebný pro zobrazení hodnocení
+```
+<a cbdb-title="<?=$this->escapeHtml(trim($this->driver->getShortTitle(), "/,.: ")); ?>" cbdb-isbn="<?php echo $this->driver->getCleanISBN(); ?>" class="cbdb_rating" href="http://www.cbdb.cz" target="_blank">Hodnocení knihy</a>
+```

@@ -8,7 +8,7 @@ Hodnocení knih z databáze CBDB se do VuFindu přidá ve dvou krocích.
  * načtení potřebného CSS, např.:
 
     `<? $this->headLink()->appendStylesheet('cbdb/detail.css'); ?>`
- * inicializační parametry javascriptového volání CBDB.cz
+ * inicializační parametry javascriptového volání CBDB.cz, je-li zapotřebí přepsat výchozí hodnoty cbdb/functions.js:
 ```
      <script type="text/javascript">
        cbdb_param_rating["is_counter"] = 1;

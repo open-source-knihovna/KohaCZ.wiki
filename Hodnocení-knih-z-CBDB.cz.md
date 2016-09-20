@@ -9,19 +9,19 @@ Hodnocení knih z databáze CBDB se do VuFindu přidá ve třech krocích.
 
     `<? $this->headLink()->appendStylesheet('cbdb/detail.css'); ?>`
  * inicializační parametry javascriptového volání CBDB.cz, je-li zapotřebí přepsat výchozí hodnoty cbdb/functions.js:
-```
+ ```
      <script type="text/javascript">
        cbdb_param_rating["is_counter"] = 1;
      </script>
-```
+ ```
  * vloží se HTML kód potřebný pro zobrazení hodnocení
-```
-<a cbdb-title="<?=$this->escapeHtml(trim($this->driver->getShortTitle(), "/,.: ")); ?>" cbdb-isbn="<?php echo $this->driver->getCleanISBN(); ?>" class="cbdb_rating" href="http://www.cbdb.cz" target="_blank">Hodnocení knihy</a>
-```
+ ```
+     <a cbdb-title="<?=$this->escapeHtml(trim($this->driver->getShortTitle(), "/,.: ")); ?>" cbdb-isbn="<?php echo $this->driver->getCleanISBN(); ?>" class="cbdb_rating" href="http://www.cbdb.cz" target="_blank">Hodnocení knihy</a>
+ ```
 
 3. Konfigurační soubor tématu theme.config.php se doplní o načtení javascriptu, např.:
 ```
     'js' => array(
-	'cbdb/functions.js',
+        'cbdb/functions.js',
     ),
 ```

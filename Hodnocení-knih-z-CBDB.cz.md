@@ -2,7 +2,7 @@ Hodnocení knih z databáze CBDB se do VuFindu přidá ve třech krocích.
 
 1. Do adresáře šablony se doplní potřebný JS a CSS kód:
  * javascript bude uložen např. v [js/cbdb/functions.js](https://gist.github.com/radiuscz/01aaca8f9389771fcfa7fa944cd5118c)
- * potřebné stylesheety pro zobrazení detailu, seznamu a tabulkového výpisu budou uloženy např. v [css/cbdb/*.css](https://gist.github.com/radiuscz/01aaca8f9389771fcfa7fa944cd5118c)
+ * potřebné kaskádové styly pro zobrazení detailu, seznamu a tabulkového výpisu budou uloženy např. v [css/cbdb/*.css](https://gist.github.com/radiuscz/01aaca8f9389771fcfa7fa944cd5118c)
 
 2. HTML šablona se rozšíří o tři součásti
  * načtení potřebného CSS, např.:

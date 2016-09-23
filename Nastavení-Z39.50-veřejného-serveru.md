@@ -1,3 +1,5 @@
+**Doba potřebná k realizaci: 15 minut**
+
 ### 1. v souboru /etc/koha/sites/nazev_instance/koha-conf.xml 
 
 `<listen id="publicserver">tcp:@:9998</listen>`

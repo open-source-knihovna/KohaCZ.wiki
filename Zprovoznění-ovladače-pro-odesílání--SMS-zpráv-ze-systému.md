@@ -1,6 +1,9 @@
+_Níže popsané postupy zpřístupní možnost odesílání SMS Kohou v rámci standarních notifikací. Tzn., že navazují na ostatní související procesy nastavení.
+**Doba potřebná k realizaci: 5 minut_**
+
 # Instalace ovladače a nastavení Koha
 ### Instalace ovladače pro Perl
-_Doba potřebná k realizaci: 5 minut_
+
 
 Pokud máte v systému k dispozici repozitář KohaCZ (=instalovali jste "českou" Kohu), můžete drivery nainstalovat standardní cestou:
 

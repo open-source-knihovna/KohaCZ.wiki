@@ -1,4 +1,4 @@
-_Níže popsané postupy zpřístupní možnost odesílání SMS Kohou v rámci standarních notifikací. Tzn., že navazují na ostatní související procesy nastavení.
+_Níže popsané postupy zpřístupní možnost odesílání SMS Kohou v rámci standarních notifikací. Tzn., že navazují na ostatní související procesy nastavení._
 
 **Doba potřebná k realizaci: 5 minut**
 

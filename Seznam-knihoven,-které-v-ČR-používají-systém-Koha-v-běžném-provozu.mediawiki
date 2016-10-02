@@ -25,7 +25,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |53.
 |Svobodná knihovna
 |2016
-|žádný
+|nebyl
 |vlastní: dobrovolníci
 |?
 |-

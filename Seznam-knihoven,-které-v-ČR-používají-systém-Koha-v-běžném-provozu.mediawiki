@@ -10,18 +10,17 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |-
 |55.
 |Městská knihovna Kynšperk
-|2016
+|30. září 2016
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Ing. Vladimír Palík
 |-
 |54.
 |Městská knihovna Vansdorf
-|2016
+|září 2016
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Ing. Ilona Martinovská
-|-
 |-
 |53.
 |Svobodná knihovna

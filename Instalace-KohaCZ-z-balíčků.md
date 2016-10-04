@@ -1,4 +1,4 @@
-**Nejnovější verze balíčku KohaCZ je 3.22.9**
+**Nejnovější verze balíčku KohaCZ je 3.22.11**
 
 ### Obecně o balíčcích
 Instalace z balíčků je jednoduchá. Aktuálně jsou k dispozici balíčky pro architektury:

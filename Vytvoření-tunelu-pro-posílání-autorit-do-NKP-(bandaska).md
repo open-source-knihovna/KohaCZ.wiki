@@ -21,6 +21,8 @@ Dále je nutné nastavit adresu serveru pro posílání záznamů. Nastavení na
 
 Vyplňte tyto hodnoty:
 
-| Adresa serveru |port |název báze |
-| ------------- | ----|------------- |
-| aleph.nkp.cz  | 9991 |AUT-UTF  |
+| Hostitel  | Port | Databáze | Syntaxe  | Kódování | XSLT soubor                    | Neodesílaná pole | Pole pro identifikátor | Pole pro zprávu | Zpráva při vytváření nového záznamu | Zpráva při aktualizaci záznamu |
+| --------- | ---- | -------- | -------- | -------- | ------------------------------ | ---------------- | ------------- | --------------- | ----------------------------------- | ------------------------------ |
+| 127.0.0.1 | 8888 | nkp_auth | MARC21   | utf8     | /etc/koha/xslt/auth_update.xsl | 942              | 100$7          | 900$a          | J-NAVRH                             | J-OPRAVA                       |
+
+Dále je třeba vyplnit i pole "Id uživatele" a  "Heslo"

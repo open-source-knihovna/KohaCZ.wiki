@@ -3,7 +3,7 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 
 |Popis změny|Bug v Bugzilla|Commit|Stav|
 |-----|---|------|----|
-|Kontrola, že již měl čtenář dokument vypůjčený|[6906](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=6906)|[fb3731](https://github.com/open-source-knihovna/KohaCZ/commit/fb373168d6048d0b668ac269509faa60baa84d25)|Pushed to Master
+|Kontrola, že již měl čtenář dokument vypůjčený|[6906](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=6906)|[fb3731](https://github.com/open-source-knihovna/KohaCZ/commit/fb373168d6048d0b668ac269509faa60baa84d25)|Pushed to Master, potřeba rozšířit o datum posledního půjčení a zpracovávání periodik
 |Sjednocení vkládání informací o platbách do statistik|Závisí na [14826](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14826)|[c661282](https://github.com/open-source-knihovna/KohaCZ/commit/c6612825e9d19bef0f15fa4d22b6dac8c2890dec)||
 |Režim počítání prodloužení registrace podle toho, zda ještě platí nebo ne|není založen bug|[b808be](https://github.com/open-source-knihovna/KohaCZ/commit/b808be4a34874b5d9fa531b1737147d6f49764a4)||
 |Možnost prominout zbývající část poplatku při placení|Není založen bug|[a059951](https://github.com/open-source-knihovna/KohaCZ/commit/a059951fe79a78574078e58c436b6ec3ddb7d441)|celý modul plateb chceme přepracovat|
@@ -14,4 +14,4 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Odpisy s úbytkovým číslem|[14594](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14594)|[76f0e53](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|NEW|
 |Možnost exportovat podle času změny, nejen podle data|není založen bug|[c147af3](https://github.com/open-source-knihovna/KohaCZ/commit/c147af321cf8f363a32fc79a9cef6ccbfba45293)||
 |Aktualizace národních autorit||||
-Stav: srpen 2016
+Stav: říjen 2016

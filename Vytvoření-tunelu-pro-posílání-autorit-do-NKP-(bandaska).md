@@ -28,8 +28,8 @@ Vyplňte tyto hodnoty:
 | Hostitel                            | 127.0.0.1                      |
 | Port                                | 8888                           |
 | Databáze                            | nkp_auth8                      |
-| Id uživatele                        | uživatelské jméno pro bandasku |
-| Heslo                               | heslo pro bandasku             |
+| Id uživatele                        | _uživatelské jméno pro bandasku_ |
+| Heslo                               | _heslo pro bandasku_             |
 | Syntaxe                             | MARC21                         |
 | Kódování                            | utf8                           |
 | XSLT soubor                         | /etc/koha/xslt/auth_update.xsl |

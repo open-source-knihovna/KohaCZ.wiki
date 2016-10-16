@@ -1,4 +1,4 @@
-Vztahuje se k Bugu 17030: Make REST api available on packages with plack enabled
+Vztahuje se k [bugu 17030](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17030): Make REST api available on packages with plack enabled
 
 ### Co to udělá:
 - vytvoří připojovací bod /api/v1/app.pl v plack.psgi

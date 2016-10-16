@@ -16,6 +16,7 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Aktualizace národních autorit||[c5793c2](https://github.com/open-source-knihovna/KohaCZ/commit/c5793c2a0538263a4e7b20cb3729d7f1e7ad4780)||
 |Chronologický termín v autoritách||[6cb2365](https://github.com/open-source-knihovna/KohaCZ/commit/6cb2365a22cd502c302ba9ede15e1fa961525174#diff-9b7e7cbaca8caa824cfec3a469ab0f3aR72)||
 |České řazení v Zebře|[16952](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16952)|[c1f7597](https://github.com/open-source-knihovna/KohaCZ/commit/c1f7597673994ef665fde48e8915a348dc760f7f)|Needs Signoff|
+|Skript pro přenos dat do VuFindu|||Je potřeba refaktorovat, nebo využít OAI-PMH (viz bug 15108 - potřebujeme přesnějjší granularitu)|
 
 Souhrný commit více funkcí: https://github.com/open-source-knihovna/KohaCZ/commit/d911f43b13852cb284b69970586e81b53490cea1#diff-872338d59fbc99346a7a0be5e25694ed
 Stav: říjen 2016

@@ -19,4 +19,5 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Skript pro přenos dat do VuFindu|||Je potřeba refaktorovat, nebo využít OAI-PMH (viz bug 15108 - potřebujeme přesnějjší granularitu)|
 
 Souhrný commit více funkcí: https://github.com/open-source-knihovna/KohaCZ/commit/d911f43b13852cb284b69970586e81b53490cea1#diff-872338d59fbc99346a7a0be5e25694ed
+
 Stav: říjen 2016

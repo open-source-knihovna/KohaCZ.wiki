@@ -4,7 +4,7 @@ Návod je napsán pro systém Debian jessie
 
 `echo "deb http://debian.koha-community.org/koha stable main" | sudo tee /etc/apt/sources.list.d/koha.list`
 
-`sudo apt-get update && sudo apt-get install mysql-server koha-common koha-deps koha-perldeps git vim apache2 sudo sed curl`
+`sudo apt-get update && sudo apt-get install -y mysql-server koha-common koha-deps koha-perldeps git vim apache2 sudo sed curl`
 
 `cd /tmp && git clone https://github.com/open-source-knihovna/KohaCZ.git`
 

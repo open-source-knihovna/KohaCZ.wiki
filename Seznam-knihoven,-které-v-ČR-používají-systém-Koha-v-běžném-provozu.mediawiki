@@ -9,18 +9,18 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Reference podá
 |-
 |56.
-|Knihovna MSŠZe a VOŠ v Opavě
-|1. září 2016
-|nebyl
-|firma: vlastní
-|Martina Růžičková
-|-
-|55.
 |Městská knihovna Kynšperk
 |16. září 2016
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Ing. Vladimír Palík
+|-
+|55.
+|Knihovna MSŠZe a VOŠ v Opavě
+|1. září 2016
+|nebyl
+|firma: vlastní
+|Martina Růžičková
 |-
 |54.
 |Městská knihovna Vansdorf

@@ -14,7 +14,7 @@ Využít je můžete v operačních systémech Debian Jessie nebo Ubuntu a z ně
 
 **Dále si přidejte si náš repozitář do zdrojů**
 
-pro amd64 a i386
+pro amd64 a i386:
 
 `echo 'deb http://debian.koha.cz jessie main' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
@@ -22,16 +22,20 @@ pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez z�
 
 `echo 'deb http://debian.koha.cz dists/jessie/main/binary-i386/' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
-**obnovte seznam balíčků**
+**obnovte seznam balíčků:**
+
 `apt-get update`
 
-**nainstalujte Kohu**
+**nainstalujte Kohu:**
+
 `apt-get install koha-common`
 
-**nebo ji aktualizujte na poslední verzi**
+**nebo ji aktualizujte na poslední verzi:**
+
 `apt-get upgrade koha-common`
 
-**při změně závislostí (zpravidla nová hlavní verze)**
+**při změně závislostí (zpravidla nová hlavní verze):**
+
 `apt-get dist-upgrade koha-common`
 
 **Poznámka:** *Pokud máte databázi nainstalovanou na stejném serveru jako Kohu, a při upgradu Vám systém nabízí i upgrade databáze, tak jej proveďte nejprve samostatně a teprve poté upgradujte zbytek systému*

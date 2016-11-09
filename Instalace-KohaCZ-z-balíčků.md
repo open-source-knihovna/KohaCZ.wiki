@@ -31,5 +31,8 @@ pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez z�
 **nebo ji aktualizujte na poslední verzi**
 `apt-get upgrade koha-common`
 
+**při změně závislostí (zpravidla nová hlavní verze)
+`apt-get dist-upgrade koha-common`
+
 
 

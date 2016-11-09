@@ -2,7 +2,7 @@ _In progress._
 
 # Proč testovat a podepisovat opravy?
 Určitě se shodneme, že chceme mít Kohu bez chyb a s rostoucím počtem nových funkcionalit. Jenže to se neobejde bez hlášení chyb, ale hlavně bez testování oprav, případně nového kódu. Uvědomte si, že nemá smysl kritizovat nějakou existující chybu nebo absenci nějaké funkce. Dokud se o nich nedozví vývojáři, nestane se logicky vůbec nic. To, jak bude systém dobře fungovat máme tedy v rukou my, uživatelé.
-K testování se dají použít tzv. [Sandboxy](https://wiki.koha-community.org/wiki/Sandboxes) nebo GIT. Sandoxy jsou snadnou cestou, ale komplexnější opravy se přes ně otestovat většinou stejně nedají. Přikláníme se tedy k té druhé možnosti, tedy GITu.
+K testování se dají použít tzv. [Sandboxy](https://wiki.koha-community.org/wiki/Sandboxes) nebo GIT. Sandboxy jsou snadnou cestou, ale komplexnější opravy se přes ně otestovat většinou stejně nedají. Přikláníme se tedy k té druhé možnosti, tedy GITu.
 
 _Tip: Pokud si chcete o GIT nastudovat více informací, vhodným zdojem je [e-kniha](https://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf) od CZ-NIC._
 

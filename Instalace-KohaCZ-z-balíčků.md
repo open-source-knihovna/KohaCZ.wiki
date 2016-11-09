@@ -22,19 +22,19 @@ pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez z�
 
 `echo 'deb http://debian.koha.cz dists/jessie/main/binary-i386/' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
-**obnovte seznam balíčků:**
+**Obnovte seznam balíčků:**
 
 `apt-get update`
 
-**nainstalujte Kohu:**
+**Nainstalujte Kohu:**
 
 `apt-get install koha-common`
 
-**nebo ji aktualizujte na poslední verzi:**
+**Nebo ji aktualizujte na poslední verzi:**
 
 `apt-get upgrade koha-common`
 
-**při změně závislostí (zpravidla nová hlavní verze):**
+**Při změně závislostí (zpravidla nová hlavní verze):**
 
 `apt-get dist-upgrade koha-common`
 

@@ -31,8 +31,10 @@ pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez z�
 **nebo ji aktualizujte na poslední verzi**
 `apt-get upgrade koha-common`
 
-**při změně závislostí (zpravidla nová hlavní verze)
+**při změně závislostí (zpravidla nová hlavní verze)**
 `apt-get dist-upgrade koha-common`
+
+**Poznámka:** *Pokud máte databázi nainstalovanou na stejném serveru jako Kohu, a při upgradu Vám systém nabízí i upgrade databáze, tak jej proveďte nejprve samostatně a teprve poté upgradujte zbytek systému*
 
 
 

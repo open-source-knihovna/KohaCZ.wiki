@@ -22,7 +22,7 @@ Ve společných nastaveních systému vyhledejte "hea" a nastavte tyto parametry
 2. Příkaz `set | grep koha` by měl vypsat alespoň `KOHA_CONF` a `PERL5LIB`
 3. Pokud uvedené proměnné chybí, editujte soubor `/root/.bashrc` a přidejte do něj tyto řádky:
  ```
-export KOHA_CONF=/etc/koha/sites/**instance**/koha-conf.xml
+export KOHA_CONF=/etc/koha/sites/[název_instance]/koha-conf.xml
 
 export PERL5LIB=/usr/share/koha/lib
 ```

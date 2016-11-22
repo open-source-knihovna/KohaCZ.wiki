@@ -26,7 +26,7 @@ export KOHA_CONF=/etc/koha/sites/[název_instance]/koha-conf.xml
 
 export PERL5LIB=/usr/share/koha/lib
 ```
-4. Vynuťte opětovné načtení .bashrc a pakzopakujte bod 2
+4. Vynuťte opětovné načtení .bashrc a pak zopakujte bod 2
 ```
 . ~/.bashrc
 ```

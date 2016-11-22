@@ -26,11 +26,10 @@ export KOHA_CONF=/etc/koha/sites/[název_instance]/koha-conf.xml
 
 export PERL5LIB=/usr/share/koha/lib
 ```
-4. Vynuťte opětovné načtení .bashrc
+4. Vynuťte opětovné načtení .bashrc a pakzopakujte bod 2
 ```
 . ~/.bashrc
 ```
-a zopakujte bod 2
 5. Otestujte odesílání statistik s vynucenou aktualizací dat
 `/usr/share/koha/bin/cronjobs/share_usage_with_koha_community.pl -v -f`
 6. Mělo by se zobrazit

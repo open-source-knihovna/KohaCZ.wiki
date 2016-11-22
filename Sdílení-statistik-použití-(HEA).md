@@ -1,10 +1,9 @@
-# Význam slova hea
+# Důležité odkazy
+## Význam slova hea
 http://maoridictionary.co.nz/word/1006
-
-# Výsledky sběru dat
+## Výsledky sběru dat
 http://hea.koha-community.org
-
-# Seznam zúčastněných knihoven
+## Seznam zúčastněných knihoven
 http://hea.koha-community.org/libraries
 
 # Nastavení systému

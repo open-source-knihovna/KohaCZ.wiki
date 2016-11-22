@@ -1,4 +1,4 @@
-Hea je projekt sběru anonimizovaných dat z instalací systému Koha. Díky tomu mají vývojáři a všichni další zájemci možnost zjistit jaké verze systému jsou nejpoužívanější, jak velké jsou fondy knihoven a jaké nastavení používají.
+Hea je projekt sběru anonymizovaných dat z instalací systému Koha. Díky tomu mají vývojáři a všichni další zájemci možnost zjistit jaké verze systému jsou nejpoužívanější, jak velké jsou fondy knihoven a jaké nastavení používají.
 
 # Důležité odkazy
 ## Význam slova hea

@@ -28,6 +28,7 @@ export PERL5LIB=/usr/share/koha/lib
 ```
 4. Vynuťte opětovné načtení .bashrc a pak zopakujte bod 2
  ```
+
  . /root/.bashrc
 ```
 5. Otestujte odesílání statistik s vynucenou aktualizací dat

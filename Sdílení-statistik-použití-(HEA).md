@@ -1,3 +1,5 @@
+Hea je projekt sběru anonimizovaných dat z instalací systému Koha. Díky tomu mají vývojáři a všichni další zájemci možnost zjistit jaké verze systému jsou nejpoužívanější, jak velké jsou fondy knihoven a jaké nastavení používají.
+
 # Důležité odkazy
 ## Význam slova hea
 http://maoridictionary.co.nz/word/1006
@@ -14,7 +16,7 @@ Ve společných nastaveních systému vyhledejte "hea" a nastavte tyto parametry
 * UsageStats: "sdílet"
 * UsageStatsCountry: "Czech Republic"
 * UsageStatsLibraryName: _název knihovny_
-* UsageStatsLibraryType: "veřejná"
+* UsageStatsLibraryType: např. "veřejná"
 * UsageStatsLibraryUrl: _webová adresa knihovny_
 
 ## Test funkčnosti

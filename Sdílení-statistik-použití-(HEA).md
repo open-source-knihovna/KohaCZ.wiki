@@ -32,7 +32,10 @@ export PERL5LIB=/usr/share/koha/lib
  . /root/.bashrc
 ```
 5. Otestujte odesílání statistik s vynucenou aktualizací dat
-`/usr/share/koha/bin/cronjobs/share_usage_with_koha_community.pl -v -f`
+
+ ```
+/usr/share/koha/bin/cronjobs/share_usage_with_koha_community.pl -v -f
+```
 6. Mělo by se zobrazit
 `Data need to be updated`
 7. Zopakujte test znovu, ale bez parametru -f (force)

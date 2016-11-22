@@ -28,7 +28,7 @@ export PERL5LIB=/usr/share/koha/lib
 ```
 4. Vynuťte opětovné načtení .bashrc a pak zopakujte bod 2
 ```
-. ~/.bashrc
+ . ~/.bashrc
 ```
 5. Otestujte odesílání statistik s vynucenou aktualizací dat
 `/usr/share/koha/bin/cronjobs/share_usage_with_koha_community.pl -v -f`

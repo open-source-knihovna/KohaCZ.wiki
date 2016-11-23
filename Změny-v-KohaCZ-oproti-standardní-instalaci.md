@@ -14,7 +14,7 @@ Tento proces vždy trvá nějaký čas, proto naše změny držíme ve vlastním
 |Odpisy s úbytkovým číslem|[14594](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14594)|[76f0e53](https://github.com/open-source-knihovna/KohaCZ/commit/76f0fe53a2cef9d03667e8ac1d093a6130fd6332)|NEW|
 |Možnost exportovat podle času změny, nejen podle data|[17444](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17444)|[c147af3](https://github.com/open-source-knihovna/KohaCZ/commit/c147af321cf8f363a32fc79a9cef6ccbfba45293)|Pushed to Master for 16.11, Pushed to Stable for 16.05.05|
 |Aktualizace národních autorit||[c5793c2](https://github.com/open-source-knihovna/KohaCZ/commit/c5793c2a0538263a4e7b20cb3729d7f1e7ad4780)||
-|Chronologický termín v autoritách||[6cb2365](https://github.com/open-source-knihovna/KohaCZ/commit/6cb2365a22cd502c302ba9ede15e1fa961525174#diff-9b7e7cbaca8caa824cfec3a469ab0f3aR72)||
+|Chronologický termín v autoritách a indexace podpole $7||[6cb2365](https://github.com/open-source-knihovna/KohaCZ/commit/6cb2365a22cd502c302ba9ede15e1fa961525174#diff-9b7e7cbaca8caa824cfec3a469ab0f3aR72)||
 |České řazení v Zebře|[16952](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16952)|[c1f7597](https://github.com/open-source-knihovna/KohaCZ/commit/c1f7597673994ef665fde48e8915a348dc760f7f)|Pushed to Master for 16.11, Pushed to Stable for 16.05.06|
 |Skript pro přenos dat do VuFindu|||Je potřeba refaktorovat, nebo využít OAI-PMH (viz bug 15108 - potřebujeme přesnějjší granularitu)|
 |XSL šablony pro export do Souborného katalogu a CPK||||

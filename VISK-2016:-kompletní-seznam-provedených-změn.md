@@ -19,5 +19,5 @@ Popis stavů:
 |Zobrazit počet zbývajících dokumentů při vracení|[17466](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17466)|Signed Off |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Možnost nastavit moment zpoplatnění rezervace|[17560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17560)|Signed Off |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Upgrade verze Bootsrap|[16239](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=16239)|Needs Signoff |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
-|Upgrade verze Bootsrap|[17509](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17509)|Signed Off  |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
+|Rozeslání e-mailu při rezervaci všem, kteří mají dokument|[17509](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17509)|Signed Off  |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 

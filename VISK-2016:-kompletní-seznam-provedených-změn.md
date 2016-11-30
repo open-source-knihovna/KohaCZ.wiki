@@ -1,4 +1,5 @@
-Na této stránce je seznam všech provedených změn v rámci VISK 2016. Cílem je dostat kód do oficiální distribuce, proto je nutné vkládat vše do Bugzilly. V Githubu KohaCZ je zveřejněn pouze pro přehlednost. 
+Na této stránce je seznam všech provedených změn v kódu a provedené testování, které bylo nutné provést v rámci projektů VISK 2016. 
+Primárním cílem je vždy dostat kód do oficiální distribuce, proto je nutné vkládat vše do Bugzilly. Odkazy na commity do Githubu KohaCZ jsou zveřejněny pouze pro přehlednost. **Kód bude udržován výhradně v oficiálních repozitářích.**
 
 Popis stavů:
 * Pushed to master = objeví se v přístí master verzi

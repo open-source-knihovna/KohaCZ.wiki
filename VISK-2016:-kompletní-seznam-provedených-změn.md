@@ -17,4 +17,5 @@ Popis stavů:
 |Přidání tlačítka pro platbu do menu čtenáře |[17595](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17595)|In Discussion|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Ověření limitů věku proti kategorii |[17521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17521)|Pushed to Stable|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Zobrazit počet zbývajících dokumentů při vracení|[17466](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17466)|Signed Off |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
+|Možnost nastavit moment zpoplatnění rezervace|[17560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17560)|Signed Off |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 

@@ -9,7 +9,7 @@ Popis stavů:
 * Failed QA = neprošlo kontrolou kvality
 * Passed QA = prošlo kontrolou kvality
 * In discussion = vedena debata vývojářů
-* ASSIGNED = přiřazeno
+* ASSIGNED = přiřazeno konkrétnímu vývojáři
 * RESOLVED = vyřešeno
 
 |Popis změny|Bug v Bugzilla|Stav|Commit Git|

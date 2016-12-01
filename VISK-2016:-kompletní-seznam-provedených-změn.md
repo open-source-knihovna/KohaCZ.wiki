@@ -10,6 +10,7 @@ Popis stavů:
 * Passed QA = prošlo kontrolou kvality
 * In discussion = vedena debata vývojářů
 * ASSIGNED = přiřazeno
+* RESOLVED = vyřešeno
 
 |Popis změny|Bug v Bugzilla|Stav|Commit Git|
 |-----|---|------|----|

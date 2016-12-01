@@ -17,7 +17,7 @@ Popis stavů:
 |Zjednodušení UI pro platby: omnibus|[17596](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17596)|ASSIGNED|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Přidání sloupců do konfigurace pokut|[17700](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17596)|ASSIGNED|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Přidání tlačítka pro platbu do menu čtenáře |[17595](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17595)|In Discussion|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
-|Ověření limitů věku proti kategorii |[17521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17521)|Pushed to Stable|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
+|Ověření limitů věku proti kategorii |[17521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17521)|	Pushed to Master|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Zobrazení info, pokud není kategorie v souladu s věkem|[17492](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17492)|Passed QA|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Úprava polí kontaktů u čtenáře|[17559](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17559)|Pushed to master|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)|Passed QA|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Zobrazit počet zbývajících dokumentů při vracení|[17466](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17466)|Signed Off |[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)

@@ -14,6 +14,7 @@ Popis stavů:
 
 |Popis změny|Bug v Bugzilla|Stav|Commit Git|
 |-----|---|------|----|
+|Chytré doplňování poštovních adres|https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17718|Needs Signoff|xxxxx|
 |Možnost upravit text e-mailu nebo SMS podle pohlaví|[17701](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17701)|RESOLVED|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Zjednodušení UI pro platby: omnibus|[17596](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17596)|ASSIGNED|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)
 |Přidání sloupců do konfigurace pokut|[17700](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17596)|ASSIGNED|[xxxxx](https://github.com/open-source-knihovna/KohaCZ/commit/xxxxx)

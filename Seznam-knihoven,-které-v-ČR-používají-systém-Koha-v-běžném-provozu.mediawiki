@@ -9,7 +9,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Reference podá
 |-
 |57.
-|Knihovna České Televize
+|Knihovna České televize
 |19. prosince 2016
 |T-series
 |vlastní
@@ -149,7 +149,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |PhDr. Martin Krčál
 |-
 |03.
-|Knihovna Centra současného umění
+|Knihovna Centra pro současné umění Praha
 |5. 1. 2015
 |nebyl
 |vlastní

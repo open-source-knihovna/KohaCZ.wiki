@@ -14,6 +14,10 @@ nebo
 
 `apt-get install libsms-send-cz-smsmidlet-perl`
 
+nebo 
+
+`apt-get install libsms-send-cz-konzulta-perl`
+
 Jinak využijte CPAN repozitáře, například
 
 `cpan install SMS::Send::CZ::Neogate`
@@ -22,9 +26,14 @@ nebo
 
 `cpan install SMS::Send::CZ::Smsmidlet`
 
+nebo
+
+`cpan install SMS::Send::CZ::Konzulta`
+
 V současné době jsou k dispozici ovladače pro tyto české služby:
 *  CZ::Neogate (http://www.smsbrana.cz)
 *  CZ::Smsmidlet (http://smsmidlet.com)
+*  CZ::Konzulta (http://sms-operator.cz)
 
 Dále nastavte Kohu tak, aby využila ovladače k posílání SMS. Je nutné správně vepsat název ovladače (včetně dvojteček) a dále uživatelské jméno a heslo. To vám sdělí poskytovatel služby. 
 

@@ -31,6 +31,7 @@ Vyžádat nový certifikát pro všechny potřebné domény; EXAMPLE.CZ nahradit
 Congratulations! Your certificate and chain have been saved at
    /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem.
 ```
+Všimněte si, že je jen jeden certifikátu s hlavním jménem pro koha.EXAMPLE.CZ a několika alternativními jmény.
 
 # Použití certifikátu
 Dle konfigurace systému pokračujte kapitolou pro Apache nebo nginx
@@ -60,3 +61,25 @@ a2enmod ssl
 service apache2 restart
 ```
 ## nginx
+Vytvořit permanentní přespěrování HTTP na HTTPS, např. pro vufind v souboru `/etc/nginx/sites-enabled/vufind`
+```
+server {
+    listen 80;
+    server_name vufind.EXAMPLE.CZ;
+    return 301 https://vufind.EXAMPLE.CZ$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name vufind.EXAMPLE.CZ;
+    
+    ssl_certificate /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/koha.EXAMPLE.CZ/privkey.pem;
+...atd...
+}
+```
+
+Restartovat nginx
+```
+service restart nginx
+```

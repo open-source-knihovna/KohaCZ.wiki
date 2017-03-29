@@ -83,3 +83,35 @@ Restartovat nginx
 ```
 service restart nginx
 ```
+
+# Vytvoření cronu pro automatickou obnovu certifikátu
+Vytvořit soubor `/root/lets-encrypt/certbot-renew` a vložit do něj následující obsah dle konfigurace systému
+## Apache
+```
+#!/bin/bash
+
+service apache2 stop
+/root/lets-encrypt/certbot-auto renew -n
+service apache2 start
+```
+## nginx
+```
+#!/bin/bash
+
+service nginx stop
+certbot renew -n
+service nginx start
+```
+
+Umožnit spouštění certbot-renew
+```
+chmod a+x /root/lets-encrypt/certbot-renew
+```
+
+Naplánovat pravidelné spouštění v cronu, např v souboru `/etc/cron.d/letsencrypt` s tímto obsahem
+```
+SHELL=/bin/bash
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+
+06 2 * * * root /root/lets-encrypt/certbot-renew > /dev/null 2>&1
+```

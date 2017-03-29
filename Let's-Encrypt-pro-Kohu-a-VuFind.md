@@ -101,7 +101,7 @@ service apache2 start
 #!/bin/bash
 
 service nginx stop
-certbot renew -n
+/root/lets-encrypt/certbot-auto renew -n
 service nginx start
 ```
 

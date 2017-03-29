@@ -1,0 +1,61 @@
+# Získání certifikátu Let's Encrypt
+Přihlásit se do systému jako root a přepnout se do root adresáře
+```
+# cd /root
+```
+
+Vytvořit složku pro skript certbotu a přepnout se do ní
+```
+mkdir ./lets-encrypt
+cd ./lets-encrypt
+```
+
+Stáhnout certbot a umožnit spouštění
+```
+wget https://dl.eff.org/certbot-auto
+chmod a+x certbot-auto
+```
+
+Doinstalovat chybějící systémové závislosti. Certbot bude chtít odsouhlasit licenci, nastavit notifikační e-mail a případně povolit/zakázat zasílání newsletteru
+```
+./certbot-auto
+```
+
+Vyžádat nový certifikát pro všechny potřebné domény; EXAMPLE.CZ nahradit za skutečnou doménu
+```
+./certbot-auto certonly --standalone -d koha.EXAMPLE.CZ -d opac.EXAMPLE.CZ -d vufind.EXAMPLE.CZ -d piwik.EXAMPLE.CZ
+```
+
+Úspěšně vytvořený certifikát bude potvrzen zprávou
+```
+Congratulations! Your certificate and chain have been saved at
+   /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem.
+```
+
+# Použití certifikátu
+Dle konfigurace systému pokračujte kapitolou pro Apache nebo nginx
+## Apache
+Vytvořit permanentní přespěrování HTTP na HTTPS, např. pro vufind v souboru `/etc/apache2/conf-enabled/vufind2.conf`
+```
+NameVirtualHost *:80
+<VirtualHost *:80>
+     ServerAdmin root@EXAMPLE.CZ
+     ServerName vufind.EXAMPLE.CZ
+     DocumentRoot /usr/local/vufind2/public
+     Redirect permanent / https://vufind.EXAMPLE.CZ/
+</VirtualHost>
+<VirtualHost _default_:443>
+     ServerName vufind.EXAMPLE.CZ
+     SSLEngine On
+     SSLCertificateFile    /etc/letsencrypt/live/koha.EXAMPLE.CZ/cert.pem
+     SSLCertificateKeyFile /etc/letsencrypt/live/koha.EXAMPLE.CZ/privkey.pem
+     SSLCertificateChainFile /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem
+...atd...
+</VirtualHost>
+```
+
+Restartovat apache
+```
+service apache2 restart
+```
+## nginx

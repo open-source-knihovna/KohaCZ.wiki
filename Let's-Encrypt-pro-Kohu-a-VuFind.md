@@ -76,6 +76,7 @@ server {
     
     ssl_certificate /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/koha.EXAMPLE.CZ/privkey.pem;
+    ssl_protocols	TLSv1 TLSv1.1 TLSv1.2;
 ...atd...
 }
 ```

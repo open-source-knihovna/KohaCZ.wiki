@@ -48,6 +48,7 @@ NameVirtualHost *:80
 <VirtualHost _default_:443>
      ServerName vufind.EXAMPLE.CZ
      SSLEngine On
+     SSLProtocol all -SSLv2 -SSLv3
      SSLCertificateFile    /etc/letsencrypt/live/koha.EXAMPLE.CZ/cert.pem
      SSLCertificateKeyFile /etc/letsencrypt/live/koha.EXAMPLE.CZ/privkey.pem
      SSLCertificateChainFile /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem

@@ -54,8 +54,9 @@ NameVirtualHost *:80
 </VirtualHost>
 ```
 
-Restartovat apache
+Povolit SSL modul a restartovat apache
 ```
+a2enmod ssl
 service apache2 restart
 ```
 ## nginx

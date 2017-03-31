@@ -118,7 +118,7 @@ PATH=/sbin:/bin:/usr/sbin:/usr/bin
 06 2 * * * root /root/lets-encrypt/certbot-renew > /dev/null 2>&1
 ```
 
-## Nezapomeňte
+# Nezapomeňte
 po přechodu na SSL zabezpěčení se změní URL. Pokud využíváte pro tisk doplněk JS Print Setup je potřeba ověřit jestli máte povolen tisk ze všech URL nebo pouze z vybraných. Pokud tu druhou variantu, přidejte nové https URL do seznamu povolených. Při některých tiscích jako například rezervačního lístku, je potřeba ještě povolit vyskakovací okno z nové adresy.
 
 **Pomohl vám tento návod? Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.**

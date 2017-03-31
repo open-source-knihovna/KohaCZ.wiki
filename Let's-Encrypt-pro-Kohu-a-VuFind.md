@@ -31,7 +31,7 @@ Vyžádat nový certifikát pro všechny potřebné domény; EXAMPLE.CZ nahradit
 Congratulations! Your certificate and chain have been saved at
    /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem.
 ```
-Všimněte si, že je jen jeden certifikátu s hlavním jménem pro koha.EXAMPLE.CZ a několika alternativními jmény.
+Všimněte si, že pouze první doména je hlavním jménem certifikátu pro koha.EXAMPLE.CZ, ostatní se stávají alternativními jmény.
 
 # Použití certifikátu
 Dle konfigurace systému pokračujte kapitolou pro Apache nebo nginx

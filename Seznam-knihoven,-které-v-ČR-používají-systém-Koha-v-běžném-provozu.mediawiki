@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''5á českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''58 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -10,7 +10,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |-
 |58.
 |Knihovna SŠ Náhorní Praha 8
-|8. února 2016
+|8. února 2017
 |nebyl
 |vlastní
 |Bára Lichancová

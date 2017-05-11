@@ -48,6 +48,6 @@ Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/
 **Vyhledejte záznam v bázi AUT, který chcete upravit a stáhněte jej do své lokální databáze.Před uložením zkopírujte obsah pole 005 do pole 995 $a** Proveďte veškeré potřebné změny v záznamu (přepis do RDA, doplnění údajů atp.) a záznam uložte. V detailu záznamu máte k dispozici tlačítko pro odeslání záznamu do AUT.
 ![Tlačítko pro poslání změny](https://www.koha.cz/images/github/z39update.png)
 Zvolte profil, který jste si předtím nadefinovali podle výše uvedené tabulky.
-![Zvolte profil](https://www.koha.cz/images/github/update_select.png)
+![Vyberte profil](https://www.koha.cz/images/github/update_select1.png)
 
 Vyčkejte než se záznam odešle. Úspěšný pokus skončí potvrzením, neúspěchy vypsáním chyb do okna. V Případě chyb se bude jednat pravděpodobně o nesprávně vyplněná pole či podpole. Úspěšné odeslání do NKP můžete ověřit také v [logu.](http://vega.nkp.cz/log.php?odkazy=1)

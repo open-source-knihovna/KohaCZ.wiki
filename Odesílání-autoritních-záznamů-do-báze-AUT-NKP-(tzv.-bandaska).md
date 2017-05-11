@@ -40,7 +40,7 @@ Budete požádání o heslo, vyžádejte si jej od podpory firmy Cosmotron, kter
 
 **V okně terminálu se objeví hláška This service is prohibited to je v pořádku.**
 
-Poté stikem `CTRL + A` a následně `D` docílíte odpojení od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje.
+Poté stiskem kombinace `CTRL + A` a následně klávesy `D` docílíte odpojení od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje.
 
 Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
 

@@ -38,10 +38,13 @@ Vytvořte tunel do bandasky pomocí ssh na portu 8888:
 
 Budete požádání o heslo, vyžádejte si jej od podpory firmy Cosmotron, která bandasku spravuje a **zdůrazněte, že potřebujete heslo pro SSH přístup!**
 
+**V okně terminálu se objeví hláška This service is prohibited to je v pořádku.**
+
 Poté stikem `CTRL + A` a následně `D` docílíte odpojení od procesu založeného pomocí `screen` a můžete se v klidu odhlásit ze stroje.
 
 Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
 
 ### Odeslání záznamu z prostředí systému Koha
-
+Vyhledejte záznam, který chcete upravit a proveďte změny, následně záznam uložte. V detailu máte k dispozici tlačítko pro odeslání záznamu do AUT.
+![Talčítko pro poslání změny](https://www.koha.cz/images/github/z39update.png)
 

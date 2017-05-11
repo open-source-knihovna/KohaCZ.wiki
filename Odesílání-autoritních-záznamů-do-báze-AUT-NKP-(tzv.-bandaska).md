@@ -11,8 +11,8 @@ Vyplňte tyto hodnoty:
 | Hostitel                            | 127.0.0.1                      |
 | Port                                | 8888                           |
 | Databáze                            | nkp_auth8                      |
-| Id uživatele                        | _uživatelské jméno pro bandasku_ |
-| Heslo                               | _heslo pro bandasku_             |
+| Id uživatele                        | _uživatelské jméno pro bandasku_* |
+| Heslo                               | _heslo pro bandasku_*             |
 | Syntaxe                             | MARC21                         |
 | Kódování                            | utf8                           |
 | XSLT soubor                         | /etc/koha/xslt/auth_update.xsl |
@@ -22,7 +22,7 @@ Vyplňte tyto hodnoty:
 | Zpráva při vytváření nového záznamu | J-NÁVRH                        |
 | Zpráva při aktualizaci záznamu      | J-OPRAVA                       |
 
-Uživatelské jméno a heslo k zasílání návrhů a úprav autoritních záznamů získáte v Národní knihovně.
+*Uživatelské jméno a heslo k zasílání návrhů a úprav autoritních záznamů získáte v Národní knihovně.
 
 V administraci aktivujte volbu `EnablePushingToAuthorityServer`
 ![](https://www.koha.cz/images/github/EnablePushingToAuthorityServer.png)

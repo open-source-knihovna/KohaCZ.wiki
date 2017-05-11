@@ -1,7 +1,7 @@
 _Upozornění: Funkcionalita nutná pro zasílání záznamů zatím není součástí oficiáního balíčku, úprava zatím prochází schvalovacím procesem a testováním. Naše dosavadní testování prokázalo bezproblémovou funkčnost. Pokud chcete tuto funkci používat musíte [použít balíček](https://github.com/open-source-knihovna/KohaCZ/wiki/Jak-vytvo%C5%99it-deb-bal%C3%AD%C4%8Dek-Kohy) vytvořený z repozitáře KohaCZ._
 
-### Prerekvizity
-## Nastavení systému
+## Prerekvizity
+### Nastavení systému
 Dále je nutné nastavit adresu serveru pro posílání záznamů. Nastavení naleznete v intranetu Koha s sekci Administrace/Další parametru/Z39.50/SRU servery, volba "Nový Z39.50/ZRU Update Server".
 
 Vyplňte tyto hodnoty:
@@ -22,11 +22,12 @@ Vyplňte tyto hodnoty:
 | Zpráva při vytváření nového záznamu | J-NÁVRH                        |
 | Zpráva při aktualizaci záznamu      | J-OPRAVA                       |
 
-Uživatelské jméno a heslo získáte u firmy Cosmotron: http://autority.nkp.cz/kooperace/postup-zpracovani-autorit-spoluprace-pres-z39.50
+Uživatelské jméno a heslo k zasílání návrhů a úprav autoritních záznamů získáte v Národní knihovně.
 
-V administraci aktivujte volbu `EnablePushingToAuthorityServer`  
-
-## Vytvoření tunelu a připojení
+V administraci aktivujte volbu `EnablePushingToAuthorityServer`
+![](https://www.koha.cz/images/github/EnablePushingToAuthorityServer.png)
+ 
+### Vytvoření tunelu a připojení
 Nainstalujte si na server `screen`, což umožní snadnou správu procesů na pozadí spuštěných z terminálu:
 
 `sudo apt-get install screen`
@@ -41,4 +42,6 @@ Poté stikem `CTRL + A` a následně `D` docílíte odpojení od procesu založe
 
 Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
 
-## Odeslání záznamu z prostředí systému Koha
+### Odeslání záznamu z prostředí systému Koha
+
+

@@ -45,8 +45,11 @@ Poté stikem `CTRL + A` a následně `D` docílíte odpojení od procesu založe
 Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
 
 ### Odeslání záznamu z prostředí systému Koha
-**Vyhledejte záznam v bázi AUT, který chcete upravit a stáhněte jej do své lokální databáze.Před uložením zkopírujte obsah pole 005 do pole 995 $a** Proveďte veškeré potřebné změny v záznamu (přepis do RDA, doplnění údajů atp.) a záznam uložte. V detailu záznamu máte k dispozici tlačítko pro odeslání záznamu do AUT.
+**Vyhledejte záznam v bázi AUT, který chcete upravit a stáhněte jej do své lokální databáze.Před uložením zkopírujte obsah pole 005 do pole 995 $a** Proveďte veškeré potřebné změny v záznamu (přepis do RDA, doplnění údajů atp.) a záznam uložte. 
+
+V detailu záznamu máte k dispozici tlačítko pro odeslání záznamu do AUT.
 ![Tlačítko pro poslání změny](https://www.koha.cz/images/github/z39update.png)
+
 Zvolte profil, který jste si předtím nadefinovali podle výše uvedené tabulky.
 ![Vyberte profil](https://www.koha.cz/images/github/update_select1.png)
 

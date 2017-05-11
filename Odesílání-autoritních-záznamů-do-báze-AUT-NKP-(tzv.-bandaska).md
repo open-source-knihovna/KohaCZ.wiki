@@ -53,4 +53,4 @@ V detailu záznamu máte k dispozici tlačítko pro odeslání záznamu do AUT.
 Zvolte profil, který jste si předtím nadefinovali podle výše uvedené tabulky.
 ![Vyberte profil](https://www.koha.cz/images/github/update_select1.png)
 
-Vyčkejte než se záznam odešle. Úspěšný pokus skončí potvrzením, neúspěchy vypsáním chyb do okna. V Případě chyb se bude jednat pravděpodobně o nesprávně vyplněná pole či podpole. Úspěšné odeslání do NKP můžete ověřit také v [logu.](http://vega.nkp.cz/log.php?odkazy=1)
+Vyčkejte než se záznam odešle. Úspěšný pokus skončí potvrzením, neúspěšn vypsáním chyb do okna. Případné chyby se bude jednat pravděpodobně o nesprávně vyplněná pole či podpole. Úspěšné odeslání do NKP můžete ověřit také v [logu.](http://vega.nkp.cz/log.php?odkazy=1)

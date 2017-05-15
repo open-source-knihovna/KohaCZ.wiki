@@ -8,19 +8,23 @@ Instalace z balíčků je jednoduchá. Aktuálně jsou k dispozici balíčky pro
 Využít je můžete v operačních systémech Debian Jessie nebo Ubuntu a z něj odvozených distribucích (Xubuntu, Linaro atd.)
 
 ### Zprovoznění instalace z balíčků na vašem serveru
-**Nejprve si stáhněte klíč:**
+**Nejprve nainstalujte balíček apt-transport-https:**
 
-`wget -q -O- http://debian.koha.cz/kohacz.asc | sudo apt-key add -`
+`apt-get install apt-transport-https`
 
-**Dále si přidejte si náš repozitář do zdrojů**
+**Poté si stáhněte klíč:**
+
+`wget -q -O- https://debian.koha.cz/kohacz.asc | sudo apt-key add -`
+
+**Dále si přidejte náš repozitář do zdrojů**
 
 pro amd64 a i386:
 
-`echo 'deb http://debian.koha.cz jessie main' | sudo tee /etc/apt/sources.list.d/kohacz.list`
+`echo 'deb https://debian.koha.cz jessie main' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
 pro armhf (procesory na architektuře AMD Cortex) a další architektury (bez záruky): 
 
-`echo 'deb http://debian.koha.cz dists/jessie/main/binary-i386/' | sudo tee /etc/apt/sources.list.d/kohacz.list`
+`echo 'deb https://debian.koha.cz dists/jessie/main/binary-i386/' | sudo tee /etc/apt/sources.list.d/kohacz.list`
 
 **Obnovte seznam balíčků:**
 

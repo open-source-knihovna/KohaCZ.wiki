@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''72 českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''73 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -7,6 +7,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|73.
+|Městská knihovna Jílové
+|18. května 2017
+|Clavius
+|firma: TeamLibrary s. r. o.
+|Helena Pinkerová
 |-
 |59. - 72.
 |14 obecních knihoven regionu žamberecko

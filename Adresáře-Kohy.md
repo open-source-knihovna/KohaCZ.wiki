@@ -11,7 +11,7 @@ Tato stránka popisuje přesné rozvržení adresářů v souborovém systému, 
 /usr/share/koha -- instalace Kohy
 /usr/share/man -- manuály
 
-#Každá instance (knihovna - $name) má svá data
+# Každá instance (knihovna - $name) má svá data
 
 /etc/koha/sites/$name -- konfigurace
 /ect/apache2/sites-enabled/$name -- nastavení Apache

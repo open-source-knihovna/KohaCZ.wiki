@@ -2,8 +2,8 @@ Tato stránka popisuje přesné rozvržení adresářů v souborovém systému, 
 
 # Instalace Kohy
 
-```/etc/koha``` -- konfigurace
-```/etc/cron.hourly/koha-common``` -- cron job
+* ```/etc/koha``` -- konfigurace
+* ```/etc/cron.hourly/koha-common``` -- cron job
 /etc/cron.daily/koha-common -- cron job
 /etc/cron.d/koha-common -- cron job
 /usr/sbin -- binárky

@@ -1,19 +1,19 @@
 Tento postup se týká nastavení tisku ze systému Koha provozovaném v prohlížeči Firefox. Jde především o dosažení tzv. tichého tisku (slilent print), tj. tisku na předem vybrané tiskárně s daným setem paramtrů bez nutnosti takový tisk nastavovat a potvrzovat v tiskovém okně.
 
-# Používejte PortableFirefox
+## Používejte PortableFirefox
 Díky tomu si všechno jednou nastavíte a následující stanice obsloužíte jen nakopírováním přenosné instalace.
 Stáhněte si českou verzi z [PortableApps](portableapps.com/apps/internet/firefox_portable/localization)
 
-# Pokud chcete používat Firefox i nadále pro běžné surfování
+## Pokud chcete používat Firefox i nadále pro běžné surfování
 Tím, že budete používat PortableFF není možné zároveň používat klasický Firefox. Jde totiž pustit jen jedna instance. Jde to však lehce vyřešit. Buď na prohlížení budete používat jiný prohlížeč nebo budete spouštět Portable verzi s parametrem -no-remote. Takže třeba takto:
 
 `C:\cesta_k_exe\PortableFF.exe -no-remote`
 
-# Nainstalujte doplněk JS Print Setup
+## Nainstalujte doplněk JS Print Setup
 Tento doplněk umožní tisk bez nutnosti potvrzovat tiskový dialog. Naistalujte jeje přímo z prostředí Firefoxu
 nebo z [Mozilla Addons](https://addons.mozilla.org/en-US/firefox/addon/js-print-setup/).
 
-# Nastavení v administraci systému Koha
+## Nastavení v administraci systému Koha
 Do IntranetSlipPrinterJS vložte následující kód:
 ```
 function printThenClose() {

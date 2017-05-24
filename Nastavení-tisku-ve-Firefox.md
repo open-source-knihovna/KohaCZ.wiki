@@ -10,7 +10,41 @@ Tím, že budete používat PortableFF není možné zároveň používat klasic
 `C:\cesta_k_exe\PortableFF.exe -no-remote`
 
 # Nainstalujte doplněk JS Print Setup
-Tento doplněk umožní tisk bez nutnosti potvrzovat tiskový dialog
+Tento doplněk umožní tisk bez nutnosti potvrzovat tiskový dialog. Naistalujte jeje přímo z prostředí Firefoxu
+nebo z [Mozilla Addons](https://addons.mozilla.org/en-US/firefox/addon/js-print-setup/).
+
+# Nastavení v administraci systému Koha
+Do IntranetSlipPrinterJS vlozže následující kód:
+`unction printThenClose() {
+try
+{
+    jsPrintSetup.clearSilentPrint();
+    jsPrintSetup.setOption('printSilent', 1);
+    //Set Header and footer
+    jsPrintSetup.setOption('headerStrLeft', '');
+    jsPrintSetup.setOption('headerStrCenter', '');
+    jsPrintSetup.setOption('headerStrRight', '');
+    jsPrintSetup.setOption('footerStrLeft', '');
+    jsPrintSetup.setOption('footerStrCenter', '');
+    jsPrintSetup.setOption('footerStrRight', '');
+    //Set margins
+    jsPrintSetup.setOption('marginTop', 0);
+    jsPrintSetup.setOption('marginBottom', 2);
+    jsPrintSetup.setOption('marginLeft', 1);
+    jsPrintSetup.setOption('marginRight', 1);
+    jsPrintSetup.print();
+    window.close();
+}
+catch(err)
+{
+    //Default printing if jsPrintsetup is not available
+    window.print();
+    window.close();
+}
+}
+`
+
+Pokud chcete vyladit nějaké další detily JS Print Setup, podívejte na wiki projektu a [prostudujte si bohatou dokumentaci](https://github.com/edabg/jsprintsetup/wiki).
 
 # Vynucené použití výchozí systémové tiskárny
 Firefox používá jako výchozí poslední použitou tiskárnu. Díky tomu se stává, že tisk jde jinam, než potřebuje. Lze vynutit použití výchozí tiskárny v systému.

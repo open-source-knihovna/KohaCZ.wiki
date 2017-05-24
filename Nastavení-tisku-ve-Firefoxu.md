@@ -1,13 +1,14 @@
-Tento postup se týká nastavení tisku ze systému Koha provozovaném v prohlížeči Firefox. Jde především o dosažení tzv. tichého tisku (slilent print), tj. tisku na předem vybrané tiskárně s daným setem paramtrů bez nutnosti takový tisk nastavovat a potvrzovat v tiskovém okně.
+Tento postup se týká nastavení tisku ze systému Koha provozovaném v prohlížeči Firefox. Jde především o dosažení tzv. tichého tisku (silent print), tj. tisku na předem vybrané tiskárně s daným setem paramtrů bez nutnosti takový tisk nastavovat a potvrzovat v tiskovém okně.
 
 ## Používejte PortableFirefox
-Díky tomu si všechno jednou nastavíte a následující stanice obsloužíte jen nakopírováním přenosné instalace.
+Jde o variantu aplikace "na cesty". Veškeré nastavení jsou uložena v jednom adresáři. Přenášení na další počítače je snadné. Prostě vše nastavíte pouze jednou, adresář s PortableFF nakopírujene na flashku a distribuujete na další zařízení.
 Stáhněte si českou verzi z [PortableApps](portableapps.com/apps/internet/firefox_portable/localization)
 
 ## Pokud chcete používat Firefox i nadále pro běžné surfování
-Tím, že budete používat PortableFF není možné zároveň používat klasický Firefox. Jde totiž pustit jen jedna instance. Jde to však lehce vyřešit. Buď na prohlížení budete používat jiný prohlížeč nebo budete spouštět Portable verzi s parametrem -no-remote. Takže třeba takto:
+Pokud budete používat PortableFF není standardně možné používat zárověň klasický Firefox. V základním nastavení lze aplikaci spustit pouze v jedné instanci. Jde to však snadno změnit. Buď na prohlížení budete používat jiný prohlížeč nebo budete spouštět Portable verzi s parametrem -no-remote. Takže třeba takto:
 
 `C:\cesta_k_exe\PortableFF.exe -no-remote`
+Pak ůze spouštět zároveň také běžný desktopový Firefox.
 
 ## Nainstalujte doplněk JS Print Setup
 Tento doplněk umožní tisk bez nutnosti potvrzovat tiskový dialog. Naistalujte jeje přímo z prostředí Firefoxu

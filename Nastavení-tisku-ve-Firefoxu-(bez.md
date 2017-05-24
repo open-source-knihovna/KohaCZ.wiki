@@ -14,7 +14,7 @@ Tento doplněk umožní tisk bez nutnosti potvrzovat tiskový dialog. Naistalujt
 nebo z [Mozilla Addons](https://addons.mozilla.org/en-US/firefox/addon/js-print-setup/).
 
 # Nastavení v administraci systému Koha
-Do IntranetSlipPrinterJS vlozže následující kód:
+Do IntranetSlipPrinterJS vložte následující kód:
 `unction printThenClose() {
 try
 {
@@ -43,8 +43,7 @@ catch(err)
 }
 }
 `
-
-Pokud chcete vyladit nějaké další detily JS Print Setup, podívejte na wiki projektu a [prostudujte si bohatou dokumentaci](https://github.com/edabg/jsprintsetup/wiki).
+_Pokud chcete vyladit nějaké další detaily JS Print Setup, podívejte na wiki projektu a [prostudujte si bohatou dokumentaci](https://github.com/edabg/jsprintsetup/wiki)._
 
 # Vynucené použití výchozí systémové tiskárny
 Firefox používá jako výchozí poslední použitou tiskárnu. Díky tomu se stává, že tisk jde jinam, než potřebuje. Lze vynutit použití výchozí tiskárny v systému.

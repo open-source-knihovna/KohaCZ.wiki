@@ -15,7 +15,8 @@ nebo z [Mozilla Addons](https://addons.mozilla.org/en-US/firefox/addon/js-print-
 
 # Nastavení v administraci systému Koha
 Do IntranetSlipPrinterJS vložte následující kód:
-`unction printThenClose() {
+```
+function printThenClose() {
 try
 {
     jsPrintSetup.clearSilentPrint();
@@ -42,7 +43,7 @@ catch(err)
     window.close();
 }
 }
-`
+```
 _Pokud chcete vyladit nějaké další detaily JS Print Setup, podívejte na wiki projektu a [prostudujte si bohatou dokumentaci](https://github.com/edabg/jsprintsetup/wiki)._
 
 # Vynucené použití výchozí systémové tiskárny

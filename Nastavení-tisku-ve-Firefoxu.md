@@ -46,7 +46,7 @@ catch(err)
 ```
 _Pokud chcete vyladit nějaké další detaily JS Print Setup, podívejte na wiki projektu a [prostudujte si bohatou dokumentaci](https://github.com/edabg/jsprintsetup/wiki)._
 
-# Vynucené použití výchozí systémové tiskárny
+## Vynucené použití výchozí systémové tiskárny
 Firefox používá jako výchozí poslední použitou tiskárnu. Díky tomu se stává, že tisk jde jinam, než potřebuje. Lze vynutit použití výchozí tiskárny v systému.
 
 `about:config`

@@ -8,6 +8,7 @@
 * Mengu Yazicioglu: Largest Koha Installation Experiences of 1,136 Public Libraries of Turkey. [Záznam](https://youtu.be/lBDw6PfoTqE?t=1h46m)
 * Edgardo Quiros: History of Koha ILS in the Philippines and the National Library of the Philippines. [ZÁZNAM](http://www.youtube.com/watch?v=7jR5l2ZHB_Y&t=0m2s)
 * Paul Poulain (BibLibre): History of Koha ILS and Introduction to Koha ILS. [Záznam](http://www.youtube.com/watch?v=AIKV7cujV84&t=21m45s)
+* Abubakar S. Mama: Perceived Impact on the Adoption of Koha on the State University’s Library Management System. [Záznam](https://youtu.be/lBDw6PfoTqE?t=2h10m27s)
 
 ### den 2., 20. června 2017
 * Gaetan Boisson (BibLibre): Koha everywhere!: Implementing Koha in a variety of contexts. Zajímavá přednáška o tom, jak BibLibre ve Francii nasazuje Kohu do různých typů knihoven. Od veřejných, přes akademické až po vládní nebo církevní. [Záznam.](https://youtu.be/jE96XUMDMeM)

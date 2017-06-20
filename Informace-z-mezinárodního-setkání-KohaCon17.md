@@ -6,9 +6,16 @@
 * Sher Afzal Khan: Tales of migrations: Implementation of Koha Integrated Library Management Software (ILMS) at The University of Agriculture. [Záznam](https://youtu.be/lBDw6PfoTqE?t=41m38s)
 * Lea de los Reyes: IRRI’s experience: from Millenium to Koha ILS and the use of Google services. [Záznam](https://youtu.be/lBDw6PfoTqE?t=1h20m5s)
 * Mengu Yazicioglu: Largest Koha Installation Experiences of 1,136 Public Libraries of Turkey. [Záznam](https://youtu.be/lBDw6PfoTqE?t=1h46m)
+* Edgardo Quiros: History of Koha ILS in the Philippines and the National Library of the Philippines. [ZÁZNAM](http://www.youtube.com/watch?v=7jR5l2ZHB_Y&t=0m2s)
+* Paul Poulain (BibLibre): History of Koha ILS and Introduction to Koha ILS. [Záznam](http://www.youtube.com/watch?v=AIKV7cujV84&t=21m45s)
 
 ### den 2., 20. června 2017
 * Gaetan Boisson (BibLibre): Koha everywhere!: Implementing Koha in a variety of contexts. Zajímavá přednáška o tom, jak BibLibre ve Francii nasazuje Kohu do různých typů knihoven. Od veřejných, přes akademické až po vládní nebo církevní. [Záznam.](https://youtu.be/jE96XUMDMeM)
 * Alexander Lunar: Digitizing Sangguniang Panlalawigan ng Batangas Ordinances and Resolutions: Increasing Access to Public Documents Through Koha. [Záznam.](http://www.youtube.com/watch?v=jE96XUMDMeM&t=28m0s)
 * Alvet Miranda (EBSCO): Integrating EBSCO Discovery Service, Publication Finder and OpenAthens with Koha. [Záznam.](http://www.youtube.com/watch?v=jE96XUMDMeM&t=59m0s)
 * Alvet Miranda (EBSCO): Koha and books. [Záznam](http://www.youtube.com/watch?v=jE96XUMDMeM&t=110m10s)
+* Fernan Dizon: Koha Migration Challenges and Oppurtunities. [Záznam](https://www.youtube.com/watch?v=FwLarU5dTLo)
+* Justin Harold Hingco: Sharing ASLP’s Experience in organizing the event “Training on the Use of Koha, DSpace and Green stone Digital Library” held May 2013. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=30m12s)
+* Manuel Tamayao: The Koha community : SIL’s experience. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=51m21s)
+* Jerwyn Fernandez: Can a simple librarian implement Koha ILS?. [Záznam](http://www.youtube.com/watch?v=WMpuB9YwUHI&t=8m59s)
+

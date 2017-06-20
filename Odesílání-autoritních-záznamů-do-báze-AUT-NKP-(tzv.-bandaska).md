@@ -18,9 +18,6 @@ Vyplňte tyto hodnoty:
 | XSLT soubor                         | /etc/koha/xslt/auth_update.xsl |
 | Neodesílaná pole                    | 942                            |
 | Pole pro identifikátor              | 100$7                          |
-| Pole pro zprávu                     | 900$a                          |
-| Zpráva při vytváření nového záznamu | J-NÁVRH                        |
-| Zpráva při aktualizaci záznamu      | J-OPRAVA                       |
 
 *Uživatelské jméno a heslo k zasílání návrhů a úprav autoritních záznamů získáte v Národní knihovně.
 

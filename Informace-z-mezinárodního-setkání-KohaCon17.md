@@ -22,4 +22,5 @@
 
 ### den 3., 21. června 2017
 * Paul Poulain (BibLibre): Koha ILS and Coral (ERMs) integration. [Záznam](https://www.youtube.com/watch?v=QNe74CiO9RQ)
+* Cristina Gareta: Publishing Library Linked Data via Koha and Aliada open source systems. [Záznam](http://www.youtube.com/watch?v=QNe74CiO9RQ&t=58m41s)
 

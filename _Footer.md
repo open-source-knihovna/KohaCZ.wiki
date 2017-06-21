@@ -1,1 +1,1 @@
-**Pomohl vám tento návod? Vytvořte další a pomožte ostatním.** | www.koha.cz | www.koha-community.cz
+**Pomohl vám tento návod? Vytvořte další, pomůže to ostatním.** | www.koha.cz | www.koha-community.cz

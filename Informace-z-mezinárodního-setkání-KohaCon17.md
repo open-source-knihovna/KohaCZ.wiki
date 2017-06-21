@@ -5,7 +5,7 @@
 * Edgardo Quiros (National Library of the Philippines): History of Koha ILS in the Philippines and the National Library of the Philippines. [Záznam](https://youtu.be/lBDw6PfoTqE)
 * Sher Afzal Khan: Tales of migrations: Implementation of Koha Integrated Library Management Software (ILMS) at The University of Agriculture. [Záznam](https://youtu.be/lBDw6PfoTqE?t=41m38s)
 * Lea de los Reyes: IRRI’s experience: from Millenium to Koha ILS and the use of Google services. [Záznam](https://youtu.be/lBDw6PfoTqE?t=1h20m5s)
-* Mengu Yazicioglu: Largest Koha Installation Experiences of 1,136 Public Libraries of Turkey. [Záznam](https://youtu.be/lBDw6PfoTqE?t=1h46m)
+* Mengu Yazicioglu: Largest Koha Installation Experiences of 1,136 Public Libraries of Turkey. Inspirativní prednáška o největší single instalaci Koha na světě.[Záznam](https://youtu.be/lBDw6PfoTqE?t=1h46m)
 * Edgardo Quiros: History of Koha ILS in the Philippines and the National Library of the Philippines. [Záznam](http://www.youtube.com/watch?v=7jR5l2ZHB_Y&t=0m2s)
 * Paul Poulain (BibLibre): History of Koha ILS and Introduction to Koha ILS. [Záznam](http://www.youtube.com/watch?v=AIKV7cujV84&t=21m45s)
 * Abubakar S. Mama: Perceived Impact on the Adoption of Koha on the State University’s Library Management System. [Záznam](https://youtu.be/lBDw6PfoTqE?t=2h10m27s)
@@ -21,10 +21,10 @@
 * Justin Harold Hingco: Sharing ASLP’s Experience in organizing the event “Training on the Use of Koha, DSpace and Green stone Digital Library” held May 2013. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=30m12s)
 * Manuel Tamayao: The Koha community : SIL’s experience. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=51m21s)
 * Jerwyn Fernandez: Can a simple librarian implement Koha ILS?. [Záznam](http://www.youtube.com/watch?v=WMpuB9YwUHI&t=8m59s)
-* Paul Poulain: Mana: Open Source knowledge base for libraries. [Záznam](http://www.youtube.com/watch?v=9SuOfxuhzKA&t=2m41s)
+* Paul Poulain: Mana: Open Source knowledge base for libraries. Představení nástroje Mana-KB, která umožňuje sdílet předplatné periodik, SQL výstupů mezi instalacemi Koha. [Záznam](http://www.youtube.com/watch?v=9SuOfxuhzKA&t=2m41s)
 * Eugene Jose Espinoza: Bringing AGROVOC terms into Koha ILS. [Záznam](http://www.youtube.com/watch?v=9SuOfxuhzKA&t=35m8s)
 
 ### den 3., 21. června 2017
-* Paul Poulain (BibLibre): Koha ILS and Coral (ERMs) integration. [Záznam](https://www.youtube.com/watch?v=QNe74CiO9RQ)
-* Cristina Gareta: Publishing Library Linked Data via Koha and Aliada open source systems. [Záznam](http://www.youtube.com/watch?v=QNe74CiO9RQ&t=58m41s)
+* Paul Poulain (BibLibre): Koha ILS and Coral (ERMs) integration. Představení open source ERM řešení Coral, který nabízí pokročilou správu EIZ a lze jej propojit se systémem Koha. [Záznam](https://www.youtube.com/watch?v=QNe74CiO9RQ)
+* Cristina Gareta: Publishing Library Linked Data via Koha and Aliada open source systems. Představení problematiky Lineked Data a nástroje Alaida, který umožňuje publikaci informací a propojování různých informací ve strojově čitelném formátu.[Záznam](http://www.youtube.com/watch?v=QNe74CiO9RQ&t=58m41s)
 

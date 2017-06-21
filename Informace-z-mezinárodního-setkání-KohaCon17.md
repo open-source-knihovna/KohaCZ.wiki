@@ -9,6 +9,7 @@
 * Edgardo Quiros: History of Koha ILS in the Philippines and the National Library of the Philippines. [Záznam](http://www.youtube.com/watch?v=7jR5l2ZHB_Y&t=0m2s)
 * Paul Poulain (BibLibre): History of Koha ILS and Introduction to Koha ILS. [Záznam](http://www.youtube.com/watch?v=AIKV7cujV84&t=21m45s)
 * Abubakar S. Mama: Perceived Impact on the Adoption of Koha on the State University’s Library Management System. [Záznam](https://youtu.be/lBDw6PfoTqE?t=2h10m27s)
+* Robert ‘Bob’ Reyes: Fear, Uncertainty and Doubt on Free and Open Source Software and how do we bust/deal with it?. [Záznam](https://www.youtube.com/watch?v=qM_aFPJ8RYk)
 
 ### den 2., 20. června 2017
 * Gaetan Boisson (BibLibre): Koha everywhere!: Implementing Koha in a variety of contexts. Zajímavá přednáška o tom, jak BibLibre ve Francii nasazuje Kohu do různých typů knihoven. Od veřejných, přes akademické až po vládní nebo církevní. [Záznam.](https://youtu.be/jE96XUMDMeM)

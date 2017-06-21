@@ -1,1 +1,1 @@
-www.koha.cz | www.koha-community.cz
+www.koha.cz | www.koha-community.cz | Pomohl vám tento návod? Vytvořte další a pomožte ostatním.

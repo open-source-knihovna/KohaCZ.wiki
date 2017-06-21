@@ -70,5 +70,3 @@ CPK vyžaduje používání holdingového pole 996 podle dohodnutého mapování
 * nastavit mapování (podobně jako u set pro souborný katalog)
 * vytvořit v souboru oaiconf.yaml nový metadatový formát (např. marccpk)
 * vytvořit xsl šablonu, která správně mapuje data do pole 996 (ModifyMARCforCPK.xsl), [vzor upravte podle svých požadavků](https://gist.github.com/black23/5a06c6fecea6414fb43f)
-
-**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete všem.

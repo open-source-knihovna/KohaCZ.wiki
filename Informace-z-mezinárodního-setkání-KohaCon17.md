@@ -22,6 +22,7 @@
 * Manuel Tamayao: The Koha community : SIL’s experience. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=51m21s)
 * Jerwyn Fernandez: Can a simple librarian implement Koha ILS?. [Záznam](http://www.youtube.com/watch?v=WMpuB9YwUHI&t=8m59s)
 * Paul Poulain: Mana: Open Source knowledge base for libraries. [Záznam](http://www.youtube.com/watch?v=9SuOfxuhzKA&t=2m41s)
+* Eugene Jose Espinoza: Bringing AGROVOC terms into Koha ILS. [Záznam](http://www.youtube.com/watch?v=9SuOfxuhzKA&t=35m8s)
 
 ### den 3., 21. června 2017
 * Paul Poulain (BibLibre): Koha ILS and Coral (ERMs) integration. [Záznam](https://www.youtube.com/watch?v=QNe74CiO9RQ)

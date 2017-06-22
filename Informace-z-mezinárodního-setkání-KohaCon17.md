@@ -17,7 +17,7 @@
 * Alexander Lunar: Digitizing Sangguniang Panlalawigan ng Batangas Ordinances and Resolutions: Increasing Access to Public Documents Through Koha. [Záznam](http://www.youtube.com/watch?v=jE96XUMDMeM&t=28m0s)
 * Alvet Miranda (EBSCO): Integrating EBSCO Discovery Service, Publication Finder and OpenAthens with Koha. [Záznam.](http://www.youtube.com/watch?v=jE96XUMDMeM&t=59m0s)
 * Alvet Miranda (EBSCO): Koha and books. [Záznam](http://www.youtube.com/watch?v=jE96XUMDMeM&t=110m10s)
-* Fernan Dizon: Koha Migration Challenges and Oppurtunities. [Záznam](https://www.youtube.com/watch?v=FwLarU5dTLo)
+* Fernan Dizon: Koha Migration Challenges and Oppurtunities. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=0m2s)
 * Justin Harold Hingco: Sharing ASLP’s Experience in organizing the event “Training on the Use of Koha, DSpace and Green stone Digital Library” held May 2013. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=30m12s)
 * Manuel Tamayao: The Koha community : SIL’s experience. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=51m21s)
 * Jerwyn Fernandez: Can a simple librarian implement Koha ILS?. [Záznam](http://www.youtube.com/watch?v=WMpuB9YwUHI&t=8m59s)

@@ -25,6 +25,6 @@
 * Eugene Jose Espinoza: Bringing AGROVOC terms into Koha ILS. [Záznam](http://www.youtube.com/watch?v=9SuOfxuhzKA&t=35m8s)
 
 ### den 3., 21. června 2017
-* Paul Poulain (BibLibre): Koha ILS and Coral (ERMs) integration. Představení open source ERM řešení Coral, který nabízí pokročilou správu EIZ a lze jej propojit se systémem Koha. [Záznam](http://www.youtube.com/watch?v=FwLarU5dTLo&t=0m1s)
+* Paul Poulain (BibLibre): Koha ILS and Coral (ERMs) integration. Představení open source ERM řešení Coral, který nabízí pokročilou správu EIZ a lze jej propojit se systémem Koha. [Záznam](http://www.youtube.com/watch?v=QNe74CiO9RQ&t=0m1s)
 * Cristina Gareta: Publishing Library Linked Data via Koha and Aliada open source systems. Představení problematiky Lineked Data a nástroje Alaida, který umožňuje publikaci informací a propojování různých informací ve strojově čitelném formátu.[Záznam](http://www.youtube.com/watch?v=QNe74CiO9RQ&t=58m41s)
 

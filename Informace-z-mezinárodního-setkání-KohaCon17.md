@@ -13,7 +13,7 @@
 * Aprilyn Gallana: Koha ILS journey of the Technological Institute of the Philippines: the first known Koha ILS installation in the Philippines. [Záznam](http://www.youtube.com/watch?v=qM_aFPJ8RYk&t=26m20s)
 
 ### den 2., 20. června 2017
-* Gaetan Boisson (BibLibre): Koha everywhere!: Implementing Koha in a variety of contexts. Zajímavá přednáška o tom, jak BibLibre ve Francii nasazuje Kohu do různých typů knihoven. Od veřejných, přes akademické až po vládní nebo církevní. [Záznam.](https://youtu.be/jE96XUMDMeM)
+* Gaetan Boisson (BibLibre): Koha everywhere!: Implementing Koha in a variety of contexts. Zajímavá přednáška o tom, jak BibLibre ve Francii nasazuje Kohu do různých typů knihoven. Od veřejných, přes akademické až po vládní nebo církevní. [Záznam.](http://www.youtube.com/watch?v=jE96XUMDMeM&t=0m2s)
 * Alexander Lunar: Digitizing Sangguniang Panlalawigan ng Batangas Ordinances and Resolutions: Increasing Access to Public Documents Through Koha. [Záznam](http://www.youtube.com/watch?v=jE96XUMDMeM&t=28m0s)
 * Alvet Miranda (EBSCO): Integrating EBSCO Discovery Service, Publication Finder and OpenAthens with Koha. [Záznam.](http://www.youtube.com/watch?v=jE96XUMDMeM&t=59m0s)
 * Alvet Miranda (EBSCO): Koha and books. [Záznam](http://www.youtube.com/watch?v=jE96XUMDMeM&t=110m10s)

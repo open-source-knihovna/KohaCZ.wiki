@@ -2,7 +2,7 @@
 
 ## Souhrn dostupných prezentací a informací
 ### den 1., 19. června 2017
-* Edgardo Quiros (National Library of the Philippines): History of Koha ILS in the Philippines and the National Library of the Philippines. [Záznam](https://youtu.be/lBDw6PfoTqE)
+* Edgardo Quiros (National Library of the Philippines): History of Koha ILS in the Philippines and the National Library of the Philippines. [Záznam](http://www.youtube.com/watch?v=lBDw6PfoTqE&t=0m2s)
 * Sher Afzal Khan: Tales of migrations: Implementation of Koha Integrated Library Management Software (ILMS) at The University of Agriculture. [Záznam](https://youtu.be/lBDw6PfoTqE?t=41m38s)
 * Lea de los Reyes: IRRI’s experience: from Millenium to Koha ILS and the use of Google services. [Záznam](https://youtu.be/lBDw6PfoTqE?t=1h20m5s)
 * Mengu Yazicioglu: Largest Koha Installation Experiences of 1,136 Public Libraries of Turkey. Inspirativní prednáška o největší single instalaci Koha na světě.[Záznam](https://youtu.be/lBDw6PfoTqE?t=1h46m)

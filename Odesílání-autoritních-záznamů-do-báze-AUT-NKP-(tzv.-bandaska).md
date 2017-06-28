@@ -1,4 +1,4 @@
-_Upozornění: Funkcionalita nutná pro zasílání záznamů zatím není součástí oficiáního balíčku, úprava zatím prochází schvalovacím procesem a testováním. Naše dosavadní testování prokázalo bezproblémovou funkčnost. Pokud chcete tuto funkci používat musíte [použít balíček](https://github.com/open-source-knihovna/KohaCZ/wiki/Jak-vytvo%C5%99it-deb-bal%C3%AD%C4%8Dek-Kohy) vytvořený z repozitáře KohaCZ nebo instalovat [z balíčku KohaCZ](https://github.com/open-source-knihovna/KohaCZ/wiki/Instalace-KohaCZ-z-bal%C3%AD%C4%8Dk%C5%AF). Případně si tuto úpravu zapracovat do balíčku vlastního formou patche. Tuto variantu však doporučujeme jen správcům s vysokou znalostí systému._
+_Upozornění: Funkcionalita nutná pro zasílání záznamů zatím není součástí oficiáního balíčku, úprava zatím prochází schvalovacím procesem a testováním. Naše dosavadní testování prokázalo bezproblémovou funkčnost. Pokud chcete tuto funkci používat musíte [použít balíček](https://github.com/open-source-knihovna/KohaCZ/wiki/Jak-vytvo%C5%99it-deb-bal%C3%AD%C4%8Dek-Kohy) vytvořený z repozitáře KohaCZ nebo instalovat [z balíčku KohaCZ](https://github.com/open-source-knihovna/KohaCZ/wiki/Instalace-KohaCZ-z-bal%C3%AD%C4%8Dk%C5%AF). Případně si tuto úpravu zapracovat do balíčku vlastního formou patche. Tuto variantu však doporučujeme jen správcům s vysokou úrovní znalostí systému._
 
 ## Prerekvizity
 ### Nastavení systému
@@ -42,7 +42,7 @@ Poté stiskem kombinace `CTRL + A` a následně klávesy `D` docílíte odpojen�
 Tímto máte vytvořený tunel do bandasky na adrese http://localhost:8888/ 
 
 ### Odeslání záznamu z prostředí systému Koha
-**Vyhledejte záznam v bázi AUT, který chcete upravit a stáhněte jej do své lokální databáze.Před uložením zkopírujte obsah pole 005 do pole 995 $a** Proveďte veškeré potřebné změny v záznamu (přepis do RDA, doplnění údajů atp.) a záznam uložte. 
+**Vyhledejte záznam v bázi AUT, který chcete upravit a stáhněte jej do své lokální databáze. Před uložením zkopírujte obsah pole 005 do pole 995 $a** Proveďte veškeré potřebné změny v záznamu (přepis do RDA, doplnění údajů atp.) a záznam uložte. 
 
 V detailu záznamu máte k dispozici tlačítko pro odeslání záznamu do AUT.
 ![Tlačítko pro poslání změny](https://www.koha.cz/images/github/z39update.png)

@@ -122,3 +122,5 @@ PATH=/sbin:/bin:/usr/sbin:/usr/bin
 
 # Nezapomeňte
 po přechodu na SSL zabezpečení se změní URL. Pokud využíváte pro tisk doplněk JS Print Setup, je potřeba ověřit, jestli máte povolen tisk ze všech URL nebo pouze z vybraných. Pokud tu druhou variantu, přidejte nové https URL do seznamu povolených. Při některých tiscích, jako například u rezervačního lístku, je potřeba ještě povolit vyskakovací okno z nové adresy.
+
+Pro pokročilejší nastavení zabezpečení pokračujte na stránce [Pokročilé nastavení HTTPS](https://github.com/open-source-knihovna/KohaCZ/wiki/Pokro%C4%8Dil%C3%A9-nastaven%C3%AD-HTTPS)

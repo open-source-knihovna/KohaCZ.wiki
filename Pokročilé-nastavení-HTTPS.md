@@ -1,4 +1,3 @@
-# Pokročilé nastavení HTTPS
 Otestujte server pomocí tohoto nástroje:
 https://www.ssllabs.com/ssltest/index.html
 

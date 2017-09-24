@@ -8,6 +8,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|75.
+|Městská knihovna Choceň
+|25. září 2017
+|Clavius
+|firma: vlastní/R-Bit Technology, s.r.o.
+|Ludmila Borovcová
+|-
 |74.
 |Městská knihovna Sokolov
 |18. května 2017

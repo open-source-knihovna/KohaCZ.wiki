@@ -1,4 +1,4 @@
-Údaje o monografické sérii se vkládá do pole 787: Další související záznamy. Pole je opakovatelné.
+Údaje o monografické sérii se vkládájí do pole 787: Další související záznamy. Pole je opakovatelné.
 
 Indikátory
 

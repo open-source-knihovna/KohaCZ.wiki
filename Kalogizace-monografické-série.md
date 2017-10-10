@@ -20,13 +20,14 @@ Příklad vyplnění v editoru pro katalogizaci
 
 ### Podpole $t
 Nastávají dvě možnosti:
-série se pojmenuje podle 1. dílu (Game) – https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=Game&type=Series787&limit=20&sort=series787_sort
-série se pojmenuje podle zažitého názvu (Adrian Mole) – https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=%22Adrian+Mole%22&type=Series787&sort=series787_sort
+série se pojmenuje podle [1. dílu](https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=Game&type=Series787&limit=20&sort=series787_sort) (Game)
+série se pojmenuje podle zažitého názvu ([Adrian Mole](https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=%22Adrian+Mole%22&type=Series787&sort=series787_sort))
 Protože nastávají různé kombinace, vydavatelé vydávají série po kusech a odlišně, metodologie se bude hodit.
 Speciální případy:
-Série obsahuje několik subsérii, např. R. A. Salvatore: Legenda o Drizztovi. Hlavní série by měla být uvedena jako první.
+Série obsahuje několik subsérii, např. R. A. Salvatore: [Legenda o Drizztovi](https://vufind.knihovna-uo.cz/vufind/Record/66574). Hlavní série by měla být uvedena jako první.
 
 Příklad:
+
 [celá série](https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=%22Legenda+o+Drizztovi%22&type=Series787&sort=series787_sort)
 
 [subsérie](https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=%22Temn%C3%BD+elf%22&type=Series787&sort=series787_sort)

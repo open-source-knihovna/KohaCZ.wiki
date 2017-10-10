@@ -31,3 +31,5 @@ Příklad:
 [celá série](https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=%22Legenda+o+Drizztovi%22&type=Series787&sort=series787_sort)
 
 [subsérie](https://vufind.knihovna-uo.cz/vufind/Search/Results?lookfor=%22Temn%C3%BD+elf%22&type=Series787&sort=series787_sort)
+
+Pokud máte v databázi Koha metadata uložena ve výše popsané struktuře, můžete si nastavit jejich [zobrazování ve VuFindu](https://github.com/open-source-knihovna/KohaCZ/wiki/Indexace-metadat-monografick%C3%BDch-s%C3%A9ri%C3%AD-ve-Vufindu-a-jejich-vyu%C5%BE%C3%ADt%C3%AD-p%C5%99i-vyhled%C3%A1n%C3%AD)

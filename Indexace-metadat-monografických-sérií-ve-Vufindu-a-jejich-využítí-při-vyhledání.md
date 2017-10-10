@@ -18,3 +18,6 @@ Výsledkem jsou následující možnosti:
 * příklad zobrazení dílových informací ve výsledku hledání
 
 ![příklad zobrazení dílových informací ve výsledku hledání](https://www.koha.cz/images/wiki/search-results.png)
+* příklad zobrazení dílových informací ve detailu záznamu
+
+![příklad zobrazení dílových informací ve detailu záznamu](https://www.koha.cz/images/wiki/serie_detail.png)

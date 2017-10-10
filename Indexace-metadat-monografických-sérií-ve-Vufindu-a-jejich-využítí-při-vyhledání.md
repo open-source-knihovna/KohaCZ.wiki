@@ -1,6 +1,6 @@
 Řešení odzkoušeno ve VuFind 2.x a 3.x.
 
-Nejprve musíte mít v databázi Koha správně vytvořená [metadata monografických sérií.](https://github.com/open-source-knihovna/KohaCZ/wiki/Kalogizace-monografick%C3%A9-s%C3%A9rie)
+Nejprve musíte mít v databázi Koha správně vytvořená [metadata monografických sérií.](https://github.com/open-source-knihovna/KohaCZ/wiki/Katalogizace-monografick%C3%A9-s%C3%A9rie)
 
 1. Rozšiřte schema Solr editací souboru [schema.xml](https://gist.githubusercontent.com/xmorave2/cf6dbfcd65cfce215366644343bdd1d7/raw/acb3e23bbd4e382bc8952298788c24de36e8c3f9/schema.xml)
 2. Upravte [marc_local.properties](https://gist.githubusercontent.com/xmorave2/cf6dbfcd65cfce215366644343bdd1d7/raw/acb3e23bbd4e382bc8952298788c24de36e8c3f9/marc_local.properties)

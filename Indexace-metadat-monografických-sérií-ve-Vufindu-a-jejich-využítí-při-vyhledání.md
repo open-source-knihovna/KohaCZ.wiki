@@ -14,3 +14,5 @@ Výsledkem jsou následující možnosti:
 ![autocomplete při vyhledávání](https://www.koha.cz/images/wiki/search_autocomplete_series.png)
 * možnost řazení podle čísla dílu
 ![možnost řazení podle čísla dílu](https://www.koha.cz/images/wiki/sort.png)
+* možnost řazení podle čísla dílu
+![možnost řazení podle čísla dílu](https://www.koha.cz/images/wiki/sort.png)

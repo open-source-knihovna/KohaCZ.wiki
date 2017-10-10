@@ -8,3 +8,7 @@
 6. Upravte šablonu [result-list.phtml](https://gist.githubusercontent.com/xmorave2/cf6dbfcd65cfce215366644343bdd1d7/raw/acb3e23bbd4e382bc8952298788c24de36e8c3f9/result-list.phtml)
 7. Upravte [searchspecs.yaml](https://gist.githubusercontent.com/xmorave2/cf6dbfcd65cfce215366644343bdd1d7/raw/acb3e23bbd4e382bc8952298788c24de36e8c3f9/searchspecs.yaml) a [searches.ini](https://gist.githubusercontent.com/xmorave2/cf6dbfcd65cfce215366644343bdd1d7/raw/acb3e23bbd4e382bc8952298788c24de36e8c3f9/searches.ini)
 8. Vytvořte [link-series787.phtml](https://gist.githubusercontent.com/xmorave2/cf6dbfcd65cfce215366644343bdd1d7/raw/acb3e23bbd4e382bc8952298788c24de36e8c3f9/link-series787.phtml)
+
+Výsledkem jsou následující možnosti:
+* možnost hledání podle názvu série s autocomplete
+![autocomplete při vyhledávání](https://www.koha.cz/images/wiki/search_autocomplete_series.png)

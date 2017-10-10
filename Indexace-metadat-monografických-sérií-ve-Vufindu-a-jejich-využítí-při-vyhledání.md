@@ -15,4 +15,5 @@ Výsledkem jsou následující možnosti:
 * možnost řazení podle čísla dílu
 ![možnost řazení podle čísla dílu](https://www.koha.cz/images/wiki/sort.png)
 * možnost řazení podle čísla dílu
+
 ![možnost řazení podle čísla dílu](https://www.koha.cz/images/wiki/sort.png)

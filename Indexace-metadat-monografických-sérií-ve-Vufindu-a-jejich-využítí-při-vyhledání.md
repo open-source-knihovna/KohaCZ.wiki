@@ -1,4 +1,4 @@
-Řešení odzkoušeno ve VuFind 2.x a 3.x.
+Řešení odzkoušeno ve VuFind 2.x, 3.x a 4.x.
 
 Nejprve musíte mít v databázi Koha správně vytvořená [metadata monografických sérií.](https://github.com/open-source-knihovna/KohaCZ/wiki/Katalogizace-monografick%C3%A9-s%C3%A9rie)
 

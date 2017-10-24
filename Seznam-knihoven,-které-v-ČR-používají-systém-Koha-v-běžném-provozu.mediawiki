@@ -8,6 +8,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|77.
+|Městská knihovna Chrudim
+|23. října 2017
+|Clavius SQL
+|firma: R-Bit Technology, s.r.o.
+|Mgr. Jana Hamplová
+|-
 |76.
 |Místní knihovna Praha-Běchovice
 |25. září 2017

@@ -30,7 +30,7 @@ Takto pak vypadá vyplněná tabulka s parametru OAI setu:
 
 Dále musíme nastavit mapování (Definovat mapování), které stanoví množinu dokumentů, které budou v OAI setu. Příklad uvádí případ, kdy do setu chcete zahrnout jen ty záznamy, které mají v poli 993 a podpoli $y hodnotu (kód typu dokumentu), která do OAI chcete zahrnout. Našem příkladě je to "KN", což znamená jen monografie. Kód zadejte podle své instalace. Další podmínky přidáte kliknutím na "OR".
 
-![Mapovani OAI](http://knihovni-system-koha.cz/images/pictures_wiki/OAI_mapovani.jpg)
+![Mapovani OAI](https://www.koha.cz/images/wiki/mapovani_oai.png)
 
 ### Generování setu
 Prvotní vytvoření setu provedeme z příkazové řádky zadáním

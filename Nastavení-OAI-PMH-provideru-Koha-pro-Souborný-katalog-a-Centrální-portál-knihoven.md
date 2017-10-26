@@ -60,7 +60,7 @@ Výsledek by pak měl vypadat nějak takto
 Pokud vše funguje, můžete přejít na domluvu s Národní knihovnou, která je [popsána v tomto článku.](https://github.com/open-source-knihovna/KohaCZ/wiki/Spolupr%C3%A1ce-se-Souborn%C3%BDm-katalogem-Caslin)
 
 ### Možné komplikace při přechodu na HTTPS
-Pokud nasadíte na server zabezpěčenou komunikaci SSL až později, je třeba změnu Soubornému katalogu raději ohlásit. Změní se totiž logicky URL OAI setu. Je výhodnější shrabovat přímo správnou adresu, než nechávat server přesměrovávat provoz z původní nezabezpečené adresy an zabezpečenou. Zároveň tak zajistíte vyzkoušení a vyhnete se nečekaným a nechtěným výpadkům shrabování.
+Pokud nasadíte na server dodatečně zabezpečenou komunikaci skrze SSL, je třeba změnu Soubornému katalogu ohlásit. Změní se totiž logicky URL OAI setu. Je výhodnější shrabovat přímo správnou adresu, než nechávat server přesměrovávat provoz z původní nezabezpečené adresy na zabezpečenou. Zároveň tak zajistíte vyzkoušení a vyhnete se nečekaným a nechtěným výpadkům shrabování.
 
 ### Specifika setu pro CPK
 

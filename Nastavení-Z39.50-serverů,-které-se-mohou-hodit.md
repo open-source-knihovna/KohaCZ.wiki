@@ -4,7 +4,9 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 
 | Server       | hostitel: port           | databáze |syntaxe | kódování |typ záznamu | typ serveru
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| **SPIDER**    | spider.koha.cloud:9991 |biblios |USMARC | UTF8 | bibliografický | Z39.50
+| **CPK**    | www.knihovny.cz:9000 |cpk |USMARC | UTF8 | bibliografický | Z39.50
+| **CPK, set univerzit**    | www.knihovny.cz:9000 |cpk_univ |USMARC | UTF8 | bibliografický | Z39.50
+| **CPK, zahraniční zdroje**    | www.knihovny.cz:9000 |cpk_zahr |USMARC | UTF8 | bibliografický | Z39.50
 | **Autority NKP**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50
 | **CASLIN**    | aleph.nkp.cz:9991 |skc-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **CNB**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
@@ -14,5 +16,3 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **Library of Congress Authority**    | 140.147.249.67:210 |NAF |USMARC | UTF8 |autoritní | Z39.50
 
 Pokud potřebujete získávat záznamy z dalších zdrojů, které neposkytují Z39.50 přímo, můžete k tomu využít Jednotkou informační bránu. Tam si můžete vytvořit vlastní set z jednoho nebo více zdrojů. Více o této službě [na webu JIB.](http://info.jib.cz/pro-knihovny/prebirani-zaznamu/prebirani-zaznamu-prostrednictvim-jib)
-
-**Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

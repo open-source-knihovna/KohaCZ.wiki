@@ -14,7 +14,7 @@ Podpole
 | podpole  |  popis |  hodnota|
 |---|---|---|
 | g  |  Díl |číslo bez tečky|
-| i  |  Informace o vztahu |"Z cyklu:"|
+| i  |  Informace o vztahu |vždy uvést "**Z cyklu:**"|
 | t  |  Název |Vyplní se název série|
 
 Příklad vyplnění v editoru pro katalogizaci

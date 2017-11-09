@@ -13,7 +13,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |?
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
-|?
+|Lucie Pauzrová
 |-
 |77.
 |Městská knihovna Chrudim

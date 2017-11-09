@@ -10,7 +10,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |-
 |78.
 |Městská knihovna Jílové u Prahy
-|?
+|2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Lucie Pauzrová

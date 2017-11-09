@@ -8,6 +8,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|78.
+|Městská knihovna Jílové u Prahy
+|?
+|Clavius SQL
+|firma: TeamLibrary, s.r.o.
+|?
+|-
 |77.
 |Městská knihovna Chrudim
 |23. října 2017

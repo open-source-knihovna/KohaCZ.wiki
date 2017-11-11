@@ -8,12 +8,33 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|78.
-|Městská knihovna Jílové u Prahy
+|81.
+|Místní knihovna Vírovice
+|2017
+|žádný
+|firma: TeamLibrary, s.r.o.
+|Šárka Pekárková
+|-
+|80.
+|Městská knihovna Smržovka
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
-|Lucie Pauzrová
+|Tereza Jakoubějová
+|-
+|79.
+|Obecní knihovna Malá Skála
+|2017
+|Clavius SQL
+|firma: TeamLibrary, s.r.o.
+|Květa Stránská
+|-
+|78.
+|Městská knihovna Desná v Jizerských horách
+|2017
+|Clavius SQL
+|firma: TeamLibrary, s.r.o.
+|Kateřina Strnadová
 |-
 |77.
 |Městská knihovna Chrudim

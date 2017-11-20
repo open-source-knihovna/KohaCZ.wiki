@@ -5,6 +5,6 @@ V následující tabulce jsou uvedeny odkazy na české katalogizační šablony
 | **Monografie**    | Podle RDA, výchozí jednotkové pole 952  |http://
 
 
-Nezapomeňte nastavit a zkontrolovat mapování polí MARC a funkční poropojení na ověřené hodnoty, případně pluginy.
+Nezapomeňte nastavit a zkontrolovat mapování polí MARC a funkční propojení na ověřené hodnoty, případně pluginy.
 
 **Pomohl vám tento návod?** Sdílejte také své zkušenosti na KohaCZ wiki. Pomůžete ostatním.

@@ -2,7 +2,7 @@
 ### Spuštění OAI provideru
 
 _Administrace -> Společná nastavení systému -> Webové služby -> OAI-PMH_
-![Nastaveni setu](http://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
+![Nastaveni setu](https://knihovni-system-koha.cz/images/pictures_wiki/OAI-settings.jpg)
 
 | Volba       | hodnota           |
 | ------------- |:-------------:|

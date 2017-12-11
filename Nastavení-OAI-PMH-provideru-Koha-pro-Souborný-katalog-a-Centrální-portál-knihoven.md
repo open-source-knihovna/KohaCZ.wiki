@@ -35,7 +35,11 @@ Dále musíme nastavit mapování (Definovat mapování), které stanoví množi
 ### Generování setu
 Prvotní vytvoření setu provedeme z příkazové řádky zadáním
 
-`/usr/share/koha/bin/migration_tools/build_oai_sets.pl -r`
+```
+export KOHA_CONF=/etc/koha/sites/__VASE_KNIHOVNA__/koha-conf.xml
+export PERL5LIB=/usr/share/koha/lib
+/usr/share/koha/bin/migration_tools/build_oai_sets.pl -r
+```
 
 V případě, že chceme set přegeneravat (před shrabováním)
 

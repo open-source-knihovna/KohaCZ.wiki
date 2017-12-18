@@ -23,7 +23,7 @@ Doinstalovat chybějící systémové závislosti. Certbot bude chtít odsouhlas
 
 Vyžádat nový certifikát pro všechny potřebné domény; EXAMPLE.CZ nahradit za skutečnou doménu
 ```
-./certbot-auto certonly --standalone -d koha.EXAMPLE.CZ -d opac.EXAMPLE.CZ -d vufind.EXAMPLE.CZ -d piwik.EXAMPLE.CZ
+./certbot-auto certonly --standalone -d koha.EXAMPLE.CZ,opac.EXAMPLE.CZ,vufind.EXAMPLE.CZ,piwik.EXAMPLE.CZ
 ```
 
 Úspěšně vytvořený certifikát bude potvrzen zprávou

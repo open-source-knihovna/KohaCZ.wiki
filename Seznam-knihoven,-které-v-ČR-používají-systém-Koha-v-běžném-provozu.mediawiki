@@ -56,13 +56,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Ing. Hana Santolíková
-|-
+<!-- |-
 |75.
 |Městská knihovna Choceň
 |25. září 2017
 |Clavius
 |firma: vlastní/R-Bit Technology, s.r.o.
-|Ludmila Borovcová
+|Ludmila Borovcová -->
 |-
 |74.
 |Městská knihovna Sokolov

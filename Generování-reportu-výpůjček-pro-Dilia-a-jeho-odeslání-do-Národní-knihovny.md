@@ -6,6 +6,6 @@ Vybrané knihovny generují report o počtech výpůjček pro kolektivního [spr
 4. nauhrajte jej na server s Kohou
 5. zařaďte skript do CRONu, aby se automaticky spouštěl, např.:
 ```
-* * 3 1,4,7,10 * root /root/dilia.sh
+* * 3 1,4,7,10 * root /root/report_dilia.sh
 ```
 6. vše následně bude probíhat automaticky

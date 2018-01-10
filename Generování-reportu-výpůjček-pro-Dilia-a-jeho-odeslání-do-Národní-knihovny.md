@@ -4,7 +4,7 @@ Vybrané knihovny generují report o počtech výpůjček pro kolektivního [spr
 2. upravte alespoň parametr ```INSTANCE``` (název instance vaší instalace Koha) a ```SIGLA``` (označení knihovny)
 3. případně upravte ještě ```USERNAME``` a ```PASSWORD``` (přihlašovací údaje k ftp.nkp.cz)
 4. nahrajte skript na server s Kohou
-5. zařaďte skript do CRONu, aby se automaticky spouštěl, např.:
+5. zařaďte skript do CRONu, aby se automaticky spouštěl, např. pro posílání 3.1., 3.4., 3.7. a 3.10.:
 ```
 * * 3 1,4,7,10 * root /root/report_dilia.sh
 ```

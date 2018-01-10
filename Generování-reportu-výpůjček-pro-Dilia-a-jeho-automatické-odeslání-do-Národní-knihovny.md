@@ -1,6 +1,6 @@
 Vybrané knihovny generují report o počtech výpůjček pro kolektivního [správce Dilia](http://www.dilia.cz/index.php/component/k2/item/8493-pujcovani-vydanych-del-v-knihovnach), který se následně odesílá ne server Národní knihovny.
 
-1. stáhněte si skript [report_dilia.sh](https://gist.github.com/black23/c1610aebe8df9fd84f9d9b5885db6446)
+1. stáhněte si skript [report_dilia.sh](https://gist.github.com/black23/68dffdd0016aa4bfdb1bc1b3e5e93afb)
 2. upravte parametr ```INSTANCE``` (název instance vaší instalace Koha) a ```SIGLA``` (označení knihovny)
 3. případně upravte ještě ```USERNAME``` a ```PASSWORD``` (přihlašovací údaje k ftp.nkp.cz)
 4. nahrajte skript na server s Kohou

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''85 českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''86 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -7,6 +7,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|86.
+|Goethe Institut Praha
+|leden 2018
+|?
+|vlastní
+|?
 |-
 |85.
 |Městská knihovna Skuteč

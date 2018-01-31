@@ -11,9 +11,9 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |86.
 |Goethe Institut Praha
 |leden 2018
-|?
-|vlastní
-|?
+|
+|firma: Bibliotheksservice-Zentrum Baden-Württemberg
+|
 |-
 |85.
 |Městská knihovna Skuteč

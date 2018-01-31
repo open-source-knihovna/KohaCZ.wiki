@@ -25,4 +25,4 @@ Výsledkem jsou následující možnosti:
 
 ![příklad zobrazení dílových informací ve detailu záznamu](https://www.koha.cz/images/wiki/serie_detail.png)
 
-Popsané řešení tedy umožňuje nejen zobrazovat informaci o sérii, do které titul spadá a číslo dílů, který představuje, ale i sestavovat celé série kliknutím na její název. Usnadní tedy vyřizování požadavků uživatelů jak u "přiznaných", tak u nepravých sérií (nemají označení dílu v pramenech pro popis podle MARC21/RDA). Navíc každná následující díl stačí opatřit metatadaty a je automaticky zařazen do vytváření série bez nutnosti editovat záznamy předchozích dílů.
+Popsané řešení tedy umožňuje nejen zobrazovat informaci o sérii, do které titul spadá a číslo dílů, který představuje, ale i sestavovat celé série kliknutím na její název. Usnadní tedy vyřizování požadavků uživatelů jak u "přiznaných", tak u nepravých sérií (nemají označení dílu v pramenech pro popis podle MARC21/RDA). Navíc každná následující díl stačí opatřit metatadaty a je automaticky zařazen do posloupnosti série bez nutnosti editovat záznamy předchozích dílů.

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''87 českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''88 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -8,12 +8,19 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|87.
+|88.
 |Městská knihovna Třemošnice
 |31. ledna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Pavla Alvarezová
+|-
+|87.
+|Knihovna Koloděje
+|leden 2018
+|nebyl
+|firma: R-Bit Technology, s.r.o.
+|Hana Videtičová
 |-
 |86.
 |Goethe Institut Praha

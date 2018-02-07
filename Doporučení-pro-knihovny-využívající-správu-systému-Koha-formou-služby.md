@@ -6,6 +6,7 @@ V případě, že chcete začít využívat systém Koha, který je provozován 
 * veškerá data dáváte k dispozici třetí straně
 * nebudete mít nad systémem stejnou kontrolu, jako když běží na vašem vlastním serveru
 * tuto formu provozování knihovního systému doporučujeme ošetřit kvalitní smlouvou, je nutné minializovat riziko ztráty vašich dat a přístupu k nim
+* od 25. května vstupuje v platnost nařízení známe jako GDPR, dodavetel systému formou služby se stává zpracovatelem a je tedy nutné sepsat dodadek ke smlouvě, který upravuje zpracování osobních údajů
 
 ## Co by měla smlouva řešit?
 * pravidelné zálohování systému (1x denně je dostatečné pro obecní knihovnu, 1x za hodinu pro městskou)

@@ -71,11 +71,11 @@ U vašeho správce domény si nastavte v administraci 2 DNS záznamy s těmito p
 ### Vygenerovat 2048bitové dhparams
 ```
 mkdir /etc/dhparam
-openssl dhparam -out /etc/dhparam/dhparams.pem 2048
+openssl dhparam -out /etc/nginx/ssl/dhparam.pem 2048
 ```
 
 ### Použít dhparams.pem
-`ssl_dhparam /etc/dhparam/dhparams.pem;`
+`ssl_dhparam /etc/nginx/ssl/dhparam.pem;`
 
 ## Poznámka na závěr
 Tato stránka je jen stručný návod, jak s relativně malým úsilím dosáhnout vysokého stupně zabezpečení. Pro podrobnější informace doporučujeme například tento [návod](https://raymii.org/s/tutorials/Strong_SSL_Security_On_nginx.html).

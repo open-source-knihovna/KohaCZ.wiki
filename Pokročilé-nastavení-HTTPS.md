@@ -74,7 +74,7 @@ mkdir /etc/dhparam
 openssl dhparam -out /etc/dhparam/dhparams.pem 2048
 ```
 
-## Použít dhparams.pem
+### Použít dhparams.pem
 `ssl_dhparam /etc/dhparam/dhparams.pem;`
 
 ## Poznámka na závěr

@@ -69,10 +69,7 @@ U vašeho správce domény si nastavte v administraci 2 DNS záznamy s těmito p
 ## Nastavit parametry pro silné šifrování Diffie-Hellman
 
 ### Vygenerovat 2048bitové dhparams
-```
-mkdir /etc/dhparam
-openssl dhparam -out /etc/nginx/ssl/dhparam.pem 2048
-```
+`openssl dhparam -out /etc/nginx/ssl/dhparam.pem 2048`
 
 ### Použít dhparams.pem
 `ssl_dhparam /etc/nginx/ssl/dhparam.pem;`

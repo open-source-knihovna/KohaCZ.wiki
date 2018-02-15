@@ -14,5 +14,8 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **Souborný katalog periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Library of Congress**    | lx2.loc.gov:210 |LCDB |USMARC | UTF8 |bibliografický | Z39.50
 | **Library of Congress Authority**    | 140.147.249.67:210 |NAF |USMARC | UTF8 |autoritní | Z39.50
+| **Súborný katalóg SR** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas01 |USMARC | UTF8 |bibliografický | Z39.50
+| **Súborný katalóg periodík (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas02 |USMARC | UTF8 |bibliografický | Z39.50
+| **Lokálny katalóg (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas05 |USMARC | UTF8 |bibliografický | Z39.50
 
 Pokud potřebujete získávat záznamy z dalších zdrojů, které neposkytují Z39.50 přímo, můžete k tomu využít Jednotkou informační bránu. Tam si můžete vytvořit vlastní set z jednoho nebo více zdrojů. Více o této službě [na webu JIB.](http://info.jib.cz/pro-knihovny/prebirani-zaznamu/prebirani-zaznamu-prostrednictvim-jib)

@@ -22,7 +22,7 @@
 ### 4. v /etc/koha/zebradb/explain-biblios.xml nastavte port, kde poběží Z-server
 
 `<host>localhost</host>`
-
+`<port>9998</port>`
 
 ### 5. v /etc/koha/sites/jmeno_instance/zebra-biblios-dom.cfg zakomentujte sekci heslo
 
@@ -32,7 +32,6 @@
 ### 6. poté restartujte Zebru
 
 `koha-restart-zebra jmeno_instance`
-`<port>9998</port>`
 
 ### 7. ve firewallu Debianu povolte port, který jste nastavili výše
 

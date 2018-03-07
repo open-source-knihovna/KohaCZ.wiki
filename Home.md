@@ -2,7 +2,7 @@
 
 ## Rychlé odkazy
 ### Obecné
-* Český manuál k aktuální verzi systému Koha (3.22) [[naleznete zde|http://translate.koha-community.org/manual/3.22/cs/html-desktop]]. Překlad zatím není dokončen. Pomoci s překladem můžete [zde](http://translate.koha-community.org/cs/man322/)
+* Český manuál k aktuální verzi systému Koha (17.11) [[naleznete zde|http://translate.koha-community.org/manual/17.11/cs/html/index.html]]. Překlad zatím není dokončen. Pomoci s překladem můžete [zde](http://translate.koha-community.org/cs/man17.11/)
 * Tuto Wiki můžete prohlížet také přes rozšíření pro Chrome [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 * pokud se chcete naučit pracovat s GIT, stáhněte si tuhle [e-knihu](https://knihy.nic.cz/files/nic/edice/scott_chacon_pro_git.pdf) od CZ-NIC
 * struktura databáze systému Koha je přehledně [popsaná zde](http://schema.koha-community.org/)

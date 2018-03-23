@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''88 českých knihoven všech typů.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''89 českých knihoven všech typů.'''
 
 {|
 !Pořadí
@@ -7,6 +7,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|89.
+|Městská knihovna Karla Viky, Sadská
+|23. března 2018
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Monika Malinová
 |-
 |88.
 |Městská knihovna Třemošnice

@@ -8,33 +8,40 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|91.
+|92.
 |Městská knihovna Heřmanův Městec
 |2. dubna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Lenka Jablečníková
 |-
-|90.
+|91.
 |Místní knihovna Přední Kopanina
 |březen 2018
 |
 |firma: R-Bit Technology, s.r.o.
 |Dana Beranová
 |-
-|89.
+|90.
 |Městská knihovna Karla Viky, Sadská
 |23. března 2018
 |Clavius
 |firma: TeamLibrary, s.r.o.
 |Monika Malinová
 |-
-|88.
+|89.
 |Městská knihovna Třemošnice
 |31. ledna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Pavla Alvarezová
+|-
+|88.
+|Česká botanická společnost, z.s.
+|leden 2018
+|
+|firma: R-Bit Technology, s.r.o.
+|Romana Štěpánková
 |-
 |87.
 |Knihovna Koloděje

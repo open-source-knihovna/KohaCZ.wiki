@@ -1,5 +1,7 @@
 Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''92 českých knihoven všech typů.'''
 
+Seznam samostatných instalací
+
 {|
 !Pořadí
 !Název knihovny
@@ -309,6 +311,8 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |vlastní
 |David Petr
 |}
+
+Seznam regionálních instalací
 
 {|
 !Pořadí

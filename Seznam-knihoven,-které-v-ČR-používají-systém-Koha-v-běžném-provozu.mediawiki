@@ -310,4 +310,62 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |David Petr
 |}
 
+{|
+!Pořadí
+!Název regionu
+!Od kdy používá systém Koha
+!Předchozí systém
+!Způsob správy (vlastní/firma)
+!Reference podá
+|-
+|65. - 72.
+|8 místních knihoven regionu Chrudim
+|leden 2018
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Mgr. Jana Hamplová
+|-
+|56. - 64.
+|9 místních knihoven regionu SVK Kladno
+|leden 2018
+|Cosmotron ARL / Clavius
+|firma: R-Bit Technology, s.r.o.
+|Zuzana Kantová
+|-
+|52. - 55.
+|4 obecní knihovny regionu Frenštát pod Radhoštěm
+|leden 2018
+|Koha
+|firma: R-Bit Technology, s.r.o.
+|Ing. Edita Golová
+|-
+|38. - 51.
+|14 obecních knihoven regionu žamberecko
+|1. května 2017
+|Clavius REKS
+|vlastní: MK Ústí nad Orlicí
+|Ing. Jana Hlaváčová
+|-
+|30. - 37.
+|8 obecních a místních knihoven regionu lanškrounsko
+|1. 7. 2016
+|Clavius/žádný
+|vlastní: MK Ústí nad Orlicí
+|Mgr. Linda Netušilová
+|-
+|11. - 29.
+|19 obecních a místních knihoven regionu orlickoústecko
+|20. 6. 2016
+|Clavius REKS
+|vlastní: MK Ústí nad Orlicí
+|PhDr. Jana Kalousková 
+|-
+|1. - 10.
+|10 obecních a místních knihoven regionu českotřebovsko
+|1. 5. 2016
+|Clavius REKS
+|vlastní: MK Česká Třebová
+|Mgr. Gabriela Boháčková
+|}
+
 Pokud chcete, aby i vaše knihovna byla na tomto seznamu, pošlete nám základní informace o instalaci e-mailem na info@knihovni-system-koha.cz. Pokud máte účet na Github, můžete záznam přidat svépomocí.

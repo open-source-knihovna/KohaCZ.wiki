@@ -8,222 +8,208 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|92.
+|43.
 |Městská knihovna Heřmanův Městec
 |2. dubna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Lenka Jablečníková
 |-
-|91.
+|42.
 |Místní knihovna Přední Kopanina
 |březen 2018
 |
 |firma: R-Bit Technology, s.r.o.
 |Dana Beranová
 |-
-|90.
+|41.
 |Městská knihovna Karla Viky, Sadská
 |23. března 2018
 |Clavius
 |firma: TeamLibrary, s.r.o.
 |Monika Malinová
 |-
-|89.
+|40.
 |Městská knihovna Třemošnice
 |31. ledna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Pavla Alvarezová
 |-
-|88.
+|39.
 |Česká botanická společnost, z.s.
 |leden 2018
 |
 |firma: R-Bit Technology, s.r.o.
 |Romana Štěpánková
 |-
-|87.
+|38.
 |Knihovna Koloděje
 |leden 2018
 |nebyl
 |firma: R-Bit Technology, s.r.o.
 |Hana Videtičová
 |-
-|86.
+|37.
 |Goethe Institut Praha
 |leden 2018
 |
 |firma: Bibliotheksservice-Zentrum Baden-Württemberg
 |
 |-
-|85.
+|36.
 |Městská knihovna Skuteč
 |4. ledna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Eliška Pečenková
 |-
-|84.
+|35.
 |Knihovna Muzeum Horažďovice
 |prosinec 2017
 |nebyl
 |firma: R-Bit Technology, s.r.o.
 |
 |-
-|83.
+|34.
 |Společnost přátel Lužice
 |prosinec 2017
 |nebyl
 |firma: R-Bit Technology, s.r.o.
 |
 |-
-|82.
+|33.
 |Místní knihovna Častolovice
 |20. prosince 2017
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Věra Zaňková
 |-
-|81.
+|32.
 |Místní knihovna Výrovice
 |2017
 |nebyl
 |firma: TeamLibrary, s.r.o.
 |Šárka Pekárková
 |-
-|80.
+|31.
 |Městská knihovna Smržovka
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Tereza Jakoubějová
 |-
-|79.
+|30.
 |Obecní knihovna Malá Skála
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Květa Stránská
 |-
-|78.
+|29.
 |Městská knihovna Desná v Jizerských horách
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Kateřina Strnadová
 |-
-|77.
+|28.
 |Městská knihovna Chrudim
 |23. října 2017
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Jana Hamplová
 |-
-|76.
+|27.
 |Místní knihovna Praha-Běchovice
 |25. září 2017
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Ing. Hana Santolíková
-<!-- |-
-|75.
+|-
+|26.
 |Městská knihovna Choceň
 |25. září 2017
 |Clavius
 |firma: vlastní/R-Bit Technology, s.r.o.
-|Ludmila Borovcová -->
+|Ludmila Borovcová
 |-
-|74.
+|25.
 |Městská knihovna Sokolov
 |18. května 2017
 |Clavius
 |firma: TeamLibrary s. r. o.
 |Mgr. Daniela Drobečková
 |-
-|73.
+|24.
+|Městská knihovna Chotěboř
+|1. července 2017
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Josef Hospodka
+|-
+|23.
 |Městská knihovna Jílové
 |18. května 2017
 |Clavius
 |firma: TeamLibrary s. r. o.
 |Helena Pinkerová
 |-
-|59. - 72.
-|14 obecních knihoven regionu žamberecko
-|1. května 2017
-|Clavius REKS
-|vlastní: MK Ústí nad Orlicí
-|Ing. Jana Hlaváčová
-|-
-|58.
+|22.
 |Knihovna SŠ Náhorní Praha 8
 |8. února 2017
 |nebyl
 |vlastní
 |Bára Lichancová
 |-
-|57.
+|21.
 |Knihovna České televize
 |19. prosince 2016
 |T-series
 |vlastní
 |Karel Matějka
 |-
-|56.
+|20.
+|Místní knihovna Praha - Zbraslav
+|1. listopadu 2016
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Mgr. Kateřina Kučerová
+|-
+|19.
 |Městská knihovna Kynšperk
 |16. září 2016
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Ing. Vladimír Palík
 |-
-|55.
+|18.
 |Knihovna MSŠZe a VOŠ v Opavě
 |1. září 2016
 |nebyl
 |vlastní
 |Martina Růžičková
 |-
-|54.
-|Městská knihovna Vansdorf
+|17.
+|Městská knihovna Varnsdorf
 |15. července 2016
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Ing. Ilona Martinovská
 |-
-|53.
+|16.
 |Svobodná knihovna
 |2016
 |nebyl
 |vlastní: dobrovolníci
 |?
 |-
-|45. - 52.
-|8 obecních a místních knihoven regionu lanškrounsko
-|1. 7. 2016
-|Clavius/žádný
-|vlastní: MK Ústí nad Orlicí
-|Mgr. Linda Netušilová
-|-
-|44.
+|15.
 |Městská knihovna Neratovice
 |24. 6. 2016
 |Clavius
 |firma: TeamLibrary s. r. o.
 |Mgr. Helena Pinkerová
-|-
-|25. - 43.
-|19 obecních a místních knihoven regionu orlickoústecko
-|20. 6. 2016
-|Clavius REKS
-|vlastní: MK Ústí nad Orlicí
-|PhDr. Jana Kalousková 
-|-
-|15. - 24.
-|10 obecních a místních knihoven regionu českotřebovsko
-|1. 5. 2016
-|Clavius REKS
-|vlastní: MK Česká Třebová
-|Mgr. Gabriela Boháčková
 |-
 |14.
 |Knihovna K3 Bohumín

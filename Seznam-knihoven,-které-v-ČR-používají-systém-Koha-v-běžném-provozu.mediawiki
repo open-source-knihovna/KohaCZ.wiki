@@ -312,7 +312,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |David Petr
 |}
 
-Seznam regionálních instalací
+== Seznam regionálních instalací ==
 
 {|
 !Pořadí

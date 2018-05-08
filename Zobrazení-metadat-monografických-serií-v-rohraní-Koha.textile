@@ -31,4 +31,5 @@ Pokud například chcete zobrazovat informace o názvu série a dílu ve výsled
 </xsl:if></code></pre>
 
 Následně lze vhodně upravit i  IntranetUserCSS tak, aby byla informace i příslušnosti k sérii dobře viditelná.
+
 !https://www.koha.cz/images/github/series_result_list.png(Informace o sérii ve výsledcích hledání)!

@@ -1,3 +1,4 @@
+Základní předpokladem správného zobrazování údajů o sériích je existence a správnost metadta. Nezapoměňte se tedy podívat na to, jak "záznamy správně katalogizovat.":https://github.com/open-source-knihovna/KohaCZ/wiki/Katalogizace-monografick%C3%A9-s%C3%A9rie
 Pokud chcete zobrazovat údaje o monografických sériích také v rámci rozhraní Kohy je potřeba upravit příslušné XSLT šablony.
 Pokud například chcete zobrazovat informace o názvu série a dílu ve výsledcích hledání, upravte soubory MARC21slim2intranetDetail.xsl a MARC21slim2intranetResults.xsl takto:
 

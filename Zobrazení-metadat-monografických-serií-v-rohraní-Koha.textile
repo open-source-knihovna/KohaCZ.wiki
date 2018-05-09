@@ -33,3 +33,5 @@ Pokud například chcete zobrazovat informace o názvu série a dílu ve výsled
 Následně lze vhodně upravit i IntranetUserCSS tak, aby byla informace i příslušnosti k sérii dobře viditelná.
 
 !https://www.koha.cz/images/github/series_result_list.png(Informace o sérii ve výsledcích hledání)!
+
+Ve VuFindu můžete "indexovat a zobrazovat takto.":https://github.com/open-source-knihovna/KohaCZ/wiki/Indexace-metadat-monografick%C3%BDch-s%C3%A9ri%C3%AD-ve-Vufindu-a-jejich-vyu%C5%BE%C3%ADt%C3%AD-p%C5%99i-vyhled%C3%A1n%C3%AD.

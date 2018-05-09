@@ -1,5 +1,5 @@
 Pokud chcete zobrazovat údaje o monografických sériích také v rámci rozhraní Kohy je potřeba upravit příslušné XSLT šablony.
-Pokud například chcete zobrazovat informace o názvu série a dílu ve výsledcích hledání upravte soubor MARC21slim2intranetDetail.xsl takto:
+Pokud například chcete zobrazovat informace o názvu série a dílu ve výsledcích hledání, upravte soubory MARC21slim2intranetDetail.xsl a MARC21slim2intranetResults.xsl takto:
 
 <pre><code><!-- Series information -->
  <xsl:if test="marc:datafield[@tag=787]">
@@ -30,6 +30,6 @@ Pokud například chcete zobrazovat informace o názvu série a dílu ve výsled
  </span>
 </xsl:if></code></pre>
 
-Následně lze vhodně upravit i  IntranetUserCSS tak, aby byla informace i příslušnosti k sérii dobře viditelná.
+Následně lze vhodně upravit i IntranetUserCSS tak, aby byla informace i příslušnosti k sérii dobře viditelná.
 
 !https://www.koha.cz/images/github/series_result_list.png(Informace o sérii ve výsledcích hledání)!

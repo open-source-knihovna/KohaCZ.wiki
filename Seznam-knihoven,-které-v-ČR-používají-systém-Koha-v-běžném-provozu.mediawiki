@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''116 českých knihoven všech typů. 44 jsou samostatné instalace, 72 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''117 českých knihoven všech typů. 45 jsou samostatné instalace, 72 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|45.
+|Knihovna archivu Národního divadla
+|25. června 2018
+|Vlastní
+|firma: R-Bit Technology, s.r.o.
+|Josefína Panenková
 |-
 |44.
 |Farní knihovna Nové Město nad Metují

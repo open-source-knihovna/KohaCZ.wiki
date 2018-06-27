@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''118 českých knihoven všech typů. 46 jsou samostatné instalace, 72 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''119 českých knihoven všech typů. 47 jsou samostatné instalace, 72 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -10,19 +10,26 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|46.
+|47.
 |Knihovna archivu Národního divadla
 |červen 2018
 |
 |firma: R-Bit Technology, s.r.o.
 |Josefína Panenková
 |-
-|45.
+|46.
 |Knihovna Karla Hynka Máchy Litoměřice
 |15. května 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Karel Tománek
+|-
+|45.
+|Městská knihovna Jablonné nad Orlicí
+|30. dubna 2018
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Vladimíra Kalousková
 |-
 |44.
 |Farní knihovna Nové Město nad Metují

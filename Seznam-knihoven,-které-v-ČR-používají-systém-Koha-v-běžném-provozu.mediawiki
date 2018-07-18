@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|51.
+|Městská knihovna Králíky
+|červenec 2018
+|
+|firma: R-Bit Technology, s.r.o.
+|Kateřina Brandejsová
+|-
 |50.
 |Knihovna archivu Národního divadla
 |červen 2018

@@ -69,7 +69,7 @@ Debain 9 je distribuován s modulem HTTP::OAI verze 4.x, která však působí p
 Can't locate object method "xslt" via package "HTTP::OAI::ListRecords"...
 ```
 
-Dočasným řešením je downrade HTTP::OAI na verzi 3.27:
+Dočasným řešením je downgrade cpan modulu HTTP::OAI na verzi 3.27:
 ```
 apt-get install cpanminus
 cpanm HTTP::OAI@3.27

@@ -63,6 +63,15 @@ Výsledek by pak měl vypadat nějak takto
 
 Pokud vše funguje, můžete přejít na domluvu s Národní knihovnou, která je [popsána v tomto článku.](https://github.com/open-source-knihovna/KohaCZ/wiki/Spolupr%C3%A1ce-se-Souborn%C3%BDm-katalogem-Caslin)
 
+### Možné komplikace na Debian 9
+Debain 9 je distribuován s modulem HTTP::OAI verze 4.x, která však působí potíže, které se projevují chybou
+```Can't locate object method "xslt" via package "HTTP::OAI::ListRecords"...```
+Dočasným řešením je downrade HTTP::OAI na verzi 3.27:
+```
+apt-get install cpanminus
+cpanm HTTP::OAI@3.27
+```
+
 ### Možné komplikace při přechodu na HTTPS
 Pokud nasadíte na server dodatečně zabezpečenou komunikaci skrze SSL, je třeba změnu Soubornému katalogu ohlásit. Změní se totiž logicky URL OAI setu. Je výhodnější shrabovat přímo správnou adresu, než nechávat server přesměrovávat provoz z původní nezabezpečené adresy na zabezpečenou. Zároveň tak zajistíte vyzkoušení a vyhnete se nečekaným a nechtěným výpadkům shrabování.
 

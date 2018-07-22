@@ -65,7 +65,10 @@ Pokud vše funguje, můžete přejít na domluvu s Národní knihovnou, která j
 
 ### Možné komplikace na Debian 9
 Debain 9 je distribuován s modulem HTTP::OAI verze 4.x, která však působí potíže, které se projevují chybou
-```Can't locate object method "xslt" via package "HTTP::OAI::ListRecords"...```
+```
+Can't locate object method "xslt" via package "HTTP::OAI::ListRecords"...
+```
+
 Dočasným řešením je downrade HTTP::OAI na verzi 3.27:
 ```
 apt-get install cpanminus

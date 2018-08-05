@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''135 českých knihoven všech typů. 51 jsou samostatné instalace, 84 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''136 českých knihoven všech typů. 52 jsou samostatné instalace, 84 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|52.
+|Městská knihovna Klášterec nad Ohří
+|srpen 2018
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Martin Bíša
 |-
 |51.
 |Městská knihovna Králíky

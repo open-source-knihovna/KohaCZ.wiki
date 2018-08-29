@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''140 českých knihoven všech typů. 56 jsou samostatné instalace, 84 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''141 českých knihoven všech typů. 57 jsou samostatné instalace, 84 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|57.
+|Městská knihovna Třeboň
+|srpen 2018
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Vlasta Petrová
 |-
 |56.
 |Městská knihovna Litomyšl

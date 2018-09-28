@@ -99,17 +99,13 @@ Vytvořit soubor `/root/lets-encrypt/certbot-renew` a vložit do něj následuj�
 ```
 #!/bin/bash
 
-service apache2 stop
-/root/lets-encrypt/certbot-auto renew -n
-service apache2 start
+/root/lets-encrypt/certbot-auto renew -n --pre-hook "service apache2 stop" --post-hook "service apache2 start"
 ```
 ## nginx
 ```
 #!/bin/bash
 
-service nginx stop
-/root/lets-encrypt/certbot-auto renew -n
-service nginx start
+/root/lets-encrypt/certbot-auto renew -n --pre-hook "service nginx stop" --post-hook "service nginx start"
 ```
 
 Umožnit spouštění certbot-renew

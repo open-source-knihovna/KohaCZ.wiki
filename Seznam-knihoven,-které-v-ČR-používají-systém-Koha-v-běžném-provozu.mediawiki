@@ -179,81 +179,81 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |
 |-
 |36.
+|Městská knihovna Choceň
+|leden 2018
+|Clavius
+|firma: vlastní/R-Bit Technology, s.r.o.
+|Ludmila Borovcová
+|-
+|35.
 |Městská knihovna Skuteč
 |4. ledna 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Eliška Pečenková
 |-
-|35.
+|34.
 |Knihovna Muzeum Horažďovice
 |prosinec 2017
 |nebyl
 |firma: R-Bit Technology, s.r.o.
 |
 |-
-|34.
+|33.
 |Společnost přátel Lužice
 |prosinec 2017
 |nebyl
 |firma: R-Bit Technology, s.r.o.
 |
 |-
-|33.
+|32.
 |Místní knihovna Častolovice
 |20. prosince 2017
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Věra Zaňková
 |-
-|32.
+|31.
 |Místní knihovna Výrovice
 |2017
 |nebyl
 |firma: TeamLibrary, s.r.o.
 |Šárka Pekárková
 |-
-|31.
+|30.
 |Městská knihovna Smržovka
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Tereza Jakoubějová
 |-
-|30.
+|29.
 |Obecní knihovna Malá Skála
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Květa Stránská
 |-
-|29.
+|28.
 |Městská knihovna Desná v Jizerských horách
 |2017
 |Clavius SQL
 |firma: TeamLibrary, s.r.o.
 |Kateřina Strnadová
 |-
-|28.
+|27.
 |Městská knihovna Chrudim
 |23. října 2017
 |Clavius SQL
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Jana Hamplová
 |-
-|27.
+|26.
 |Místní knihovna Praha-Běchovice
 |25. září 2017
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Ing. Hana Santolíková
-|-
-|26.
-|Městská knihovna Choceň
-|25. září 2017
-|Clavius
-|firma: vlastní/R-Bit Technology, s.r.o.
-|Ludmila Borovcová
 |-
 |25.
 |Městská knihovna Sokolov

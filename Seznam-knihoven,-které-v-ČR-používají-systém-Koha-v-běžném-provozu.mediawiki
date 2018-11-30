@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''144 českých knihoven všech typů. 60 jsou samostatné instalace, 84 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''168 českých knihoven všech typů. 60 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -440,6 +440,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|85. - 108.
+|24 místních knihoven regionu Litoměřice
+|listopad 2018
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Karel Tománek
 |-
 |81. - 84.
 |4 místní knihovny regionu Letohrad

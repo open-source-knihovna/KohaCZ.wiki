@@ -9,6 +9,7 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **CPK, zahraniční zdroje**    | www.knihovny.cz:9000 |cpk_zahr |USMARC | UTF8 | bibliografický | Z39.50
 | **Autority NKP**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50
 | **CASLIN**    | aleph.nkp.cz:9991 |skc-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **SKC: zvukové**    | aleph.nkp.cz:9991 |skca |USMARC | UTF8 |bibliografický | Z39.50
 | **CNB**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **MZK biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Souborný katalog periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50

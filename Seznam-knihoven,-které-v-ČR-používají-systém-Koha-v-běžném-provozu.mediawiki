@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''170 českých knihoven všech typů. 62 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''171 českých knihoven všech typů. 63 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|63.
+|Městská knihovna Ronov nad Doubravou
+|leden 2019
+|
+|firma: R-Bit Technology, s.r.o.
+|Stanislava Smolová
 |-
 |62.
 |Queer knihovna spolku STUD, z.s.

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''171 českých knihoven všech typů. 63 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''172 českých knihoven všech typů. 64 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -10,7 +10,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|63.
+|64.
 |Městská knihovna Chrast
 |leden 2019
 |Clavius

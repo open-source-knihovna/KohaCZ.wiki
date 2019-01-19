@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''172 českých knihoven všech typů. 64 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''173 českých knihoven všech typů. 65 jsou samostatné instalace, 108 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|65.
+|Městská knihovna Havířov
+|leden 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Rudolf Pytlík
 |-
 |64.
 |Městská knihovna Chrast

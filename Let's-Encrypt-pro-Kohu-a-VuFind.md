@@ -69,7 +69,7 @@ a2enmod ssl
 service apache2 restart
 ```
 ## nginx
-Vytvořit permanentní přespěrování HTTP na HTTPS, např. pro vufind v souboru `/etc/nginx/sites-enabled/vufind`
+Vytvořit permanentní přesměrování HTTP na HTTPS, např. pro vufind v souboru `/etc/nginx/sites-enabled/vufind`
 ```
 server {
     listen 80;

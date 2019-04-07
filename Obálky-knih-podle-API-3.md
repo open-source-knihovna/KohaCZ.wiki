@@ -3,3 +3,9 @@ Zobrazování obálek pracuje na základě JavaScriptu, který je připojen k ht
 Prohlížeč klienta volá server obálky knih www.obalkyknih.cz s identifikací knihy a ze serveru 
 dostane řadu odkazů na obrázek obálky, obsah, anotaci, citaci. Server Koha, který poskytuje html 
 stránku detailu knihy musí být v projektu registrován. Registrace je na http://www.obalkyknih.cz/signup
+Podrobný návod s vysvětlivkami naleznete na http://www.koha-community.cz/ObalkyKnihProKohaAPI3.pdf
+Kód JavaScriptu stáhnete zde http://www.koha-community.cz/OPACuserJS.txt . 
+Autorem uvedeného Java Scriptu je Jakub Kotrla. 
+
+
+

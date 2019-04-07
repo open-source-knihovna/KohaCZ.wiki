@@ -420,7 +420,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |Knihovna Policejní akademie
 |1. 9. 2015
 |TinLib
-|vlastní
+|firma: R-Bit Technology, s.r.o.
 |Jan Nejedlý
 |-
 |07.

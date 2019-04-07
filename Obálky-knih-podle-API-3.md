@@ -1,0 +1,1 @@
+Projekt obálky knih pro instalace Koha s nativním OPAC (bez VUFIND)

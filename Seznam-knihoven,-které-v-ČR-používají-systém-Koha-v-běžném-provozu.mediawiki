@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|67.
+|Obecní knihovna Mukařov
+|duben 2019
+|
+|firma: R-Bit Technology, s.r.o.
+|Kateřina Čadilová
+|-
 |66.
 |Městská knihovna Duchcov
 |březen 2019

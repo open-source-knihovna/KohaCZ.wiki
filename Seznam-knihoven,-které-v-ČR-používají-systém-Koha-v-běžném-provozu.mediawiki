@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|69.
+|Městská knihovna Lanškroun
+|červen 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Radka Halberštátová
+|-
 |68.
 |Klub karetních a deskových her Korunka Ostrava
 |květen 2019

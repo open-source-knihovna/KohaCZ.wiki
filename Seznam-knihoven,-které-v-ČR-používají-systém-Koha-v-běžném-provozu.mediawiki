@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''187 českých knihoven všech typů. 70 jsou samostatné instalace, 117 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''188 českých knihoven všech typů. 71 jsou samostatné instalace, 117 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|71.
+|Městská knihovna Brušperk
+|červen 2019
+|
+|firma: R-Bit Technology, s.r.o.
+|Renáta Kovalová
 |-
 |70.
 |Podřipské muzeum Roudnice nad Labem

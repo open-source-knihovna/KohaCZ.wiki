@@ -31,7 +31,7 @@
 
 ### 6. poté restartujte Zebru
 
-`koha-restart-zebra jmeno_instance`
+`koha-zebra --restart jmeno_instance`
 
 ### 7. ve firewallu Debianu povolte port, který jste nastavili výše
 

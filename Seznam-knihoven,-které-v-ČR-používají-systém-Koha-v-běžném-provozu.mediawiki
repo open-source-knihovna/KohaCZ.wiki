@@ -10,6 +10,20 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|74.
+|Městská knihovna Vysoké Mýto
+|červen 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Daniela Halousková
+|-
+|73.
+|Městská knihovna Žamberk
+|červen 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Jana Hlaváčová
+|-
 |72.
 |Městská knihovna Vamberk
 |červen 2019

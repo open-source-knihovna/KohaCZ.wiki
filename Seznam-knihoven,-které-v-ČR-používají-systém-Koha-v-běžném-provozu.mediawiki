@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''189 českých knihoven všech typů. 72 jsou samostatné instalace, 117 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''191 českých knihoven všech typů. 74 jsou samostatné instalace, 117 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 

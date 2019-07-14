@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''191 českých knihoven všech typů. 74 jsou samostatné instalace, 117 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''192 českých knihoven všech typů. 75 jsou samostatné instalace, 117 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|75.
+|Městská knihovna Beroun
+|červenec 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Michaela Škeříková
 |-
 |74.
 |Městská knihovna Vysoké Mýto

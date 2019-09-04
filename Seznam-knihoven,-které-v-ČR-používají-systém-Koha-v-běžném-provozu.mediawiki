@@ -14,7 +14,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |Knihovna Univerzity Tomáše Bati Zlín
 |srpen 2019
 |Aleph
-|firma: vlastní
+|vlastní
 |Ing. David Janulík
 |-
 |75.

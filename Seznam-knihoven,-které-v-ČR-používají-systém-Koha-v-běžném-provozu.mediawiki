@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|77.
+|Městská knihovna Manětín
+|srpen 2019
+|Codex
+|firma: R-Bit Technology, s.r.o.
+|Alena Fišerová
+|-
 |76.
 |Knihovna Univerzity Tomáše Bati Zlín
 |srpen 2019

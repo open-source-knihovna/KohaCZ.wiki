@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|76.
+|Knihovna Univerzity Tomáše Bati Zlín
+|srpen 2019
+|Aleph
+|firma: vlastní
+|Ing. David Janulík
+|-
 |75.
 |Městská knihovna Beroun
 |červenec 2019

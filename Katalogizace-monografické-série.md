@@ -3,7 +3,7 @@
 Údaje o monografické sérii se vkládájí do pole 787: Další související záznamy. Pole je opakovatelné.
 Nejprve doplňte o případná chybějící podpole v katalogizačních šablonách.
 
-![Pole 787](https://www.koha.cz/images/wiki/787_sablona.png)
+![Pole 787](https://www.koha.cz/images/wiki/787_sablona1.png)
 
 Indikátory
 

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''231 českých knihoven všech typů. 77 jsou samostatné instalace, 154 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''232 českých knihoven všech typů. 78 jsou samostatné instalace, 154 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|78.
+|Arcibiskupský seminář Praha
+|září 2018
+|Excel
+|vlastní
+|Václav Novák
 |-
 |77.
 |Městská knihovna Manětín

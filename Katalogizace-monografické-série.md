@@ -39,4 +39,4 @@ Příklad:
 
 Pokud máte v databázi Koha metadata uložena ve výše popsané struktuře, můžete si nastavit jejich [zobrazování ve VuFindu](https://github.com/open-source-knihovna/KohaCZ/wiki/Indexace-metadat-monografick%C3%BDch-s%C3%A9ri%C3%AD-ve-Vufindu-a-jejich-vyu%C5%BE%C3%ADt%C3%AD-p%C5%99i-vyhled%C3%A1n%C3%AD) a rozhraní [Kohy](https://github.com/open-source-knihovna/KohaCZ/wiki/Zobrazen%C3%AD-metadat-monografick%C3%BDch-seri%C3%AD-v-rohran%C3%AD-Koha)
 
-Zdroj informací: (blog NKP)[http://katdotaz.nkp.cz/zobraz.phtml?id=704]
+Zdroj informací: [blog NKP](http://katdotaz.nkp.cz/zobraz.phtml?id=704)

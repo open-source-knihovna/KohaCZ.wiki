@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''244 českých knihoven všech typů. 79 jsou samostatné instalace, 165 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''246 českých knihoven všech typů. 81 jsou samostatné instalace, 165 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,20 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|81.
+|Městská knihovna a infocentrum Dolní Bousov
+|říjen 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Dita Říhová
+|-
+|80.
+|Kulturně vzdělávací centrum a knihovna Kněžmost
+|říjen 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Ivana Cenefelsová
 |-
 |79.
 |Živá paměť, o.p.s.

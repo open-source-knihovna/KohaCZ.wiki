@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''246 českých knihoven všech typů. 81 jsou samostatné instalace, 165 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''247 českých knihoven všech typů. 82 jsou samostatné instalace, 165 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|82.
+|Knihovna Dr. E. Bořického Milín
+|říjen 2019
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Dana Reiterová
 |-
 |81.
 |Městská knihovna a infocentrum Dolní Bousov

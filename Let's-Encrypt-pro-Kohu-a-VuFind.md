@@ -54,8 +54,9 @@ NameVirtualHost *:80
      ServerName vufind.EXAMPLE.CZ
      SSLEngine On
      SSLProtocol all -SSLv2 -SSLv3 -TLSv1 -TLSv1.1
-     SSLCertificateKeyFile /etc/letsencrypt/live/koha.EXAMPLE.CZ/privkey.pem
-     SSLCertificateFile    /etc/letsencrypt/live/koha.EXAMPLE.CZ/fullchain.pem
+     SSLCertificateFile      /etc/letsencrypt/live/koha.EXAMPLE.CZ/cert.pem
+     SSLCertificateKeyFile   /etc/letsencrypt/live/koha.EXAMPLE.CZ/privkey.pem
+     SSLCertificateChainFile /etc/letsencrypt/live/koha.EXAMPLE.CZ/chain.pem
      SSLCipherSuite        ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384
      Protocols             h2 http/1.1
      SSLHonorCipherOrder     on

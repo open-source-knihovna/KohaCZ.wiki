@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|83.
+|Městská knihovna Města Touškova
+|listopad 2019
+|Codex
+|firma: R-Bit Technology, s.r.o.
+|Růžena Roubalová
+|-
 |82.
 |Knihovna Dr. E. Bořického Milín
 |říjen 2019

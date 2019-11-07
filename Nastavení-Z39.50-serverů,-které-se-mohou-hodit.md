@@ -21,4 +21,4 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **Súborný katalóg periodík (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas02 |USMARC | UTF8 |bibliografický | Z39.50
 | **Lokálny katalóg (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas05 |USMARC | UTF8 |bibliografický | Z39.50
 
-Pokud potřebujete získávat záznamy z dalších zdrojů, které neposkytují Z39.50 přímo, můžete k tomu využít Jednotkou informační bránu. Tam si můžete vytvořit vlastní set z jednoho nebo více zdrojů. Více o této službě [na webu JIB.](http://info.jib.cz/pro-knihovny/prebirani-zaznamu/prebirani-zaznamu-prostrednictvim-jib)
+Pokud potřebujete získávat záznamy z dalších zdrojů, které neposkytují Z39.50 přímo, můžete k tomu využít službu Centrálního portálu knihoven (CPK). Služba nahradila Jednotnou informační bránu (JIB), která byla ukončena ke konci roku 2018 [na webu Knihovny.cz.](https://www.knihovny.cz/Portal/Page/materialy-a-nastroje-pro-knihovny#z39-50)

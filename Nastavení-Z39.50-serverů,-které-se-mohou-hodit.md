@@ -1,4 +1,4 @@
-Zde je seznam několika základních Z-serverů, které se vám mohou hodit při katalogizaci v systému Koha.
+Zde je seznam několika základních Z-serverů, které se vám mohou hodit při katalogizaci v systému Koha. Včetně zahraničních zdrojů.
 
 Nastavíte v _Administrace/Z39.50/SRU servery_
 

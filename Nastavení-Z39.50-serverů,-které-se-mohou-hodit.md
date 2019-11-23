@@ -12,7 +12,7 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **SKC: zvukové dokumenty**    | aleph.nkp.cz:9991 |skca |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC: kartografické dokumenty**    | aleph.nkp.cz:9991 |skcmp |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC: hudebniny**    | aleph.nkp.cz:9991 |skch |USMARC | UTF8 |bibliografický | Z39.50
-| **Česká národní bibliografie**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **Česká národní bibliografie (ČNB)**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **MZK biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Souborný katalog periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Library of Congress**    | lx2.loc.gov:210 |LCDB |USMARC | UTF8 |bibliografický | Z39.50

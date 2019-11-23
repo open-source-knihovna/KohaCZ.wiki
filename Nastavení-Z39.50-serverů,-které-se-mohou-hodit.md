@@ -4,7 +4,7 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 
 | Server       | hostitel: port           | databáze |syntaxe | kódování |typ záznamu | typ serveru
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| **CPK**    | www.knihovny.cz:9000 |cpk |USMARC | UTF8 | bibliografický | Z39.50
+| **Centrální porták knihoven (CPK)**    | www.knihovny.cz:9000 |cpk |USMARC | UTF8 | bibliografický | Z39.50
 | **CPK, set univerzit**    | www.knihovny.cz:9000 |cpk_univ |USMARC | UTF8 | bibliografický | Z39.50
 | **CPK, zahraniční zdroje**    | www.knihovny.cz:9000 |cpk_zahr |USMARC | UTF8 | bibliografický | Z39.50
 | **Autority NKP**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50

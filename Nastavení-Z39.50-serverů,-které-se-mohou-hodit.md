@@ -13,8 +13,8 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **SKC: kartografické dokumenty**    | aleph.nkp.cz:9991 |skcmp |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC: hudebniny**    | aleph.nkp.cz:9991 |skch |USMARC | UTF8 |bibliografický | Z39.50
 | **Česká národní bibliografie (ČNB)**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
-| **MZK biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **Moravská zemská knihovna biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Library of Congress**    | lx2.loc.gov:210 |LCDB |USMARC | UTF8 |bibliografický | Z39.50
 | **Library of Congress Authority**    | 140.147.249.67:210 |NAF |USMARC | UTF8 |autoritní | Z39.50
 | **Súborný katalóg SR** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas01 |USMARC | UTF8 |bibliografický | Z39.50

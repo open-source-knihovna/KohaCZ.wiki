@@ -7,7 +7,7 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **Centrální porták knihoven (CPK)**    | www.knihovny.cz:9000 |cpk |USMARC | UTF8 | bibliografický | Z39.50
 | **CPK, set akademických knihoven**    | www.knihovny.cz:9000 |cpk_univ |USMARC | UTF8 | bibliografický | Z39.50
 | **CPK, zahraniční zdroje**    | www.knihovny.cz:9000 |cpk_zahr |USMARC | UTF8 | bibliografický | Z39.50
-| **Autority NKP**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50
+| **Báze autorit Národní knihovny**    | aleph.nkp.cz:9991 |aut-utf |USMARC | UTF8 |autoritní | Z39.50
 | **Souborný katalog ČR (SKC)**    | aleph.nkp.cz:9991 |skc-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC: zvukové dokumenty**    | aleph.nkp.cz:9991 |skca |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC: kartografické dokumenty**    | aleph.nkp.cz:9991 |skcmp |USMARC | UTF8 |bibliografický | Z39.50

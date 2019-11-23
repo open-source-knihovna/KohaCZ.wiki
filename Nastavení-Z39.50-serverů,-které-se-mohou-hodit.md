@@ -15,10 +15,10 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **Česká národní bibliografie (ČNB)**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Moravská zemská knihovna biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
-| **Library of Congress**    | lx2.loc.gov:210 |LCDB |USMARC | UTF8 |bibliografický | Z39.50
-| **Library of Congress Authority**    | 140.147.249.67:210 |NAF |USMARC | UTF8 |autoritní | Z39.50
 | **Súborný katalóg SR** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas01 |USMARC | UTF8 |bibliografický | Z39.50
 | **Súborný katalóg periodík (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas02 |USMARC | UTF8 |bibliografický | Z39.50
 | **Lokálny katalóg (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas05 |USMARC | UTF8 |bibliografický | Z39.50
+| **Library of Congress**    | lx2.loc.gov:210 |LCDB |USMARC | UTF8 |bibliografický | Z39.50
+| **Library of Congress Authority**    | 140.147.249.67:210 |NAF |USMARC | UTF8 |autoritní | Z39.50
 
 Pokud potřebujete získávat záznamy z dalších zdrojů, které neposkytují Z39.50 přímo, můžete k tomu využít službu Centrálního portálu knihoven (CPK). Služba nahradila Jednotnou informační bránu (JIB), která byla ukončena ke konci roku 2018. Více informací na [na webu Knihovny.cz.](https://www.knihovny.cz/Portal/Page/materialy-a-nastroje-pro-knihovny#z39-50)

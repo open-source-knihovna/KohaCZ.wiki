@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''248 českých knihoven všech typů. 83 jsou samostatné instalace, 165 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''252 českých knihoven všech typů. 84 jsou samostatné instalace, 168 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|84.
+|Knihovna VŠ zdravotnické
+|listopad 2019
+|Codex
+|firma: R-Bit Technology, s.r.o.
+|Iveta Turečková
 |-
 |83.
 |Městská knihovna Města Touškova
@@ -602,57 +609,57 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|157. - 165.
-|- místních knihoven regionu Brušperk
+|160. - 168.
+|9 místních knihoven regionu Brušperk
 |říjen 2019
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Renáta Kovalová
 |-
-|137. - 156.
+|140. - 159.
 |20 místních knihoven regionu Sokolov
 |srpen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Daniela Drobečková
 |-
-|126. - 136.
+|129. - 139.
 |11 místních knihoven regionu Moravská Třebová
 |březen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Lenka Greplová
 |-
-|102. - 125.
+|105. - 128.
 |24 místních knihoven regionu Litoměřice
 |listopad 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Karel Tománek
 |-
-|98. - 101.
+|101. - 104.
 |4 místní knihovny regionu Letohrad
 |červen 2018
 |Clavius REKS
 |vlastní: MK Ústí nad Orlicí
 |Bc. Pavla Bárnetová
 |-
-|90. - 97.
+|93. - 100.
 |8 místních knihoven regionu Jablonné nad Orlicí
 |leden 2018
 |žádný
 |vlastní: MK Ústí nad Orlicí
 |Bc. Vladimíra Kalousková
 |-
-|77. - 89.
+|80. - 92.
 |13 místních knihoven regionu Chrudim
 |leden 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Jana Hamplová
 |-
-|56. - 76.
-|21 místních knihoven regionu SVK Kladno
+|56. - 79.
+|24 místních knihoven regionu SVK Kladno
 |leden 2018
 |Cosmotron ARL / Clavius
 |firma: R-Bit Technology, s.r.o.

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''252 českých knihoven všech typů. 84 jsou samostatné instalace, 168 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''258 českých knihoven všech typů. 90 z nich je samostatných instalací, 168 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,41 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|90.
+|Městská knihovna Kyjov
+|listopad 2019
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Zuzana Jurkovičová
+|-
+|89.
+|Vysoká škola evropských a regionálních studií, z. ú. - Knihovna
+|říjen 2019
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Petra Klimešová
+|-
+|88.
+|Městská knihovna, klub MEKKA a TIC Nový Bydžov
+|září 2019
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Erika Jelínková
+|-
+|87.
+|Městská knihovna a turistické informační centrum v Chlumci nad Cidlinou
+|srpen 2019
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Jana Tichá
+|-
+|86.
+|Městská knihovna Železný Brod
+|červenec 2019
+|Clavius
+|firma: TeamLibrary, s.r.o.
+|Dana Hudíková
 |-
 |85.
 |Městská knihovna Lučany nad Nisou

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''260 českých knihoven všech typů. 92 z nich je samostatných instalací, 168 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''262 českých knihoven všech typů. 92 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -665,50 +665,50 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|160. - 168.
+|162. - 170.
 |9 místních knihoven regionu Brušperk
 |říjen 2019
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Renáta Kovalová
 |-
-|140. - 159.
+|142. - 161.
 |20 místních knihoven regionu Sokolov
 |srpen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Daniela Drobečková
 |-
-|129. - 139.
-|11 místních knihoven regionu Moravská Třebová
+|130. - 141.
+|12 místních knihoven regionu Moravská Třebová
 |březen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Lenka Greplová
 |-
-|105. - 128.
+|106. - 129.
 |24 místních knihoven regionu Litoměřice
 |listopad 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Karel Tománek
 |-
-|101. - 104.
+|102. - 105.
 |4 místní knihovny regionu Letohrad
 |červen 2018
 |Clavius REKS
 |vlastní: MK Ústí nad Orlicí
 |Bc. Pavla Bárnetová
 |-
-|93. - 100.
+|94. - 101.
 |8 místních knihoven regionu Jablonné nad Orlicí
 |leden 2018
 |žádný
 |vlastní: MK Ústí nad Orlicí
 |Bc. Vladimíra Kalousková
 |-
-|80. - 92.
-|13 místních knihoven regionu Chrudim
+|80. - 93.
+|14 místních knihoven regionu Chrudim
 |leden 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.

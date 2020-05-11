@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|94.
+|Městská knihovna Rokycany
+|květen 2020
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Jana Aubrechtová
+|-
 |93.
 |Městská knihovna Nová Paka
 |duben 2020

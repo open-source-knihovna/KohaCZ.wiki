@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''265 českých knihoven všech typů. 95 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''268 českých knihoven všech typů. 98 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,27 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|98.
+|Knihovna Ervína Špindlera Roudnice nad Labem
+|červenec 2020
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Zuzana Šimáčková
+|-
+|97.
+|Místní knihovna Pačejov
+|červenec 2020
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Alena Štěpáníková
+|-
+|96.
+|Obecní knihovna Nalžovské Hory
+|červenec 2020
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Dagmar Marešová
 |-
 |95.
 |Městská knihovna Hlinsko

@@ -1,4 +1,4 @@
-[Oficiální metodika od NKP](http://katdotaz.nkp.cz/zobraz.phtml?id=704)
+Doporučujeme nejprve nastudovat [oficiální metodiku od NKP](http://katdotaz.nkp.cz/zobraz.phtml?id=704)
 
 Údaje o monografické sérii se vkládájí do pole 787: Další související záznamy. Pole je opakovatelné.
 Nejprve doplňte o případná chybějící podpole v katalogizačních šablonách.

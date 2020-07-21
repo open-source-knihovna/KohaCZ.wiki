@@ -1,4 +1,4 @@
-**Níže popsaný způsob je zatím experimentální. Použití v produkčních systémech je vlastní nebezpečí do doby, než vyjde oficiální metodika od NKP.**
+[Oficiální metodika od NKP](http://katdotaz.nkp.cz/zobraz.phtml?id=704)
 
 Údaje o monografické sérii se vkládájí do pole 787: Další související záznamy. Pole je opakovatelné.
 Nejprve doplňte o případná chybějící podpole v katalogizačních šablonách.

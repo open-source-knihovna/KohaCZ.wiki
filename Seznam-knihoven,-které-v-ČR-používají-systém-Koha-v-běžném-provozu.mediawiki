@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''270 českých knihoven všech typů. 100 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''271 českých knihoven všech typů. 101 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|101.
+|Městská knihovna Budyně nad Ohří
+|srpen 2020
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Jaroslava Hujová
 |-
 |100.
 |Městská knihovna Městec Králové

@@ -41,7 +41,7 @@ Všimněte si, že pouze první doména je hlavním jménem certifikátu pro koh
 # Použití certifikátu
 Dle konfigurace systému pokračujte kapitolou pro Apache nebo nginx
 ## Apache
-Vytvořit permanentní přespěrování HTTP na HTTPS, např. pro vufind v souboru `/etc/apache2/conf-enabled/vufind2.conf`
+Vytvořit permanentní přesměrování HTTP na HTTPS, např. pro vufind v souboru `/etc/apache2/conf-enabled/vufind2.conf`
 ```
 NameVirtualHost *:80
 <VirtualHost *:80>

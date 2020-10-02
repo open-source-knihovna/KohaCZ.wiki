@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|102.
+|Městská knihovna Tovačov
+|říjen 2020
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lenka Pazderová
+|-
 |101.
 |Městská knihovna Budyně nad Ohří
 |srpen 2020

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''272 českých knihoven všech typů. 102 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''273 českých knihoven všech typů. 103 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|103.
+|Místní knihovna Chodová Planá
+|listopad 2020
+|
+|firma: R-Bit Technology, s.r.o.
+|Marie Lehocká
 |-
 |102.
 |Městská knihovna Tovačov

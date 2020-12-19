@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''273 českých knihoven všech typů. 103 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''274 českých knihoven všech typů. 104 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -10,96 +10,103 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|103.
+|104.
 |Městská knihovna Vratislavice nad Nisou
 |listopad 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Lukáš Kájinek
 |-
-|102.
+|103.
 |Městská knihovna Tovačov
 |říjen 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Lenka Pazderová
 |-
-|101.
+|102.
 |Městská knihovna Budyně nad Ohří
 |srpen 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Jaroslava Hujová
 |-
-|100.
+|101.
 |Městská knihovna Městec Králové
 |srpen 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Bc. Monika Malinová
 |-
-|99.
+|100.
 |Městská knihovna Tábor
 |červenec 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Eva Staněk
 |-
-|98.
+|99.
 |Knihovna Ervína Špindlera Roudnice nad Labem
 |červenec 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Zuzana Šimáčková
 |-
-|97.
+|98.
 |Místní knihovna Pačejov
 |červenec 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Alena Štěpáníková
 |-
-|96.
+|97.
 |Obecní knihovna Nalžovské Hory
 |červenec 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Dagmar Marešová
 |-
-|95.
+|96.
 |Městská knihovna Hlinsko
 |květen 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Hana Novotná
 |-
-|94.
+|95.
 |Městská knihovna Rokycany
 |květen 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Jana Aubrechtová
 |-
-|93.
+|94.
 |Městská knihovna Nová Paka
 |duben 2020
 |KP-Win
 |firma: R-Bit Technology, s.r.o.
 |Lenka Macháčková
 |-
-|92.
+|93.
 |Obecní knihovna Horoměřice
 |duben 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Katrin Čtvrtníková
 |-
-|91.
+|92.
 |Městská knihovna Žebrák
 |duben 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Lenka Červenková
+|-
+|91.
+|Městská knihovna Brandýs nad Orlicí
+|prosinec 2019
+|Clavius
+|firma: TR-Bit Technology, s.r.o.
+|Jitka Skalická
 |-
 |90.
 |Městská knihovna Kyjov
@@ -700,7 +707,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |Městská knihovna Ústí nad Orlicí
 |1. 5. 2015
 |Clavius SQL
-|vlastní
+|firma: R-Bit Technology, s.r.o.
 |PhDr. Jana Kalousková
 |-
 |04.

@@ -781,14 +781,14 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |4 místní knihovny regionu Letohrad
 |červen 2018
 |Clavius REKS
-|vlastní: MK Ústí nad Orlicí
+|firma: R-Bit Technology, s.r.o.
 |Bc. Pavla Bárnetová
 |-
 |94. - 101.
 |8 místních knihoven regionu Jablonné nad Orlicí
 |leden 2018
 |žádný
-|vlastní: MK Ústí nad Orlicí
+|firma: R-Bit Technology, s.r.o.
 |Bc. Vladimíra Kalousková
 |-
 |80. - 93.
@@ -816,21 +816,21 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |14 obecních knihoven regionu žamberecko
 |1. května 2017
 |Clavius REKS
-|vlastní: MK Ústí nad Orlicí
+|firma: R-Bit Technology, s.r.o.
 |Ing. Jana Hlaváčová
 |-
 |30. - 37.
 |8 obecních a místních knihoven regionu lanškrounsko
 |1. 7. 2016
 |Clavius/žádný
-|vlastní: MK Ústí nad Orlicí
+|firma: R-Bit Technology, s.r.o.
 |Mgr. Linda Netušilová
 |-
 |11. - 29.
 |19 obecních a místních knihoven regionu orlickoústecko
 |20. 6. 2016
 |Clavius REKS
-|vlastní: MK Ústí nad Orlicí
+|firma: R-Bit Technology, s.r.o.
 |PhDr. Jana Kalousková 
 |-
 |1. - 10.

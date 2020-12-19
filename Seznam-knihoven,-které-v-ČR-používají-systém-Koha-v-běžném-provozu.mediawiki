@@ -105,7 +105,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |Městská knihovna Brandýs nad Orlicí
 |prosinec 2019
 |Clavius
-|firma: TR-Bit Technology, s.r.o.
+|firma: R-Bit Technology, s.r.o.
 |Jitka Skalická
 |-
 |90.
@@ -672,7 +672,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |Městská knihovna Kostelec nad Orlicí
 |1. 1. 2016
 |Clavius SQL
-|vlastní
+|firma: R-Bit Technology, s.r.o.
 |Mgr. Iva Havlová
 |-
 |09.

@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|106.
+|VŠ PRIGO
+|leden 2021
+|
+|firma: R-Bit Technology, s.r.o.
+|Michaela Tichá
+|-
 |105.
 |Městská knihovna Valtice
 |prosinec 2020

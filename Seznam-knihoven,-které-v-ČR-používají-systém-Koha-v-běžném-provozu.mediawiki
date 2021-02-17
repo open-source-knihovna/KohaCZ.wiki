@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''277 českých knihoven všech typů. 107 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''278 českých knihoven všech typů. 108 z nich je samostatných instalací, 170 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|108.
+|Obecní knihovna Nová Ves
+|únor 2021
+|
+|firma: R-Bit Technology, s.r.o.
+|Miroslava Šmídová
 |-
 |107.
 |NIPOS

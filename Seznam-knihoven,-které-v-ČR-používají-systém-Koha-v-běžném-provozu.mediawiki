@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|110.
+|Knihovna OA a HŠ Havlíčkův Brod
+|březen 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Vladimír Burda
+|-
 |109.
 |Obecní knihovna Dolní Újezd
 |březen 2021

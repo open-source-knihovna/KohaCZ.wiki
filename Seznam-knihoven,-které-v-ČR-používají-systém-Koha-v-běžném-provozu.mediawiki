@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''300 českých knihoven všech typů. 110 z nich je samostatných instalací, 190 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''630 českých knihoven všech typů. 110 z nich je samostatných instalací, 520 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -791,99 +791,134 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
-|171. - 190.
+|511. - 520.
+|10 místních knihoven regionu Vysoké Mýto
+|srpen 2019
+|Codex
+|firma: R-Bit Technology, s.r.o.
+|Alena Fišerová
+|-
+|497. - 510.
+|14 místních knihoven regionu Vysoké Mýto
+|prosinec 2018
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Daniela Halousková
+|-
+|493. - 496.
+|4 místních knihoven regionu Králíky
+|červenec 2018
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Kateřina Brandejsová
+|-
+|480. - 492.
+|13 místních knihoven regionu Choceň
+|září 2017
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Milena Pecháčková
+|-
+|475. - 479.
+|5 místních knihoven regionu Brandýs nad Orlicí
+|duben 2019
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Jitka Skalická
+|-
+|456. - 475.
 |20 místních knihoven regionu Kostelec nad Orlicí
 |listopad 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Iva Havlová
 |-
-|162. - 170.
+|447. - 455.
 |9 místních knihoven regionu Brušperk
 |říjen 2019
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Renáta Kovalová
 |-
-|142. - 161.
-|20 místních knihoven regionu Sokolov
+|425. - 446.
+|22 místních knihoven regionu Sokolov
 |srpen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Daniela Drobečková
 |-
-|130. - 141.
-|12 místních knihoven regionu Moravská Třebová
+|403. - 424.
+|22 místních knihoven regionu Moravská Třebová
 |březen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Lenka Greplová
 |-
-|106. - 129.
-|24 místních knihoven regionu Litoměřice
+|326. - 402.
+|77 místních knihoven regionu Litoměřice
 |listopad 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Karel Tománek
 |-
-|102. - 105.
-|4 místní knihovny regionu Letohrad
+|320. - 325.
+|6 místní knihovny regionu Letohrad
 |červen 2018
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Bc. Pavla Bárnetová
 |-
-|94. - 101.
+|312. - 319.
 |8 místních knihoven regionu Jablonné nad Orlicí
 |leden 2018
 |žádný
 |firma: R-Bit Technology, s.r.o.
 |Bc. Vladimíra Kalousková
 |-
-|80. - 93.
+|231. - 311.
 |14 místních knihoven regionu Chrudim
 |leden 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Jana Hamplová
 |-
-|56. - 79.
-|24 místních knihoven regionu SVK Kladno
+|63. - 230.
+|168 místních knihoven regionu SVK Kladno
 |leden 2018
 |Cosmotron ARL / Clavius
 |firma: R-Bit Technology, s.r.o.
 |Zuzana Kantová
 |-
-|52. - 55.
+|59. - 62.
 |4 obecní knihovny regionu Frenštát pod Radhoštěm
 |leden 2018
 |Koha
 |firma: R-Bit Technology, s.r.o.
 |Ing. Edita Golová
 |-
-|38. - 51.
+|45. - 58.
 |14 obecních knihoven regionu žamberecko
 |1. května 2017
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |Ing. Jana Hlaváčová
 |-
-|30. - 37.
-|8 obecních a místních knihoven regionu lanškrounsko
+|31. - 44.
+|14 obecních a místních knihoven regionu lanškrounsko
 |1. 7. 2016
 |Clavius/žádný
 |firma: R-Bit Technology, s.r.o.
 |Mgr. Linda Netušilová
 |-
-|11. - 29.
+|12. - 30.
 |19 obecních a místních knihoven regionu orlickoústecko
 |20. 6. 2016
 |Clavius REKS
 |firma: R-Bit Technology, s.r.o.
 |PhDr. Jana Kalousková 
 |-
-|1. - 10.
-|10 obecních a místních knihoven regionu českotřebovsko
+|1. - 11.
+|11 obecních a místních knihoven regionu českotřebovsko
 |1. 5. 2016
 |Clavius REKS
 |vlastní: MK Česká Třebová

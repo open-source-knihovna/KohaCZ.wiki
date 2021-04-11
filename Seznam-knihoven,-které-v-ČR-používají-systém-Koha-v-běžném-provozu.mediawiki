@@ -13,7 +13,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |111.
 |Městská knihovna Štramberk
 |duben 2021
-|Koha (Team Library)
+|Clavius
 |firma: R-Bit Technology, s.r.o.
 |Kateřina Plandorová
 |-

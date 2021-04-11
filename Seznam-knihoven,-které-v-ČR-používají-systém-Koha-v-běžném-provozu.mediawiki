@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|111.
+|Městská knihovna Štramberk
+|duben 2021
+|Koha (Team Library)
+|firma: R-Bit Technology, s.r.o.
+|Kateřina Plandorová
+|-
 |110.
 |Knihovna OA a HŠ Havlíčkův Brod
 |březen 2021

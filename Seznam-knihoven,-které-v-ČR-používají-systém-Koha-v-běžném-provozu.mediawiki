@@ -10,6 +10,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|114.
+|Arcibiskupské gymnázium Kroměříž
+|červen 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Jana Dvořáková
+|-
 |113.
 |Šmidingerova knihovna Strakonice
 |červen 2021

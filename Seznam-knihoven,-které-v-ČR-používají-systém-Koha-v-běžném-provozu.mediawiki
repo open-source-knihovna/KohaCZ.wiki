@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''646 českých knihoven všech typů. 114 z nich je samostatných instalací, 532 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''647 českých knihoven všech typů. 115 z nich je samostatných instalací, 532 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|115.
+|Knihovna Martina Marcina
+|červen 2021
+|
+|firma: R-Bit Technology, s.r.o.
+|Martina Horová
 |-
 |114.
 |Arcibiskupské gymnázium Kroměříž

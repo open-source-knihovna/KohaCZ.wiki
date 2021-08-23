@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''647 českých knihoven všech typů. 115 z nich je samostatných instalací, 532 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''663 českých knihoven všech typů. 115 z nich je samostatných instalací, 548 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -421,7 +421,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |srpen 2018
 |Clavius
 |firma: R-Bit Technology, s.r.o.
-|Jana Kroulíková
+|Iva Pekníková
 |-
 |56.
 |Kulturní centrum Letohrad
@@ -825,6 +825,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|533. - 548.
+|16 místních knihoven regionu Litomyšl
+|srpen 2021
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Iva Pekníková
 |-
 |523. - 532.
 |10 místních knihoven regionu Manětín

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''663 českých knihoven všech typů. 115 z nich je samostatných instalací, 548 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací používá otevřený knihovní systém Koha právě '''765 českých knihoven všech typů. 115 z nich je samostatných instalací, 650 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -120,7 +120,7 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 |červenec 2020
 |Clavius
 |firma: R-Bit Technology, s.r.o.
-|Eva Staněk
+|Olga Černá
 |-
 |99.
 |Knihovna Ervína Špindlera Roudnice nad Labem
@@ -825,6 +825,13 @@ Podle veřejně dostupných informací používá otevřený knihovní systém K
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|549. - 650.
+|102 místních knihoven regionu Tábor
+|září 2021
+|Clavius REKS
+|firma: R-Bit Technology, s.r.o.
+|Olga Černá
 |-
 |533. - 548.
 |16 místních knihoven regionu Litomyšl

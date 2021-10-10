@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''765 českých knihoven všech typů. 115 z nich je samostatných instalací, 650 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''822 českých knihoven všech typů. 115 z nich je samostatných instalací, 707 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -825,6 +825,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|651. - 707.
+|57 místních knihoven regionu Rokycany
+|říjen 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Jana Aubrechtová
 |-
 |549. - 650.
 |102 místních knihoven regionu Tábor

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''823 českých knihoven všech typů. 116 z nich je samostatných instalací, 707 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''827 českých knihoven všech typů. 120 z nich je samostatných instalací, 707 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,34 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|120.
+|Knihovna Proseč
+|listopad 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Eva Rejentová
+|-
+|119.
+|Knihovna Vodňany
+|listopad 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Kateřina Mašlová
+|-
+|118.
+|Knihovna Terezín
+|listopad 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Kateřina Hlavinková
+|-
+|117.
+|Knihovna Horní Slavkov
+|listopad 2021
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Soňa Kvasničková
 |-
 |116.
 |Knihovna Frýdlant nad Ostravicí

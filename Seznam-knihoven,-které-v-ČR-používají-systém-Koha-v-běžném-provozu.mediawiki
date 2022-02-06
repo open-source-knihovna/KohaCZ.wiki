@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''827 českých knihoven všech typů. 120 z nich je samostatných instalací, 707 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''828 českých knihoven všech typů. 121 z nich je samostatných instalací, 707 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|121.
+|Knihovna Dobrá
+|únor 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Petra Slováčková
 |-
 |120.
 |Knihovna Proseč

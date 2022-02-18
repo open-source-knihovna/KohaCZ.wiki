@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''925 českých knihoven všech typů. 121 z nich je samostatných instalací, 804 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''926 českých knihoven všech typů. 122 z nich je samostatných instalací, 804 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|122.
+|Knihovna Luže
+|únor 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lucie Pešinová
 |-
 |121.
 |Knihovna Dobrá

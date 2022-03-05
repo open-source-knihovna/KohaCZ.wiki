@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''931 českých knihoven všech typů. 122 z nich je samostatných instalací, 809 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''938 českých knihoven všech typů. 122 z nich je samostatných instalací, 816 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -875,8 +875,15 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|810. - 816.
+|7 místních knihoven regionu Frýdlant nad Ostravicí
+|březen 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Pavla Ručková
+|-
 |805. - 809.
-|5 místních knihoven regionu Tábor
+|5 místních knihoven regionu Dobrá
 |březen 2022
 |Clavius
 |firma: R-Bit Technology, s.r.o.

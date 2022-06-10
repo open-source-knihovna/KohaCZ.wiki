@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''940 českých knihoven všech typů. 124 z nich je samostatných instalací, 816 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''941 českých knihoven všech typů. 125 z nich je samostatných instalací, 816 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -10,8 +10,15 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|125.
+|Knihovna Vratimov
+|červen 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lenka Šimurdová
+|-
 |124.
-|Knihovna Přerov
+|Knihovna Prostějov
 |červen 2022
 |Clavius
 |firma: R-Bit Technology, s.r.o.

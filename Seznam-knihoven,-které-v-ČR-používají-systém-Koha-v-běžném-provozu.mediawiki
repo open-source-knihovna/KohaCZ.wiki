@@ -11,25 +11,25 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Reference podá
 |-
 |128.
+|Knihovna Kunovice
+|červenec 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Dagmar Šiková
+|-
+|127.
 |Knihovna Dobrovice
 |červenec 2022
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Blanka Mulačová
 |-
-|127.
+|126.
 |Knihovna Nechanice
 |červenec 2022
 |Clavius
 |firma: R-Bit Technology, s.r.o.
 |Adéla Kohoutková
-|-
-|126.
-|Knihovna Kunovice
-|červenec 2022
-|Clavius
-|firma: R-Bit Technology, s.r.o.
-|Dagmar Šiková
 |-
 |125.
 |Knihovna Vratimov

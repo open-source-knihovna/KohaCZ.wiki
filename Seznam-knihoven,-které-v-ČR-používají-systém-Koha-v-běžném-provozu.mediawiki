@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''945 českých knihoven všech typů. 129 z nich je samostatných instalací, 816 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''949 českých knihoven všech typů. 129 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -923,6 +923,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|817. - 820.
+|4 místní knihovny regionu Vratimov
+|říjen 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lenka Šimurdová
 |-
 |810. - 816.
 |7 místních knihoven regionu Frýdlant nad Ostravicí

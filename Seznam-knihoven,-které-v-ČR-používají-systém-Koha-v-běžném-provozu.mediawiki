@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''950 českých knihoven všech typů. 130 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''951 českých knihoven všech typů. 131 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|131.
+|Knihovna Hrochův Týnec
+|listopad 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lenka Kolková
 |-
 |130.
 |Knihovna Slatiňany

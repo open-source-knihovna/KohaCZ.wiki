@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''951 českých knihoven všech typů. 131 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''952 českých knihoven všech typů. 132 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|132.
+|Knihovna Husova institutu teologických studií Praha
+|listopad 2022
+|
+|firma: R-Bit Technology, s.r.o.
+|Martin Kadlec
 |-
 |131.
 |Knihovna Hrochův Týnec

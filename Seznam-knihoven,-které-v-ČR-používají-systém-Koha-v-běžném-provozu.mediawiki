@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''952 českých knihoven všech typů. 132 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''953 českých knihoven všech typů. 133 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|133.
+|Knihovna Katovice
+|listopad 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Alexandra Vačkářová
 |-
 |132.
 |Knihovna Husova institutu teologických studií Praha

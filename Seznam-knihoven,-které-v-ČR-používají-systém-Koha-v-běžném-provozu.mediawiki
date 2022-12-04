@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''953 českých knihoven všech typů. 133 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''954 českých knihoven všech typů. 134 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|134.
+|Knihovna Krajské nemocnice T.Bati Zlín
+|prosinec 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Manuela Chovancová
 |-
 |133.
 |Knihovna Katovice

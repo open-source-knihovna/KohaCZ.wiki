@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''955 českých knihoven všech typů. 135 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''956 českých knihoven všech typů. 136 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|136.
+|Knihovna Katolického gymnázia Kroměříž
+|prosinec 2022
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Vít Feldbabel
 |-
 |135.
 |Knihovna Úštěk

@@ -7,7 +7,10 @@ Podrobný návod s vysvětlivkami naleznete na <br>
 http://www.koha-community.cz/ObalkyKnihProKohaAPI3.pdf <br>
 Kód JavaScriptu stáhnete zde <br>
 http://www.koha-community.cz/OPACuserJS.txt . 
-Autorem uvedeného Java Scriptu je Jakub Kotrla. 
+Autorem uvedeného Java Scriptu je Jakub Kotrla.
+
+Výše uvedené řešení není udržováno. Doporučujeme používat [zásuvný modul ObálkyKnih](https://gitlab.com/open-source-knihovna/plugin-obalky-knih), který podporuje zobrazování obálek v rozhraní pro knihovníky i OPAC systému Koha.
+Instalační balíčky je stažení, [naleznete zde](https://gitlab.com/open-source-knihovna/plugin-obalky-knih/-/releases).
 
 
 

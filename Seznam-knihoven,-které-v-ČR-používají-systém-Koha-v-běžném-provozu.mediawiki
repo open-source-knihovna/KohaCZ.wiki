@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''956 českých knihoven všech typů. 136 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''957 českých knihoven všech typů. 137 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|137.
+|Regionální knihovna Karviná
+|únor 2022
+|Dawinci
+|firma: R-Bit Technology, s.r.o.
+|Markéta Kukrechtová
 |-
 |136.
 |Knihovna Katolického gymnázia Třebíč

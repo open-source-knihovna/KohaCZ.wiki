@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''957 českých knihoven všech typů. 137 z nich je samostatných instalací, 820 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''968 českých knihoven všech typů. 137 z nich je samostatných instalací, 831 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -979,6 +979,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|821. - 831.
+|11 místních knihoven regionu Karviná
+|březen 2023
+|Dawinci
+|firma: R-Bit Technology, s.r.o.
+|Markéta Kukrechtová
 |-
 |817. - 820.
 |4 místní knihovny regionu Vratimov

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''980 českých knihoven všech typů. 137 z nich je samostatných instalací, 843 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1090 českých knihoven všech typů. 137 z nich je samostatných instalací, 953 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -979,6 +979,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|844. - 953.
+|110 místních knihoven regionu Prostějov
+|duben 2023
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Aleš Procházka
 |-
 |832. - 843.
 |12 archivů Státního oblastního archivu Litoměřice

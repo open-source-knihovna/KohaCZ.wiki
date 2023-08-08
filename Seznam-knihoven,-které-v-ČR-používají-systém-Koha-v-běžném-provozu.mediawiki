@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1093 českých knihoven všech typů. 140 z nich je samostatných instalací, 953 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1168 českých knihoven všech typů. 140 z nich je samostatných instalací, 1028 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -1000,6 +1000,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|954. - 1028.
+|75 místních knihoven regionu Břeclav
+|srpen 2023
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Marek Uhlíř
 |-
 |844. - 953.
 |110 místních knihoven regionu Prostějov

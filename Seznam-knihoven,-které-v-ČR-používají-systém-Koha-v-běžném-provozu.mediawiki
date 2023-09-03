@@ -945,8 +945,8 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 |Městská knihovna Jablonec nad Nisou
 |1. 11. 2015
 |Clavius SQL
-|firma: TeamLibrary s. r. o.
-|Mgr. Zbyněk Duda
+|firma: R-Bit Technology, s.r.o.
+|Tatiana Kleknerová
 |-
 |08.
 |Knihovna Policejní akademie

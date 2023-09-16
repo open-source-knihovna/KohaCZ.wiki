@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1170 českých knihoven všech typů. 142 z nich je samostatných instalací, 1028 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1249 českých knihoven všech typů. 142 z nich je samostatných instalací, 1107 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -1014,6 +1014,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|1029. - 1107.
+|79 místních knihoven regionu Strakonice
+|září 2023
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Andrea Karlovcová
 |-
 |954. - 1028.
 |75 místních knihoven regionu Břeclav

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1250 českých knihoven všech typů. 143 z nich je samostatných instalací, 1107 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1257 českých knihoven všech typů. 143 z nich je samostatných instalací, 1114 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -1021,6 +1021,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|1108. - 1114.
+|7 místních knihoven regionu Planá
+|říjen 2023
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lucie Šrajerová
 |-
 |1029. - 1107.
 |79 místních knihoven regionu Strakonice

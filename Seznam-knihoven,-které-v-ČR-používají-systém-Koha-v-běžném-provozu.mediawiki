@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1272 českých knihoven všech typů. 143 z nich je samostatných instalací, 1129 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1279 českých knihoven všech typů. 143 z nich je samostatných instalací, 1136 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -1021,6 +1021,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|1130. - 1136.
+|7 místních knihoven regionu Smiřice
+|říjen 2023
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Petra Havlíčková
 |-
 |1115. - 1129.
 |15 místních knihoven regionu Tachov

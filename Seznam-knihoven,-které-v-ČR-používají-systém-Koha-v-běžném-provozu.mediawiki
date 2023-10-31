@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1315 českých knihoven všech typů. 143 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1316 českých knihoven všech typů. 144 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|144.
+|Knihovna Hlučín
+|říjen 2023
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Lucie Kostková
 |-
 |143.
 |Knihovna Tachov

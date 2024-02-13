@@ -10,6 +10,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|149.
+|Obecní knihovna Březí u Říčan
+|2024
+|
+|firma: R-Bit Technology, s.r.o.
+|Šárka Maříková
+|-
 |148.
 |Městská knihovna Králův Dvůr
 |2020

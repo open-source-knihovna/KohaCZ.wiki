@@ -14,6 +14,7 @@ Nastavíte v _Administrace/Z39.50/SRU servery_
 | **SKC: hudebniny**    | aleph.nkp.cz:9991 |skch |USMARC | UTF8 |bibliografický | Z39.50
 | **Česká národní bibliografie (ČNB)**    | aleph.nkp.cz:9991 |cnb-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **SKC periodika**    | aleph.nkp.cz:9991 |skcp-utf |USMARC | UTF8 |bibliografický | Z39.50
+| **Ohlášené knihy (NKOK)**    | aleph.nkp.cz:9991 |NKOK |USMARC | UTF8 |bibliografický | Z39.50
 | **Moravská zemská knihovna biblio**    | aleph.mzk.cz:9991 |MZK01-utf |USMARC | UTF8 |bibliografický | Z39.50
 | **Súborný katalóg SR** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas01 |USMARC | UTF8 |bibliografický | Z39.50
 | **Súborný katalóg periodík (Univerzitná knižnica Bratislava)** [*](https://www.kis3g.sk/dokumenty/Z39_50_Info.pdf)   | z3950.snk.sk:1111 |clas02 |USMARC | UTF8 |bibliografický | Z39.50

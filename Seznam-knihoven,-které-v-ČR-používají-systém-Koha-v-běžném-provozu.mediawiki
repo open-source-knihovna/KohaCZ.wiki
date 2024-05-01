@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1322 českých knihoven všech typů. 150 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1323 českých knihoven všech typů. 151 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|151.
+|Gymnázium Brno-Bystrc
+|květen 2024
+|Bakaláři
+|firma: R-Bit Technology, s.r.o.
+|Petr Šurek
 |-
 |150.
 |Ústrav pro studium totalitních režimů

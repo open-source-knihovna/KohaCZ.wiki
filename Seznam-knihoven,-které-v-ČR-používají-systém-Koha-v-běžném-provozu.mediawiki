@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1324 českých knihoven všech typů. 152 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1325 českých knihoven všech typů. 153 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|153.
+|Městské muzeum Česká Třebová
+|září 2024
+|
+|firma: R-Bit Technology, s.r.o.
+|Jana Voleská
 |-
 |152.
 |Farní knihovna Křtiny

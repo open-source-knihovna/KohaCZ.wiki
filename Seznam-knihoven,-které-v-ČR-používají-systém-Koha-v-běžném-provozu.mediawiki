@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1326 českých knihoven všech typů. 154 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1327 českých knihoven všech typů. 155 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|155.
+|Knihovna PPP a SPC Královehradeckého kraje
+|říjen 2024
+|
+|firma: R-Bit Technology, s.r.o.
+|Kocourková Zuzana
 |-
 |154.
 |Terapeutická knihovna Rehabilitační nemocnice Beroun

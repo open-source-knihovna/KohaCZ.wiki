@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1328 českých knihoven všech typů. 156 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1329 českých knihoven všech typů. 157 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|157.
+|Městská knihovna Pardubice Dukla
+|únor 2025
+|KP-SYS
+|firma: R-Bit Technology, s.r.o.
+|Lucie Mazuchová
 |-
 |156.
 |Místní knihovna Veltrusy

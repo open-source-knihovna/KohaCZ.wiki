@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1330 českých knihoven všech typů. 158 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1331 českých knihoven všech typů. 159 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|159.
+|Obecní knihovna Jarošov
+|únor 2025
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Jiřina Hofmanová
 |-
 |158.
 |Městská knihovna Pardubice Dukla

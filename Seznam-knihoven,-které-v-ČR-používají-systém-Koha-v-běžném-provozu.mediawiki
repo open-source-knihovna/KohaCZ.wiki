@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1333 českých knihoven všech typů. 161 z nich je samostatných instalací, 1172 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1360 českých knihoven všech typů. 161 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -1147,6 +1147,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|1173. - 1199.
+|27 místních knihoven regionu Milevsko
+|duben 2025
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Eva Hlavín
 |-
 |1137. - 1172.
 |36 místních knihoven regionu Jablonec nad Nisou

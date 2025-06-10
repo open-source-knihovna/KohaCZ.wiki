@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1360 českých knihoven všech typů. 161 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1361 českých knihoven všech typů. 162 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|162.
+|Středisková knihovna Stupno
+|červen 2025
+|
+|firma: R-Bit Technology, s.r.o.
+|Iva Nová
 |-
 |161.
 |Knihovna Plzeňské filharmonie

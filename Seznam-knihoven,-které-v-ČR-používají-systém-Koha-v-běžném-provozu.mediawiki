@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1361 českých knihoven všech typů. 162 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1362 českých knihoven všech typů. 163 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -10,10 +10,17 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Způsob správy (vlastní/firma)
 !Reference podá
 |-
+|163.
+|Městská knihovna Bor
+|červen 2025
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Iva Křižková
+|-
 |162.
 |Středisková knihovna Stupno
 |červen 2025
-|
+|Clavius
 |firma: R-Bit Technology, s.r.o.
 |Iva Nová
 |-

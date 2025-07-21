@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1362 českých knihoven všech typů. 163 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1364 českých knihoven všech typů. 165 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|165.
+|Městská knihovna Holice
+|červenec 2025
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Monika Pěkná
 |-
 |164.
 |Centrum experimentálního divadla Brno

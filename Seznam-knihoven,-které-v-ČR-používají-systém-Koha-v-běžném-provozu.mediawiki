@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1364 českých knihoven všech typů. 165 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1366 českých knihoven všech typů. 167 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,20 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|167.
+|Knihovna Městyse Čechtice
+|srpen 2025
+|Koha
+|firma: R-Bit Technology, s.r.o.
+|Lucie Polášková
+|-
+|166.
+|Knihovna advokátní kanceláře Škubla & partneri
+|srpen 2025
+|Koha
+|firma: R-Bit Technology, s.r.o.
+|Sylvia Kročková
 |-
 |165.
 |Městská knihovna Holice

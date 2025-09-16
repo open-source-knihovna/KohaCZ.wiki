@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1367 českých knihoven všech typů. 168 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1368 českých knihoven všech typů. 169 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|169.
+|Městská knihovna Podivín
+|září 2025
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Radka Mildnerová
 |-
 |168.
 |Městská knihovna Radnice

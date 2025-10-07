@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1368 českých knihoven všech typů. 169 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1369 českých knihoven všech typů. 170 z nich je samostatných instalací, 1199 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|170.
+|Městská knihovna Milevsko
+|září 2025
+|Koha
+|firma: R-Bit Technology, s.r.o.
+|Eva Hlavín
 |-
 |169.
 |Městská knihovna Podivín

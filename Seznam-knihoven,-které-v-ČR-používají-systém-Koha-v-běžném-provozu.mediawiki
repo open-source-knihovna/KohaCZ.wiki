@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1381 českých knihoven všech typů. 171 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1382 českých knihoven všech typů. 172 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|172.
+|Obecní knihovna Vrbátky
+|únor 2026
+|
+|firma: R-Bit Technology, s.r.o.
+|Zuzana Stolariková
 |-
 |171.
 |Obecní knihovna Tursko

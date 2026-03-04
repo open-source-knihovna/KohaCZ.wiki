@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1383 českých knihoven všech typů. 173 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1384 českých knihoven všech typů. 174 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|174.
+|Městská knihovna Velké Pavlovice
+|březen 2026
+|
+|firma: R-Bit Technology, s.r.o.
+|Lucie Gawlová
 |-
 |173.
 |Městská knihovna Velké Bílovice

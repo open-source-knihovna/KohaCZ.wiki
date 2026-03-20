@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1384 českých knihoven všech typů. 174 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1385 českých knihoven všech typů. 175 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|175.
+|Městská knihovna Zbiroh
+|březen 2026
+|
+|firma: R-Bit Technology, s.r.o.
+|Dana Turková
 |-
 |174.
 |Městská knihovna Velké Pavlovice

@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1386 českých knihoven všech typů. 176 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1387 českých knihoven všech typů. 177 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|177.
+|Makov
+|duben 2026
+|
+|firma: R-Bit Technology, s.r.o.
+|Zuzana Abrahamová
 |-
 |176.
 |ZŠ VIDA Chýně

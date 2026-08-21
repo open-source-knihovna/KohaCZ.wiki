@@ -665,8 +665,8 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 |Městská knihovna Železný Brod
 |červenec 2019
 |Clavius
-|firma: TeamLibrary, s.r.o.
-|Dana Hudíková
+|firma: R-Bit Technology, s.r.o.
+|Barbora Vymazalová
 |-
 |85.
 |Městská knihovna Lučany nad Nisou

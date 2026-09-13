@@ -1,4 +1,4 @@
-Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1389 českých knihoven všech typů. 179 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
+Podle veřejně dostupných informací právě používá otevřený knihovní systém Koha '''1390 českých knihoven všech typů. 180 z nich je samostatných instalací, 1210 jsou knihovny zapojené do regionálních sítí.'''
 
 == Seznam samostatných instalací ==
 
@@ -9,6 +9,13 @@ Podle veřejně dostupných informací právě používá otevřený knihovní s
 !Předchozí systém
 !Způsob správy (vlastní/firma)
 !Reference podá
+|-
+|180.
+|Strašice
+|září 2026
+|Clavius
+|firma: R-Bit Technology, s.r.o.
+|Eva Kloudová
 |-
 |179.
 |Chotovice
